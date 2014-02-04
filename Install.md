@@ -11,6 +11,15 @@ Some of the tools made available through the GMS have been previously released a
 
 The raw data and reference files needed for the tutorial below are made available through our <a href="http://genome.wustl.edu/pub/software/gms/testdata/">FTP</a> and as an <a href="https://gmsdata.s3.amazonaws.com/">Amazon Public Dataset</a>
 
+Minimum System Requirements
+------------
+For testing or review purposes using the demonstration datasets we recommend (at minimum):
+dual quad core @ 2.4GHz (64-bit)
+64GB ram
+1 2TB 7200rpm 6Gb/s hd for operating system
+1 2TB 7200rpm 6Gb/s hd for /tmp
+1 3TB 7200rpm 6Gb/s hd for data (/opt/gms)
+
 Installation on Ubuntu 12.04
 ------------
 
