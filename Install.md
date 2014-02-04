@@ -14,11 +14,11 @@ The raw data and reference files needed for the tutorial below are made availabl
 Minimum System Requirements
 ------------
 For testing or review purposes using the demonstration datasets we recommend (at minimum):
-dual quad core @ 2.4GHz (64-bit)
-64GB ram
-1 2TB 7200rpm 6Gb/s hd for operating system
-1 2TB 7200rpm 6Gb/s hd for /tmp
-1 3TB 7200rpm 6Gb/s hd for data (/opt/gms)
+* dual quad core @ 2.4GHz (64-bit)
+* 64GB ram
+* 1 2TB 7200rpm 6Gb/s hd for operating system
+* 1 2TB 7200rpm 6Gb/s hd for /tmp
+* 1 3TB 7200rpm 6Gb/s hd for data (/opt/gms)
 
 Installation on Ubuntu 12.04
 ------------
