@@ -21,9 +21,8 @@ For testing or review purposes using the demonstration datasets we recommend (at
 * 1 3TB 7200rpm 6Gb/s hd for data (/opt/gms)
 
 For running on full-sized data we recommend:
-Describe CLIA box
-OR
-Describe configuration for a small cluster?
+* Describe CLIA box OR
+* Describe configuration for a small cluster?
 
 
 Installation on Ubuntu 12.04
