@@ -1,0 +1,1 @@
+A detailed beginner's guide will soon be added to walk a new user through the process of installation and running of a small demonstration data set for review/evaluation purposes.
