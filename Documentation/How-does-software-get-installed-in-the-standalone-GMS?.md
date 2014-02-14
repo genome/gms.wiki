@@ -1,5 +1,3 @@
-This issue is purely for the sake of documentation:
-
 Software is installed many ways depending on where it comes from and the form it is available in:
 
 Software that is available publicly as packages:
