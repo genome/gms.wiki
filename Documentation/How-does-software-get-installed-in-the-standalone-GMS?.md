@@ -1,4 +1,4 @@
-Software is installed many ways depending on where it comes from and the form it is available in:
+Software is installed into the sGMS in many ways depending on where it comes from and the form it is available in:
 
 Software that is available publicly as packages:
 - Some software is installed directly in the gms/Makefile using 'sudo apt-get install' commands.  Some of these are listed directly in the Makefile, while others are listed in 'gms/setup/packages.lst'.
