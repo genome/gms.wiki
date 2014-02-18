@@ -1,5 +1,5 @@
 ## Introduction
-In the following sections we will go through many genome model system (GMS) commands that are useful for creating, running, monitoring and exploring analyses.  This tutorial assumes you have already completed GMS installation.  Some commands will be relevant with a fresh install.  some commands will assume that you have also downloaded our test data set.  The test data consists of WGS, exome, and RNA-seq data from HCC1395 and HCC1395/BL cell lines.  Finally, some command will only be relevant after you have successfully generated results from some test builds.   
+In the following sections we will go through many genome model system (GMS) commands that are useful for creating, running, monitoring and exploring analyses.  This tutorial assumes you have already completed GMS installation.  Some commands will be relevant with a fresh install.  some commands will assume that you have also downloaded our test data set.  The test data consists of WGS, exome, and RNA-seq data from HCC1395 and HCC1395/BL cell lines.  Finally, some command will only be relevant after you have successfully generated results from some test builds.  It is advised that you complete the installation and simple tutorial before getting into some of the more advanced commands here.  This document is provided as a reference and list of detailed examples.  There are many more possibilities than what is depicted here but the hope is that between these examples and the built in documentation you will be able to figure out most things needed to start using the GMS. 
 
 Many commands have abbreviated versions.  For example, 'genome model build view' can also be executed as 'gmbv'.  This convention is followed throughout the GMS and this document.
 
@@ -15,7 +15,9 @@ Some notes on the location of various GMS components.
 
 ## Example commands
 
-### Monitoring jobs submitted to the openlava queue
+### Exercises to perform after a fresh install
+
+#### Monitoring jobs submitted to the openlava queue
 ```bash
 lsid                      # You should see the openlava cluster identification
 lsload                    # You should see a report of available resources
@@ -25,25 +27,76 @@ bhosts                    # You should see one host
 bqueues                   # You should see four queues
 ```
 
-### working with disk groups and system 'gateways' (mounts)
+#### working with disk groups and system 'gateways' (mounts)
 ```bash
 genome disk group list
 genome disk volume list
 genome sys gateway list
 ```
 
-### Exercises to perform after a fresh install
+### Exercises to perform after downloading the test data
+Once you have completed the installation, don't forget to sync over the test data as follows:
 
-#### Models and builds
-List all models in the system
+```bash
+wget http://genome.wustl.edu/pub/software/gms/testdata/GMS1/export/18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
+genome model import metadata 18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
+genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
-genome model build list
+
+#### Models
+List all models in the system
+```bash
+genome model list
 ```
 
 List all models with a specific type
+```bash
+genome model list --filter type_name='imported reference sequence'
 ```
-genome model build list --filter type_name='imported reference sequence'
+
+List all models but show a custom set of information on each
+```bash
+genome model list --show name,type_name,creation_date
 ```
+
+List all models but change the output format to one of 'text', 'pretty', 'html', 'xml', 'tsv', 'csv'
+```bash
+genome model list --show name,type_name,creation_date --style tsv
+```
+
+Show the inputs on a model (in addition to 'show' refer to documentation for input: 'add', 'remove', 'update')
+```bash
+genome model input show $model_id
+```
+
+#### Builds
+In the following commands you will need to replace $build_id or $model_id with a valid id from your system.  The first command will provide all build IDs currently in the system
+
+List all builds in the system
+```bash
+genome model build list
+```
+
+Start a new build for an existing model
+```bash
+genome model build start $model_id
+```
+
+View the status of a build
+```bash
+genome model build status 106942997 #$build_id
+```
+
+View detailed run info of a build
+```bash
+genome model build view $build_id
+```
+
+Abandon a build (if it has crashed or was created by accident perhaps)
+```bash
+genome model build abandon $build_id
+```
+
 
 #### Processing profiles
 
@@ -51,7 +104,8 @@ genome model build list --filter type_name='imported reference sequence'
 
 #### Instrument data
 
-### Exercises to perform after downloading the test data
+
+
 
 ### Exercises to perform after completing the analysis builds
 
