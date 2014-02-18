@@ -84,7 +84,17 @@ genome sample attribute list --filter sample.name=H_NJ-HCC1395-HCC1395
 ```
 
 #### Libraries
+A library is a derivative of a sample that has undergone processing (i.e. a series of molecular biology steps) in preparation for sequencing or other high-throughput analysis. Each sequencing library is associated with a single sample or pool of samples (in the case of pooling of indexed libraries).  Multiple libraries may be created from a single samples.  For example, for whole genome sequencing, DNA might be fragmented and separated into more than one size fraction and a sequencing library created from each.
 
+List all libraries in the system
+```bash
+genome library list
+```
+
+List more detailed information for tumor, rna samples
+```bash
+genome library list --filter sample.common_name=tumor,sample.extraction_type=rna --show name,original_insert_size,library_insert_size,protocol,transcript_strand,sample_source
+```
 
 #### Models
 Genome models are a way of organizing and conceptualizing analyses.  A model may consist of a processing-profile, instrument data (e.g. lanes of Illumina sequence data), and other models used as input.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data, and a reference-sequence model that contains the human reference genome sequence the data will be aligned to.  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features the GMS will be described below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
