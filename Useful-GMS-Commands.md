@@ -228,9 +228,15 @@ genome processing-profile view --processing-profile 2762562
 
 ### Exercises to perform after completing the analysis builds
 
+#### Finding the reference sequence fasta files for analysis
+
+#### Finding reference annotation files used for analysis
+
 #### Updating models and builds
 
 #### Finding result directories, BAM files, and other output
+
+#### Querying input models from a clin-seq/med-seq model
 
 #### Genome model tools
 
