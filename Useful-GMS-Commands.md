@@ -229,14 +229,66 @@ genome processing-profile view --processing-profile 2762562
 ```
 
 #### Feature lists
+A feature list is an arbitrary set of coordinates of interest within a reference genome.  For example, when analyzing exome data we specify a set of regions of interest that correspond to the exons targeted by the exome capture reagent.  The feature list might also correspond to a lift-over of such a list from one version of the reference genome to another.
+
+To list all feature lists in the system
+```bash
+genome feature-list list
+```
 
 #### Instrument data
+Instrument data are single pieces of data from some high-throughput platform.  In the GMS we use primarily Illumina sequence data and genotype microarray data.  A single piece of Illumina instrument data is usually a single lane from a flowcell.  If multiple samples were pooled, indexed and sequenced in a single lane, there will be one piece of instrument data for each lane/index combination.  Note that exome or other capture data is defined as such by the presence of a 'target_region_set_name' associated with the instrument data.  Whole genome data and RNA-seq data will not have a target region set associated with it. 
+
+List all Illumina instrument data in the system
+```bash
+genome instrument-data list solexa
+```
+
+List all genotype microarray data in the system
+```bash
+genome instrument-data list imported --filter sequencing_platform=infinium,import_format='genotype file'
+```
+
+List only exome data from the NimbleGen v3 platform
+```bash
+genome instrument-data list solexa --filter target_region_set_name='11111001 capture chip set'
+``` 
+
+List only tumor Illumina data 
+```bash
+genome instrument-data list solexa --filter sample.common_name=tumor --show id,flow_cell_id,lane,index_sequence,sample_name,library_name,clusters | grep -v Pooled
+```
+
+Show input BAM paths for all data and include some extra sample meta data
+```bash
+genome instrument-data list solexa --show id,flow_cell_id,lane,index_sequence,sample_name,target_region_set_name,sample.common_name,sample.extraction_type,bam_path
+```
+
+Show instrument data associated with a particular reference alignment model
+```bash
+genome model list --filter type_name="reference alignment"
+genome model instrument-data list --model='hcc1395-tumor-refalign-wgs'
+```
+
+Show all instrument data that is technically compatible with a model
+```bash
+genome model instrument-data list --model='hcc1395-tumor-refalign-wgs' --compatible
+```
+
+Remove a lane of instrument data from a model
+```bash
+genome model instrument-data unassign --model='hcc1395-tumor-refalign-wgs' --instrument-data=2891323147
+```
+
+Assign all instrument data to a model
+```bash
+genome model instrument-data assign --all --model='hcc1395-tumor-refalign-wgs'
+```
 
 #### Databases
 
 
-
-### Exercises to perform after completing the analysis builds
+### Exercises to perform after completing the HCC1395 analysis builds
 
 #### Finding the reference sequence fasta files for analysis
 
