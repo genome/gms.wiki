@@ -286,7 +286,11 @@ genome model instrument-data assign --all --model='hcc1395-tumor-refalign-wgs'
 ```
 
 #### Databases
+Various file based databases are imported and used in the GMS.  These are stored in github and imported during the installation and basic tutorial steps.  Once imported, the databases present in your system can queried as follows:
 
+```bash
+genome db list
+```
 
 ### Exercises to perform after completing the HCC1395 analysis builds
 
