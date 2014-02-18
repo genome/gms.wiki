@@ -65,6 +65,11 @@ View a detailed report on metadata and instrument data associated with a particu
 genome individual view --individual=H_NJ-HCC1395
 ```
 
+#### Samples
+
+#### Libraries
+
+
 #### Models
 Genome models are a way of organizing and conceptualizing analyses.  A model may consist of a processing-profile, instrument data (e.g. lanes of Illumina sequence data), and other models used as input.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data, and a reference-sequence model that contains the human reference genome sequence the data will be aligned to.  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features the GMS will be described below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
 
@@ -121,6 +126,8 @@ Abandon a build (if it has crashed or was created by accident perhaps)
 genome model build abandon $build_id
 ```
 
+#### Model groups
+
 #### Processing profiles
 Processing profiles are the detailed plans, parameters and options of an analysis.  For example, a reference-alignment processing profile describes what aligner will be used with what option, how variants will be called from the resulting BAM, etc.  Genome 'models' of each type have a single processing-profile associated with them.  To run an analysis on a set of data in a different way, one could create a new processing-profile and create a new model that uses it.
 
@@ -168,9 +175,18 @@ genome processing-profile view --processing-profile 2762562
 
 #### Instrument data
 
+#### Databases
 
 
 
 ### Exercises to perform after completing the analysis builds
+
+#### Updating models and builds
+
+#### Finding result directories, BAM files, and other output
+
+#### Genome model tools
+
+#### Software results
 
 ### Closing remarks
