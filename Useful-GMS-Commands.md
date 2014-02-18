@@ -43,6 +43,15 @@ genome model import metadata 18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
 genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
 
+#### Taxa
+A taxon object is how a species is defined in the GMS.
+
+List all taxon records in the system
+
+```bash
+genome taxon list
+```
+
 #### Individuals
 An individual in the context of the GMS is usually at patient in a clinical study, a subject consented to a research project, or a cell line. Multiple samples derived from this person or cell line will all be associated with a single individual in the system.
 
