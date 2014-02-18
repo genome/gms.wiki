@@ -44,7 +44,17 @@ genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
 
 #### Individuals
+An individual in the context of the GMS is usually at patient in a clinical study, a subject consented to a research project, or a cell line. Multiple samples derived from this person or cell line will all be associated with a single individual in the system.
 
+List all individuals in the system
+```bash
+genome individual list
+```
+
+View a detailed report on metadata and instrument data associated with a particular individual
+```bash
+genome individual view --individual=H_NJ-HCC1395
+```
 
 #### Models
 Genome models are a way of organizing and conceptualizing analyses.  A model may consist of a processing-profile, instrument data (e.g. lanes of Illumina sequence data), and other models used as input.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data, and a reference-sequence model that contains the human reference genome sequence the data will be aligned to.  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features the GMS will be described below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
