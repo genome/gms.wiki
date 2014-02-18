@@ -44,6 +44,8 @@ genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
 
 #### Models
+Genome models are a way of organizing and conceptualizing analyses.  A model may consist of a processing-profile, instrument data (e.g. lanes of Illumina sequence data), and other models used as input.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data, and a reference-sequence model that contains the human reference genome sequence the data will be aligned to.  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features the GMS will be described below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
+
 List all models in the system
 ```bash
 genome model list
@@ -84,7 +86,7 @@ genome model build start $model_id
 
 View the status of a build
 ```bash
-genome model build status 106942997 #$build_id
+genome model build status $build_id
 ```
 
 View detailed run info of a build
@@ -97,8 +99,18 @@ Abandon a build (if it has crashed or was created by accident perhaps)
 genome model build abandon $build_id
 ```
 
-
 #### Processing profiles
+Processing profiles are the detailed plans, parameters and options of an analysis.  For example, a reference-alignment processing profile describes what aligner will be used with what option, how variants will be called from the resulting BAM, etc.  Genome 'models' of each type have a single processing-profile associated with them.  To run an analysis on a set of data in a different way, one could create a new processing-profile and create a new model that uses it.
+
+List reference-alignment processing profiles
+```bash
+genome processing-profile list reference-alignment
+```
+
+Describe a specific processing profile in detail
+```bash
+genome processing-profile describe --processing-profiles $processing_profile_id
+```
 
 #### Feature lists
 
