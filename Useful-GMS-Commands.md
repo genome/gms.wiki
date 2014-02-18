@@ -127,6 +127,37 @@ genome model build abandon $build_id
 ```
 
 #### Model groups
+A model group is a collection of models placed into a group to help organize analysis, converge data across multiple samples, etc.
+
+List models of the type 'reference-alignment'
+```bash
+genome model list --filter type_name="reference alignment"
+```
+
+Create a new model group with four reference-alignment models
+```bash
+ genome model-group create --models="2891325873,2891325882,2891377978,2891377997" "HCC1395 reference models"
+```
+
+List the members of a model-group
+```bash
+genome model-group member list --filter model_group.name="HCC1395 reference models"
+```
+
+Remove a model from the model group
+```bash
+genome model-group member remove --model-group="HCC1395 reference models" --models=2891377978
+```
+
+Add a model to the model group
+```bash
+genome model-group member add --model-group="HCC1395 reference models" --models=2891377978
+```
+
+Get the last complete builds for all models of a model group
+```bash
+genome model-group get-last-completed-builds --model-group="HCC1395 reference models" --print-output
+```
 
 #### Processing profiles
 Processing profiles are the detailed plans, parameters and options of an analysis.  For example, a reference-alignment processing profile describes what aligner will be used with what option, how variants will be called from the resulting BAM, etc.  Genome 'models' of each type have a single processing-profile associated with them.  To run an analysis on a set of data in a different way, one could create a new processing-profile and create a new model that uses it.
