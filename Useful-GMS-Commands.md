@@ -112,6 +112,36 @@ Describe a specific processing profile in detail
 genome processing-profile describe --processing-profiles $processing_profile_id
 ```
 
+View a specific processing profile in more human readable format
+```bash
+genome processing-profile view --processing-profile $processing_profile_id
+```
+
+Create a new reference-alignment processing profile, based on an existing one and increase the number of threads used by BWA from 4 to 8
+```bash
+genome processing-profile create reference-alignment --based-on=2635769 --read-aligner-params='-t 8 -q 5::' --name='Feb 2014 Test Reference Alignment'
+```
+
+Now view this new reference-alignment processing profile
+```bash
+genome processing-profile view --processing-profile 'Feb 2014 Test Reference Alignment'
+```
+
+Now compare this new processing profile to the original one
+```bash
+genome processing-profile diff --from 2635769 --to 'Feb 2014 Test Reference Alignment'
+```
+
+List the somatic-variation processing profiles currently defined in the system
+```bash
+genome processing-profile list somatic-variation --show name,id --style pretty
+```
+
+View details of the WGS somatic-variation processing profile 
+```bash
+genome processing-profile view --processing-profile 2762562
+```
+
 #### Feature lists
 
 #### Instrument data
