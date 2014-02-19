@@ -185,6 +185,17 @@ Get the last complete builds for all models of a model group
 genome model-group get-last-completed-builds --model-group="HCC1395 reference models" --print-output
 ```
 
+Use the reference-alignment model lister and filter on model-group name
+```bash
+genome model reference-alignment list --filter model_groups.name="HCC1395 reference models"
+```
+
+Use the somatic-variation model lister, filter of model-group name, and display input models
+```bash
+genome model-group create --models="2891407507,2891454547" "HCC1395 somatic models"
+genome model somatic-variation list --filter model_groups.name="HCC1395 somatic models" --show id,name,tumor_model,normal_model
+```
+
 #### Processing profiles
 Processing profiles are the detailed plans, parameters and options of an analysis.  For example, a reference-alignment processing profile describes what aligner will be used with what option, how variants will be called from the resulting BAM, etc.  Genome 'models' of each type have a single processing-profile associated with them.  To run an analysis on a set of data in a different way, one could create a new processing-profile and create a new model that uses it.
 
