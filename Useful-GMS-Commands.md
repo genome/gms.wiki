@@ -152,6 +152,8 @@ Abandon a build (if it has crashed or was created by accident perhaps)
 genome model build abandon $build_id
 ```
 
+If you find that a build has crashed (e.g. due to a disk outage during the run) you can simply start a new build of that model and abandon the failed build.  Many parts of the analysis workflows are stored as independent software results. The GMS will attempt wherever possible to detect what steps of complex workflows were successful in a previous attempt and shortcut on these steps to prevent repetition of work.
+
 #### Model groups
 A model group is a collection of models placed into a group to help organize analysis, converge data across multiple samples, etc.
 
@@ -324,6 +326,7 @@ perl -e 'use Genome; $annotation_build=Genome::Model::Build->get(124434505); $gt
 ```
 
 #### Updating models and builds
+You can create a model, launch a build and later decide that you would like to update that model.  For example, you might decide to use a different reference genome sequence, or newer transcript annotations, or add more lanes of data, etc.  To do such an update, you can make a copy of the model and change values or you can update the original model and simply launch a new build.
 
 #### Finding result directories, BAM files, and other output
 
