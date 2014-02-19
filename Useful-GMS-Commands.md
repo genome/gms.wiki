@@ -417,7 +417,20 @@ genome model clin-seq list  --filter name='hcc1395-clinseq' --show wgs_model.nor
 #### Genome model tools
 There are many genome model tools ('gmt') used in the GMS pipelines and many more that may not be used in a pipeline.  Following are some simple examples 
 
+
 #### Software results
+Software results are associated with most pipelines in the GMS.  These are independent results that are linked into particular builds that where appropriate can be used by subsequent builds of the same model, or even builds of different models.  This prevents unnecessary duplication of analyses.  For example, when a new aligner is used, an index of the reference genome must be built for that aligner.  This index is stored as a software result.  In the future if an alignment is being performed with the same aligner and parameters for that aligner, the previously build index will be retrieved as a software result.
+
+List all software results in the system
+```bash
+ur list objects --subj Genome::SoftwareResult --show id,class
+ur list objects --subj Genome::SoftwareResult --show id,class,subclass_name,inputs,output_dir
+```
+
+Get all results for a particular reference sequence build and display basic results:
+```bash
+perl -e 'use Genome; my @r = Genome::Model::Build::ReferenceSequence::AlignerIndex->get(reference_build_id=>106942997); foreach my $r (@r){$a_id=$r->id; $a_name=$r->aligner_name; $a_version=$r->aligner_version; $a_params=$r->aligner_params; $test_name=$r->test_name; print "$a_id\t$a_name\t$a_version\t$a_params\t$test_name\n"}';
+```
 
 ### Closing remarks
 The above examples, are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with genome commands can require expertise.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
