@@ -83,6 +83,11 @@ List attributes of a particular sample
 genome sample attribute list --filter sample.name=H_NJ-HCC1395-HCC1395
 ```
 
+Use a pattern match to find all HCC1395 related samples:
+```bash
+genome sample list --filter 'name like "%HCC1395%"' --show id,name,common_name,tissue_desc,extraction_type,extraction_label
+```
+
 #### Libraries
 A library is a derivative of a sample that has undergone processing (i.e. a series of molecular biology steps) in preparation for sequencing or other high-throughput analysis. Each sequencing library is associated with a single sample or pool of samples (in the case of pooling of indexed libraries).  Multiple libraries may be created from a single samples.  For example, for whole genome sequencing, DNA might be fragmented and separated into more than one size fraction and a sequencing library created from each.
 
@@ -344,6 +349,11 @@ genome model input add hcc1395-tumor-refalign-wgs --name=instrument_data --value
 genome model input update hcc1395-tumor-refalign-wgs --name=annotation_reference_build --value=124434505
 ```
 
+Update models using the 'update-analysis' tool:
+```bash
+genome model clin-seq update-analysis --individual "common_name = 'TST1'" --samples='id in [2889981253,2889981254,2889953341,2889953342]'
+```
+
 #### Finding result directories, BAM files, and other output
 
 Find the input BAMs used for a reference-alignment model and then the resulting, merged, de-duplicated alignment BAM produced by BWA.  Note how we access the alignment result via the 'last succeeded build' of the model.
@@ -375,8 +385,37 @@ Refer to the following link for more details on critical output files of each GM
 [Important results files in GMS builds](https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines)
 
 #### Querying input models from a somatic-variation or clin-seq/med-seq model
+In genome listing commands you can traverse objects by using '.' between method names. For example, in this way you can do the following: med-seq model -> underlying exome somatic variation model -> underlying tumor reference alignment model -> last succeeded build of that model -> bam file of that build. 
+
+Show the tumor and normal Exome reference alignment models used as input to an Exome somatic variation model
+```bash
+genome model somatic-variation list --filter name='hcc1395-somatic-exome' --show normal_model,tumor_model
+genome model somatic-variation list --filter name='hcc1395-somatic-exome' --show normal_model.last_complete_build.whole_rmdup_bam_file,tumor_model.last_complete_build.whole_rmdup_bam_file --style pretty
+```
+
+Show the tumor and normal WGS reference alignment models used as input to the WGS somatic variation model of a med-seq model
+```bash
+genome model clin-seq list  --filter name='hcc1395-clinseq' --show wgs_model.normal_model,wgs_model.tumor_model --style pretty
+```
+
+Check the reference sequence builds being used by tumor and normal WGS alignments
+```bash
+genome model clin-seq list  --filter name='hcc1395-clinseq' --show wgs_model.normal_model.reference_sequence_build,wgs_model.tumor_model.reference_sequence_build --style pretty
+```
+
+List the tumor and normal exome BAM files associated with a med-seq model:
+```bash
+genome model clin-seq list --style csv --filter name='hcc1395-clinseq' --show exome_model.last_succeeded_build.normal_build.subject.name,exome_model.last_succeeded_build.normal_build.whole_rmdup_bam_file
+exome_model.last_succeeded_build.normal_build.subject.name,exome_model.last_succeeded_build.normal_build.whole_rmdup_bam_file
+```
+
+Show the status of all input models for a clin-seq model:
+```bash
+genome model clin-seq list  --filter name='hcc1395-clinseq' --show wgs_model.normal_model.latest_build.status,wgs_model.tumor_model.latest_build.status,exome_model.normal_model.latest_build.status,exome_model.tumor_model.latest_build.status,normal_rnaseq_model.latest_build.status,tumor_rnaseq_model.latest_build.status,exome_model.latest_build.status,wgs_model.latest_build.status,de_model.latest_build.status --style pretty
+```
 
 #### Genome model tools
+There are many genome model tools ('gmt') used in the GMS pipelines and many more that may not be used in a pipeline.  Following are some simple examples 
 
 #### Software results
 
