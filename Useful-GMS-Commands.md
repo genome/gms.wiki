@@ -295,8 +295,22 @@ genome db list
 ### Exercises to perform after completing the HCC1395 analysis builds
 
 #### Finding the reference sequence fasta files for analysis
+```bash
+genome model list
+genome model input show --model='hcc1395-normal-refalign-wgs'
+genome model build list --filter id=106942997 --show model_name,data_directory
+ls /opt/gms/GMS1/fs/ams1102/info/model_data/2869585698/build106942997/
+perl -e 'use Genome; $reference_build=Genome::Model::Build->get(106942997); $ref_fasta_path = $reference_build->full_consensus_path('fa'); print "\n\n$ref_fasta_path\n\n";'
+```
 
 #### Finding reference annotation files used for analysis
+```bash
+genome model list
+genome model input show --model='hcc1395-normal-refalign-wgs'
+genome model build list --filter id=124434505 --show model_name,data_directory
+ls /opt/gms/GMS1/fs/gc12001/info/model_data/2772828715/build124434505/annotation_data/rna_annotation/
+perl -e 'use Genome; $annotation_build=Genome::Model::Build->get(124434505); $gtf_path = $annotation_build->annotation_file('gtf','106942997'); print "\n\n$gtf_path\n\n"'
+```
 
 #### Updating models and builds
 
