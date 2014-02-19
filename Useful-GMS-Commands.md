@@ -346,6 +346,34 @@ genome model input update hcc1395-tumor-refalign-wgs --name=annotation_reference
 
 #### Finding result directories, BAM files, and other output
 
+Find the input BAMs used for a reference-alignment model and then the resulting, merged, de-duplicated alignment BAM produced by BWA.  Note how we access the alignment result via the 'last succeeded build' of the model.
+```bash
+genome model instrument-data list --model='hcc1395-normal-refalign-wgs' --show id,full_name,sample_name,bam_path
+genome model reference-alignment list --filter name='hcc1395-normal-refalign-wgs' --show last_succeeded_build.whole_rmdup_bam_file
+```
+
+Find the input BAMs used for an RNA-seq alignment model and then the resulting alignment BAM produced by tophat
+```bash
+genome model instrument-data list --model='hcc1395-normal-rnaseq' --show id,full_name,sample_name,bam_path
+genome model rna-seq list --filter name='hcc1395-normal-rnaseq' --show last_succeeded_build.alignment_result.bam_file
+```
+
+Show the top-level path to all results for the last succeeded build of each model type.  Again note that we must access data directories via a specific build ... in this case the last succeeded build
+```bash
+genome model list --filter 'type_name in ["reference alignment", "rna seq","somatic variation", "differential expression", "clin seq"]' --show name,last_succeeded_build.data_directory
+```
+
+Show the top-level data directory for a single build 
+```bash
+genome model reference-alignment list --filter name='hcc1395-tumor-refalign-wgs' --show name,last_succeeded_build.data_directory
+genome model rna-seq list --filter name='hcc1395-tumor-rnaseq' --show name,last_succeeded_build.data_directory
+genome model somatic-variation list --filter name='hcc1395-somatic-wgs' --show name,last_succeeded_build.data_directory
+genome model differential-expression list --filter name='hcc1395-differential-expression' --show name,last_succeeded_build.data_directory
+genome model clin-seq list --filter name='hcc1395-clinseq' --show name,last_succeeded_build.data_directory
+```
+Refer to the following link for more details on critical output files of each GMS pipeline
+[Important results files in GMS builds](https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines)
+
 #### Querying input models from a somatic-variation or clin-seq/med-seq model
 
 #### Genome model tools
