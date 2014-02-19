@@ -328,6 +328,22 @@ perl -e 'use Genome; $annotation_build=Genome::Model::Build->get(124434505); $gt
 #### Updating models and builds
 You can create a model, launch a build and later decide that you would like to update that model.  For example, you might decide to use a different reference genome sequence, or newer transcript annotations, or add more lanes of data, etc.  To do such an update, you can make a copy of the model and change values or you can update the original model and simply launch a new build.
 
+Copy a model use a new processing-profile on the new model
+```bash
+genome model input show 'hcc1395-tumor-refalign-wgs'
+genome model reference-alignment list --filter name='hcc1395-tumor-refalign-wgs'
+genome processing-profile create reference-alignment --based-on=2635769 --read-aligner-params='-t 8 -q 5::' --name='Feb 2014 Test Reference Alignment'
+genome model copy "hcc1395-tumor-refalign-wgs" "name=hcc1395-tumor-refalign-wgs-new" "processing_profile=925fe6b09de247b397b1e3a77128dad9"
+```
+
+Update inputs an existing model (note that processing-profile is not an input and can not be updated in this way) 
+```bash
+genome model input show hcc1395-tumor-refalign-wgs
+genome model input remove hcc1395-tumor-refalign-wgs --name=instrument_data --value=2891322951
+genome model input add hcc1395-tumor-refalign-wgs --name=instrument_data --value=2891322951
+genome model input update hcc1395-tumor-refalign-wgs --name=annotation_reference_build --value=124434505
+```
+
 #### Finding result directories, BAM files, and other output
 
 #### Querying input models from a somatic-variation or clin-seq/med-seq model
