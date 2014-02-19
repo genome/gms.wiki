@@ -327,10 +327,11 @@ perl -e 'use Genome; $annotation_build=Genome::Model::Build->get(124434505); $gt
 
 #### Finding result directories, BAM files, and other output
 
-#### Querying input models from a clin-seq/med-seq model
+#### Querying input models from a somatic-variation or clin-seq/med-seq model
 
 #### Genome model tools
 
 #### Software results
 
 ### Closing remarks
+The above examples, are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with genome commands can require expertise.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
