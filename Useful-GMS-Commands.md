@@ -331,12 +331,12 @@ genome model instrument-data assign --model='HCC1395 Tumor SNP Array' --instrume
 Define tumor and normal WGS reference-alignment models to align all reads to the human genome reference sequence, perform germline variant calling, summarize coverage, and complete extensive quality assessments of the data:
 ```bash
 #normal
-genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 Normal Ref Align WGS'
+genome model define reference-alignment  --reference-sequence-build='GRCh37-lite-build37'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 Normal Ref Align WGS'
 genome model instrument-data assign --model='HCC1395 Normal Ref Align WGS' --all
 genome model build start 'HCC1395 Normal Ref Align WGS' 
 
 #tumor
-genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 Tumor Ref Align WGS'
+genome model define reference-alignment  --reference-sequence-build='GRCh37-lite-build37'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 Tumor Ref Align WGS'
 genome model instrument-data assign --model='HCC1395 Tumor Ref Align WGS' --all
 genome model build start 'HCC1395 Tumor Ref Align WGS' 
 ```
@@ -344,12 +344,12 @@ genome model build start 'HCC1395 Tumor Ref Align WGS'
 Define tumor and normal Exome reference-alignment models.  Note the main difference from the previous models is that we must now specify additional inputs to define the regions targeted by the Exome capture reagent:
 ```bash
 #normal
-genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 Normal Ref Align Exome'
+genome model define reference-alignment  --reference-sequence-build='GRCh37-lite-build37'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 Normal Ref Align Exome'
 genome model instrument-data assign --model='HCC1395 Normal Ref Align Exome' --all
 genome model build start 'HCC1395 Normal Ref Align Exome'
 
 #tumor
-genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 Tumor Ref Align Exome'
+genome model define reference-alignment  --reference-sequence-build='GRCh37-lite-build37'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 Tumor Ref Align Exome'
 genome model instrument-data assign --model='HCC1395 Tumor Ref Align Exome' --all
 genome model build start 'HCC1395 Tumor Ref Align Exome'
 ```
