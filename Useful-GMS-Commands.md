@@ -445,5 +445,10 @@ Get all results for a particular reference sequence build and display basic resu
 perl -e 'use Genome; my @r = Genome::Model::Build::ReferenceSequence::AlignerIndex->get(reference_build_id=>106942997); foreach my $r (@r){$a_id=$r->id; $a_name=$r->aligner_name; $a_version=$r->aligner_version; $a_params=$r->aligner_params; $test_name=$r->test_name; print "$a_id\t$a_name\t$a_version\t$a_params\t$test_name\n"}';
 ```
 
+Create a mutation diagram or 'lollipop plot' for each gene mutation
+```bash
+gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --annotation='example_variants.annotated.tsv' --annotation-format=tgi
+```
+
 ### Closing remarks
 The above examples, are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with genome commands can require experimentation to accumulate expertise over time.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
