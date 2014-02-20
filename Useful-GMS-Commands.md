@@ -1,11 +1,11 @@
 ## Introduction
-In the following sections we will go through many genome model system (GMS) commands that are useful for creating, running, monitoring and exploring analyses.  This tutorial assumes you have already completed the GMS installation.  Some commands will be relevant with a fresh install.  Some commands will assume that you have also downloaded our test data set (see installation document for details).  The test data consists of whole genome (WGS), exome, and RNA-seq data from HCC1395 and HCC1395/BL breast cancer cell lines.  Finally, some commands will only be relevant after you have successfully generated results from the test builds.  You should complete the installation and simple tutorial before getting into some of the more advanced commands here.  This document is provided as a reference.  There are many more possibilities than what is depicted here but the hope is that between these examples and the help documentation for each command, you will be able to figure out most things needed to use the GMS. 
+In the following sections we will go through many genome model system (GMS) commands that are useful for creating, running, monitoring and exploring analyses.  This tutorial assumes you have already completed the GMS installation.  Some commands will be relevant with a fresh install.  Some commands will assume that you have also downloaded our test data set (see installation document for details).  The test data consists of whole genome (WGS), exome, and RNA-seq data from HCC1395 and HCC1395/BL breast cancer cell lines.  Finally, some commands will only be relevant after you have successfully generated results from the test builds.  You should complete the installation and simple tutorial before getting into some of the more advanced commands here.  This document is provided as a reference.  There are many more possibilities than what is depicted here but the hope is that between these examples and the help documentation for each command, you will be able to figure out most things needed to use the standalone GMS (sGMS). 
 
 Some commonly used commands have abbreviated versions.  For example, 'genome model build view' can also be executed as 'gmbv'.  This convention is followed throughout the GMS and this document.
 
 To view documentation on any GMS command, simply run the command without options and add '--help' to the end.  For example, 'genome model build view --help'.
 
-Many commands, sub-commands, and options will also display by tab-completion.
+Many commands, sub-commands, and options will also display by tab-completion. In many of the GMS lister commands used below, multiple output styles can be selected.  Most listers allow filtering where a query can be constructed with an 'SQL like' syntax.
 
 ### The GMS environment
 Some notes on the location of various GMS components.
@@ -19,7 +19,8 @@ Some notes on the location of various GMS components.
 
 ### Exercises to perform after a fresh install
 
-#### Monitoring jobs submitted to the openlava queue
+#### Monitoring jobs submitted to openlava (the sGMS job scheduler)
+Review the output from these commands:
 ```bash
 lsid                      # You should see the openlava cluster identification
 lsload                    # You should see a report of available resources
@@ -29,7 +30,8 @@ bhosts                    # You should see one host
 bqueues                   # You should see four queues
 ```
 
-#### working with disk groups and system 'gateways' (mounts)
+#### Working with disk groups and system 'gateways' (mount points)
+Review the output from these commands:
 ```bash
 genome disk group list
 genome disk volume list
@@ -38,7 +40,6 @@ genome sys gateway list
 
 ### Exercises to perform after downloading the test data
 Once you have completed the installation, don't forget to sync over the test data as follows:
-
 ```bash
 wget http://genome.wustl.edu/pub/software/gms/testdata/GMS1/export/18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
 genome model import metadata 18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
@@ -48,21 +49,20 @@ genome sys gateway attach GMS1 --protocol ftp --rsync
 #### Taxa
 A taxon object is how a species is defined in the GMS.
 
-List all taxon records in the system
-
+List all taxon records in the system:
 ```bash
 genome taxon list
 ```
 
 #### Individuals
-An individual in the context of the GMS is usually at patient in a clinical study, a subject consented to a research project, or a cell line. Multiple samples derived from this person or cell line will all be associated with a single individual in the system.
+An individual in the context of the GMS is usually a patient in a clinical study, a subject consented to a research project, or a cell line. Multiple samples derived from this person or cell line will all be associated with a single individual in the system.
 
-List all individuals in the system
+List all individuals in the system:
 ```bash
 genome individual list
 ```
 
-View a detailed report on metadata and instrument data associated with a particular individual
+View a detailed report on metadata and instrument data associated with a particular individual:
 ```bash
 genome individual view --individual=H_NJ-HCC1395
 ```
@@ -70,17 +70,17 @@ genome individual view --individual=H_NJ-HCC1395
 #### Samples
 Samples are typically nucleic acid material (e.g. DNA or RNA) associated with an individual.  For example, the HCC1395 individual has four samples: normal DNA, tumor DNA, normal RNA, tumor RNA.
 
-List all sample in the system
+List all sample in the system:
 ```bash
 genome sample list
 ```
 
-List only DNA samples with a particular patient sample name and refine the info shown
+List only DNA samples with a particular patient sample name and refine the info shown:
 ```bash
 genome sample list --filter patient_common_name=TST1,common_name=tumor --show name,patient_common_name,common_name,extraction_type,extraction_label
 ```
 
-List attributes of a particular sample
+List attributes of a particular sample:
 ```bash
 genome sample attribute list --filter sample.name=H_NJ-HCC1395-HCC1395
 ```
@@ -91,42 +91,42 @@ genome sample list --filter 'name like "%HCC1395%"' --show id,name,common_name,t
 ```
 
 #### Libraries
-A library is a derivative of a sample that has undergone processing (i.e. a series of molecular biology steps) in preparation for sequencing or other high-throughput analysis. Each sequencing library is associated with a single sample or pool of samples (in the case of pooling of indexed libraries).  Multiple libraries may be created from a single samples.  For example, for whole genome sequencing, DNA might be fragmented and separated into more than one size fraction and a sequencing library created from each.
+A library is a derivative of a sample that has undergone processing (i.e. a series of molecular biology steps) in preparation for sequencing or other high-throughput analysis. Each sequencing library is associated with a single sample or pool of samples (in the case of pooling of indexed libraries).  Multiple libraries may be created from a single sample.  For example, for whole genome sequencing, DNA might be fragmented, divided into more than one size fraction, and a sequencing library created from each.
 
-List all libraries in the system
+List all libraries in the system:
 ```bash
 genome library list
 ```
 
-List more detailed information for tumor, rna samples
+List more detailed information for tumor, rna samples:
 ```bash
 genome library list --filter sample.common_name=tumor,sample.extraction_type=rna --show name,original_insert_size,library_insert_size,protocol,transcript_strand,sample_source
 ```
 
 #### Models
-Genome models are a way of organizing and conceptualizing analyses.  A model may consist of a processing-profile, instrument data (e.g. lanes of Illumina sequence data), and other models used as input.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data, and a reference-sequence model that contains the human reference genome sequence the data will be aligned to.  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features the GMS will be described below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
+Genome models are a way of organizing and conceptualizing analyses.  A model may consist of a processing-profile, instrument data (e.g. lanes of Illumina sequence data), and other models used as input.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data to be aligned, and a reference-sequence model that contains the human reference genome sequence the data will be aligned to.  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features the GMS will be described in more detail below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
 
-List all models in the system
+List all models in the system:
 ```bash
 genome model list
 ```
 
-List all models with a specific type
+List all models with a specific type:
 ```bash
 genome model list --filter type_name='imported reference sequence'
 ```
 
-List all models but show a custom set of information on each
+List all models but show a custom set of information on each:
 ```bash
 genome model list --show name,type_name,creation_date
 ```
 
-List all models but change the output format to one of 'text', 'pretty', 'html', 'xml', 'tsv', 'csv'
+List all models but change the output format to one of 'text', 'pretty', 'html', 'xml', 'tsv', 'csv':
 ```bash
 genome model list --show name,type_name,creation_date --style tsv
 ```
 
-Show the inputs on a model (in addition to 'show' refer to documentation for input: 'add', 'remove', 'update')
+Show the inputs on a model (in addition to 'show', refer to documentation for input 'add', 'remove', 'update'):
 ```bash
 genome model input show $model_id
 ```
@@ -134,27 +134,27 @@ genome model input show $model_id
 #### Builds
 In the following commands you will need to replace $build_id or $model_id with a valid id from your system.  The first command will provide all build IDs currently in the system
 
-List all builds in the system
+List all builds in the system:
 ```bash
 genome model build list
 ```
 
-Start a new build for an existing model
+Start a new build for an existing model:
 ```bash
 genome model build start $model_id
 ```
 
-View the status of a build
+View the status of a build:
 ```bash
 genome model build status $build_id
 ```
 
-View detailed run info of a build
+View detailed run info of a build:
 ```bash
 genome model build view $build_id
 ```
 
-Abandon a build (if it has crashed or was created by accident perhaps)
+Abandon a build (if it has crashed or was created by accident perhaps):
 ```bash
 genome model build abandon $build_id
 ```
@@ -162,94 +162,94 @@ genome model build abandon $build_id
 If you find that a build has crashed (e.g. due to a disk outage during the run) you can simply start a new build of that model and abandon the failed build.  Many parts of the analysis workflows are stored as independent software results. The GMS will attempt wherever possible to detect what steps of complex workflows were successful in a previous attempt and shortcut on these steps to prevent repetition of work.
 
 #### Model groups
-A model group is a collection of models placed into a group to help organize analysis, converge data across multiple samples, etc.
+A model group is a collection of models placed into a group to help organize analysis, converge data across multiple samples, etc.:
 
-List models of the type 'reference-alignment'
+List models of the type 'reference-alignment':
 ```bash
 genome model list --filter type_name="reference alignment"
 ```
 
-Create a new model group with four reference-alignment models
+Create a new model group with four reference-alignment models:
 ```bash
  genome model-group create --models="2891325873,2891325882,2891377978,2891377997" "HCC1395 reference models"
 ```
 
-List the members of a model-group
+List the members of a model-group:
 ```bash
 genome model-group member list --filter model_group.name="HCC1395 reference models"
 ```
 
-Remove a model from the model group
+Remove a model from the model group:
 ```bash
 genome model-group member remove --model-group="HCC1395 reference models" --models=2891377978
 ```
 
-Add a model to the model group
+Add a model to the model group:
 ```bash
 genome model-group member add --model-group="HCC1395 reference models" --models=2891377978
 ```
 
-Get the last complete builds for all models of a model group
+Get the last complete builds for all models of a model group:
 ```bash
 genome model-group get-last-completed-builds --model-group="HCC1395 reference models" --print-output
 ```
 
-Use the reference-alignment model lister and filter on model-group name
+Use the reference-alignment model lister and filter on model-group name:
 ```bash
 genome model reference-alignment list --filter model_groups.name="HCC1395 reference models"
 ```
 
-Use the somatic-variation model lister, filter of model-group name, and display input models
+Use the somatic-variation model lister, filter on model-group name, and display input models:
 ```bash
 genome model-group create --models="2891407507,2891454547" "HCC1395 somatic models"
 genome model somatic-variation list --filter model_groups.name="HCC1395 somatic models" --show id,name,tumor_model,normal_model
 ```
 
 #### Processing profiles
-Processing profiles are the detailed plans, parameters and options of an analysis.  For example, a reference-alignment processing profile describes what aligner will be used with what option, how variants will be called from the resulting BAM, etc.  Genome 'models' of each type have a single processing-profile associated with them.  To run an analysis on a set of data in a different way, one could create a new processing-profile and create a new model that uses it.
+Processing profiles are the detailed plans, parameters, and options of an analysis.  For example, a reference-alignment processing profile describes what aligner will be used with what options, how variants will be called from the resulting BAM, etc.  Genome 'models' of each type have a single processing-profile associated with them.  To run an analysis on a set of data in a different way, one could create a new processing-profile and create a new model that uses it.
 
-List reference-alignment processing profiles
+List reference-alignment processing profiles:
 ```bash
 genome processing-profile list reference-alignment
 ```
 
-Describe a specific processing profile in detail
+Describe a specific processing profile in detail:
 ```bash
 genome processing-profile describe --processing-profiles $processing_profile_id
 ```
 
-View a specific processing profile in more human readable format
+View a specific processing profile in more human readable format:
 ```bash
 genome processing-profile view --processing-profile $processing_profile_id
 ```
 
-Create a new reference-alignment processing profile, based on an existing one and increase the number of threads used by BWA from 4 to 8
+Create a new reference-alignment processing profile, based on an existing one and increase the number of threads used by BWA from 4 to 8:
 ```bash
 genome processing-profile create reference-alignment --based-on=2635769 --read-aligner-params='-t 8 -q 5::' --name='Feb 2014 Test Reference Alignment'
 ```
 
-Now view this new reference-alignment processing profile
+Now view this new reference-alignment processing profile:
 ```bash
 genome processing-profile view --processing-profile 'Feb 2014 Test Reference Alignment'
 ```
 
-Now compare this new processing profile to the original one
+Now compare this new processing profile to the original one:
 ```bash
 genome processing-profile diff --from 2635769 --to 'Feb 2014 Test Reference Alignment'
 ```
 
-List the somatic-variation processing profiles currently defined in the system
+List the somatic-variation processing profiles currently defined in the system:
 ```bash
 genome processing-profile list somatic-variation --show name,id --style pretty
 ```
 
-View details of the WGS somatic-variation processing profile 
+View details of the WGS somatic-variation processing profile:
 ```bash
 genome processing-profile view --processing-profile 2762562
 ```
 
 #### Feature lists
-A feature list is an arbitrary set of coordinates of interest within a reference genome.  For example, when analyzing exome data we specify a set of regions of interest that correspond to the exons targeted by the exome capture reagent.  The feature list might also correspond to a lift-over of such a list from one version of the reference genome to another.
+A feature list is an arbitrary set of coordinates of interest within a reference genome.  For example, when analyzing Exome data we specify a set of regions of interest that correspond to the exons targeted by the Exome capture reagent.  The feature list might also correspond to a lift-over of such a list from one version of the reference genome to another.  For more information on the concept of lift-over refer to this tutorial: http://www.biostars.org/p/65558/
 
 To list all feature lists in the system
 ```bash
@@ -259,54 +259,54 @@ genome feature-list list
 #### Instrument data
 Instrument data are single pieces of data from some high-throughput platform.  In the GMS we use primarily Illumina sequence data and genotype microarray data.  A single piece of Illumina instrument data is usually a single lane from a flowcell.  If multiple samples were pooled, indexed and sequenced in a single lane, there will be one piece of instrument data for each lane/index combination.  Note that exome or other capture data is defined as such by the presence of a 'target_region_set_name' associated with the instrument data.  Whole genome data and RNA-seq data will not have a target region set associated with it. 
 
-List all Illumina instrument data in the system
+List all Illumina instrument data in the system:
 ```bash
 genome instrument-data list solexa
 ```
 
-List all genotype microarray data in the system
+List all genotype microarray data in the system:
 ```bash
 genome instrument-data list imported --filter sequencing_platform=infinium,import_format='genotype file'
 ```
 
-List only exome data from the NimbleGen v3 platform
+List only exome data from the NimbleGen v3 platform:
 ```bash
 genome instrument-data list solexa --filter target_region_set_name='11111001 capture chip set'
 ``` 
 
-List only tumor Illumina data 
+List only tumor Illumina data:
 ```bash
 genome instrument-data list solexa --filter sample.common_name=tumor --show id,flow_cell_id,lane,index_sequence,sample_name,library_name,clusters | grep -v Pooled
 ```
 
-Show input BAM paths for all data and include some extra sample meta data
+Show input BAM paths for all data and include some extra sample metadata:
 ```bash
 genome instrument-data list solexa --show id,flow_cell_id,lane,index_sequence,sample_name,target_region_set_name,sample.common_name,sample.extraction_type,bam_path
 ```
 
-Show instrument data associated with a particular reference alignment model
+Show instrument data associated with a particular reference alignment model:
 ```bash
 genome model list --filter type_name="reference alignment"
 genome model instrument-data list --model='hcc1395-tumor-refalign-wgs'
 ```
 
-Show all instrument data that is technically compatible with a model
+Show all instrument data that is technically compatible with a model:
 ```bash
 genome model instrument-data list --model='hcc1395-tumor-refalign-wgs' --compatible
 ```
 
-Remove a lane of instrument data from a model
+Remove a lane of instrument data from a model:
 ```bash
 genome model instrument-data unassign --model='hcc1395-tumor-refalign-wgs' --instrument-data=2891323147
 ```
 
-Assign all instrument data to a model
+Assign all instrument data to a model:
 ```bash
 genome model instrument-data assign --all --model='hcc1395-tumor-refalign-wgs'
 ```
 
 #### Databases
-Various file based databases are imported and used in the GMS.  These are stored in github and imported during the installation and basic tutorial steps.  Once imported, the databases present in your system can queried as follows:
+Various file based databases are imported and used in the GMS.  These are stored in github and imported during the installation and basic tutorial steps.  Once imported, the databases present in your system can be queried as follows:
 
 ```bash
 genome db list
@@ -315,6 +315,7 @@ genome db list
 ### Exercises to perform after completing the HCC1395 analysis builds
 
 #### Finding the reference sequence fasta files for analysis
+List all models, show inputs on a reference-alignment model, find the reference sequence build associated with this model, query the system for the location of the reference sequence fasta file:
 ```bash
 genome model list
 genome model input show --model='hcc1395-normal-refalign-wgs'
@@ -324,6 +325,7 @@ perl -e 'use Genome; $reference_build=Genome::Model::Build->get(106942997); $ref
 ```
 
 #### Finding reference annotation files used for analysis
+List all models, show inputs on a reference-alignment model, find the reference annotation build associated with this model, query the system for the location of the reference annotation GTF file:
 ```bash
 genome model list
 genome model input show --model='hcc1395-normal-refalign-wgs'
@@ -335,7 +337,7 @@ perl -e 'use Genome; $annotation_build=Genome::Model::Build->get(124434505); $gt
 #### Updating models and builds
 You can create a model, launch a build and later decide that you would like to update that model.  For example, you might decide to use a different reference genome sequence, or newer transcript annotations, or add more lanes of data, etc.  To do such an update, you can make a copy of the model and change values or you can update the original model and simply launch a new build.
 
-Copy a model use a new processing-profile on the new model
+Copy an existing model and apply a new processing-profile to the new model:
 ```bash
 genome model input show 'hcc1395-tumor-refalign-wgs'
 genome model reference-alignment list --filter name='hcc1395-tumor-refalign-wgs'
@@ -343,7 +345,7 @@ genome processing-profile create reference-alignment --based-on=2635769 --read-a
 genome model copy "hcc1395-tumor-refalign-wgs" "name=hcc1395-tumor-refalign-wgs-new" "processing_profile=925fe6b09de247b397b1e3a77128dad9"
 ```
 
-Update inputs an existing model (note that processing-profile is not an input and can not be updated in this way) 
+Update inputs on an existing model (note that processing-profile is not an input and can not be updated in this manner): 
 ```bash
 genome model input show hcc1395-tumor-refalign-wgs
 genome model input remove hcc1395-tumor-refalign-wgs --name=instrument_data --value=2891322951
@@ -358,24 +360,24 @@ genome model clin-seq update-analysis --individual "common_name = 'TST1'" --samp
 
 #### Finding result directories, BAM files, and other output
 
-Find the input BAMs used for a reference-alignment model and then the resulting, merged, de-duplicated alignment BAM produced by BWA.  Note how we access the alignment result via the 'last succeeded build' of the model.
+Find the input BAMs used for a reference-alignment model and then the resulting, merged, de-duplicated alignment BAM produced by BWA.  Note how we must access the alignment result via the 'last succeeded build' of the model:
 ```bash
 genome model instrument-data list --model='hcc1395-normal-refalign-wgs' --show id,full_name,sample_name,bam_path
 genome model reference-alignment list --filter name='hcc1395-normal-refalign-wgs' --show last_succeeded_build.whole_rmdup_bam_file
 ```
 
-Find the input BAMs used for an RNA-seq alignment model and then the resulting alignment BAM produced by tophat
+Find the input BAMs used for an RNA-seq alignment model and then the resulting alignment BAM produced by tophat:
 ```bash
 genome model instrument-data list --model='hcc1395-normal-rnaseq' --show id,full_name,sample_name,bam_path
 genome model rna-seq list --filter name='hcc1395-normal-rnaseq' --show last_succeeded_build.alignment_result.bam_file
 ```
 
-Show the top-level path to all results for the last succeeded build of each model type.  Again note that we must access data directories via a specific build ... in this case the last succeeded build
+Show the top-level path to all results for the last succeeded build of each model type.  Again note that we must access data directories via a specific build ... in this case the last succeeded build:
 ```bash
 genome model list --filter 'type_name in ["reference alignment", "rna seq","somatic variation", "differential expression", "clin seq"]' --show name,last_succeeded_build.data_directory
 ```
 
-Show the top-level data directory for a single build 
+Show the top-level data directory for a single build:
 ```bash
 genome model reference-alignment list --filter name='hcc1395-tumor-refalign-wgs' --show name,last_succeeded_build.data_directory
 genome model rna-seq list --filter name='hcc1395-tumor-rnaseq' --show name,last_succeeded_build.data_directory
@@ -383,24 +385,24 @@ genome model somatic-variation list --filter name='hcc1395-somatic-wgs' --show n
 genome model differential-expression list --filter name='hcc1395-differential-expression' --show name,last_succeeded_build.data_directory
 genome model clin-seq list --filter name='hcc1395-clinseq' --show name,last_succeeded_build.data_directory
 ```
-Refer to the following link for more details on critical output files of each GMS pipeline
+Refer to the following link for more details on critical output files of each GMS pipeline:
 [Important results files in GMS builds](https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines)
 
 #### Querying input models from a somatic-variation or clin-seq/med-seq model
 In genome listing commands you can traverse objects by using '.' between method names. For example, in this way you can do the following: med-seq model -> underlying exome somatic variation model -> underlying tumor reference alignment model -> last succeeded build of that model -> bam file of that build. 
 
-Show the tumor and normal Exome reference alignment models used as input to an Exome somatic variation model
+Show the tumor and normal Exome reference alignment models used as input to an Exome somatic variation model:
 ```bash
 genome model somatic-variation list --filter name='hcc1395-somatic-exome' --show normal_model,tumor_model
 genome model somatic-variation list --filter name='hcc1395-somatic-exome' --show normal_model.last_complete_build.whole_rmdup_bam_file,tumor_model.last_complete_build.whole_rmdup_bam_file --style pretty
 ```
 
-Show the tumor and normal WGS reference alignment models used as input to the WGS somatic variation model of a med-seq model
+Show the tumor and normal WGS reference alignment models used as input to the WGS somatic variation model of a med-seq model:
 ```bash
 genome model clin-seq list  --filter name='hcc1395-clinseq' --show wgs_model.normal_model,wgs_model.tumor_model --style pretty
 ```
 
-Check the reference sequence builds being used by tumor and normal WGS alignments
+Check the reference sequence builds being used by tumor and normal WGS alignments:
 ```bash
 genome model clin-seq list  --filter name='hcc1395-clinseq' --show wgs_model.normal_model.reference_sequence_build,wgs_model.tumor_model.reference_sequence_build --style pretty
 ```
@@ -417,16 +419,16 @@ genome model clin-seq list  --filter name='hcc1395-clinseq' --show wgs_model.nor
 ```
 
 #### Genome model tools
-There are many genome model tools ('gmt') used in the GMS pipelines and many more that may not be used in a pipeline.  Following are some simple examples 
+There are many genome model tools ('gmt's) used in the GMS pipelines and many more that may not be used in a pipeline.  The following are some useful examples: 
 
-Run the GMS annotator on an example list of variants
+Run the GMS annotator on an example list of variants:
 ```bash
 wget http://genome.wustl.edu/pub/software/gms/testdata/GMS1/examples/example_variants.tsv
 grep -v chr example_variants.tsv > example_variants.noheader.tsv
 gmt annotate transcript-variants --annotation-filter=top --variant-file=example_variants.noheader.tsv --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --output-file='example_variants.annotated.tsv'
 ```
 
-Add read counts and variant allele frequencies to the annotated variants using some Exome BAMs
+Add read counts and variant allele frequencies to the annotated variants using some Exome BAMs:
 ```bash
 genome model list --filter 'name like "%refalign-exome%"' --show last_complete_build.whole_rmdup_bam_file
 perl -e 'use Genome; $reference_build=Genome::Model::Build->get(106942997); $ref_fasta_path = $reference_build->full_consensus_path('fa'); print "\n\n$ref_fasta_path\n\n";'
@@ -434,9 +436,9 @@ gmt analysis coverage add-readcounts --genome-build=/opt/gms/GMS1/fs/ams1102/inf
 ```
 
 #### Software results
-Software results are associated with most pipelines in the GMS.  These are independent results that are linked into particular builds that where appropriate can be used by subsequent builds of the same model, or even builds of different models.  This prevents unnecessary duplication of analyses.  For example, when a new aligner is used, an index of the reference genome must be built for that aligner.  This index is stored as a software result.  In the future if an alignment is being performed with the same aligner and parameters for that aligner, the previously build index will be retrieved as a software result.
+Software results are associated with most pipelines in the GMS.  These are independent results that are linked into particular builds that where appropriate can be used by subsequent builds of the same model, or even builds of different models.  This prevents unnecessary duplication of analyses.  For example, when a new aligner is used, an index of the reference genome must be built for that aligner.  This index is stored as a software result.  In the future, if an alignment is being performed with the same aligner and parameters for that aligner, the existing index will be retrieved as a software result.
 
-List all software results in the system
+List all software results in the system:
 ```bash
 ur list objects --subj Genome::SoftwareResult --show id,class
 ur list objects --subj Genome::SoftwareResult --show id,class,subclass_name,inputs,output_dir
@@ -447,10 +449,10 @@ Get all results for a particular reference sequence build and display basic resu
 perl -e 'use Genome; my @r = Genome::Model::Build::ReferenceSequence::AlignerIndex->get(reference_build_id=>106942997); foreach my $r (@r){$a_id=$r->id; $a_name=$r->aligner_name; $a_version=$r->aligner_version; $a_params=$r->aligner_params; $test_name=$r->test_name; print "$a_id\t$a_name\t$a_version\t$a_params\t$test_name\n"}';
 ```
 
-Create a mutation diagram or 'lollipop plot' for each gene mutation
+Create a mutation diagram or 'lollipop plot' for each gene mutation:
 ```bash
 gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --annotation='example_variants.annotated.tsv' --annotation-format=tgi
 ```
 
 ### Closing remarks
-The above examples, are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with genome commands can require experimentation to accumulate expertise over time.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
+The above examples, are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with GMS commands can require experimentation.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
