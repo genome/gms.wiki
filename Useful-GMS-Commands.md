@@ -1,17 +1,19 @@
 ## Introduction
-In the following sections we will go through many genome model system (GMS) commands that are useful for creating, running, monitoring and exploring analyses.  This tutorial assumes you have already completed GMS installation.  Some commands will be relevant with a fresh install.  some commands will assume that you have also downloaded our test data set.  The test data consists of WGS, exome, and RNA-seq data from HCC1395 and HCC1395/BL cell lines.  Finally, some command will only be relevant after you have successfully generated results from some test builds.  It is advised that you complete the installation and simple tutorial before getting into some of the more advanced commands here.  This document is provided as a reference and list of detailed examples.  There are many more possibilities than what is depicted here but the hope is that between these examples and the built in documentation you will be able to figure out most things needed to start using the GMS. 
+In the following sections we will go through many genome model system (GMS) commands that are useful for creating, running, monitoring and exploring analyses.  This tutorial assumes you have already completed the GMS installation.  Some commands will be relevant with a fresh install.  Some commands will assume that you have also downloaded our test data set (see installation document for details).  The test data consists of whole genome (WGS), exome, and RNA-seq data from HCC1395 and HCC1395/BL breast cancer cell lines.  Finally, some commands will only be relevant after you have successfully generated results from the test builds.  You should complete the installation and simple tutorial before getting into some of the more advanced commands here.  This document is provided as a reference.  There are many more possibilities than what is depicted here but the hope is that between these examples and the help documentation for each command, you will be able to figure out most things needed to use the GMS. 
 
-Many commands have abbreviated versions.  For example, 'genome model build view' can also be executed as 'gmbv'.  This convention is followed throughout the GMS and this document.
+Some commonly used commands have abbreviated versions.  For example, 'genome model build view' can also be executed as 'gmbv'.  This convention is followed throughout the GMS and this document.
 
-To view documentation on any command, simply run the command without options and add '--help' to the end.  For example, 'genome model build view --help'.
+To view documentation on any GMS command, simply run the command without options and add '--help' to the end.  For example, 'genome model build view --help'.
+
+Many commands, sub-commands, and options will also display by tab-completion.
 
 ### The GMS environment
 Some notes on the location of various GMS components.
 * /opt/gms/$SYS_ID is the location of all GMS software and results.  Where $SYS_ID is a unique 7 character alphanumeric string, randomly generated at install time.
 * /opt/gms/GMS1 is the location of the test data 
 * /opt/gms/$SYS_ID/db is the location of certain file based databases used during analysis (e.g. COSMIC)
-* /opt/gms/$SYS_ID/fs is where disk allocations for all analysis results are created. Results may be temporarily stored in /tmp but everything will eventually wind up here.
-* /opt/gms/$SYS_ID/sw is where all software, git repositories, packages, etc. related to the GMS system are. 
+* /opt/gms/$SYS_ID/fs is where disk allocations for all analysis results are stored.
+* /opt/gms/$SYS_ID/sw is where all software, git repositories, packages, etc. related to the GMS system are stored. 
 
 ## Example commands
 
