@@ -331,41 +331,51 @@ genome model instrument-data assign --model='HCC1395 Tumor SNP Array' --instrume
 Define tumor and normal WGS reference-alignment models to align all reads to the human genome reference sequence, perform germline variant calling, summarize coverage, and complete extensive quality assessments of the data:
 ```bash
 #normal
-genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 normal ref-align WGS'
-genome model instrument-data assign --model='HCC1395 normal ref-align WGS' --all
-genome model build start 'HCC1395 normal ref-align WGS' 
+genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 Normal Ref Align WGS'
+genome model instrument-data assign --model='HCC1395 Normal Ref Align WGS' --all
+genome model build start 'HCC1395 Normal Ref Align WGS' 
 
 #tumor
-genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 tumor ref-align WGS'
-genome model instrument-data assign --model='HCC1395 tumor ref-align WGS' --all
-genome model build start 'HCC1395 tumor ref-align WGS' 
+genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 Tumor Ref Align WGS'
+genome model instrument-data assign --model='HCC1395 Tumor Ref Align WGS' --all
+genome model build start 'HCC1395 Tumor Ref Align WGS' 
 ```
 
 Define tumor and normal Exome reference-alignment models.  Note the main difference from the previous models is that we must now specify additional inputs to define the regions targeted by the Exome capture reagent:
 ```bash
 #normal
-genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 normal ref-align Exome'
-genome model instrument-data assign --model='HCC1395 normal ref-align Exome' --all
-genome model build start 'HCC1395 normal ref-align Exome'
+genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 Normal Ref Align Exome'
+genome model instrument-data assign --model='HCC1395 Normal Ref Align Exome' --all
+genome model build start 'HCC1395 Normal Ref Align Exome'
 
 #tumor
-genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 tumor ref-align Exome'
-genome model instrument-data assign --model='HCC1395 tumor ref-align Exome' --all
-genome model build start 'HCC1395 tumor ref-align Exome'
+genome model define reference-alignment  --reference-sequence-build='106942997'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 Tumor Ref Align Exome'
+genome model instrument-data assign --model='HCC1395 Tumor Ref Align Exome' --all
+genome model build start 'HCC1395 Tumor Ref Align Exome'
 ```
 
 Define a somatic-variation model that compares tumor and normal to identify somatic variants.  Note that this model uses the reference-alignment models created above as inputs:
+```bash
+#WGS data
+genome model define somatic-variation  --processing-profile='Oct 2012 Default Somatic Variation WGS'  --normal-model='HCC1395 Normal Ref Align WGS'  --tumor-model='HCC1395 Tumor Ref Align WGS'  --annotation-build='124434505'  --previously-discovered-variations-build='127786607'  --subject='H_NJ-HCC1395-HCC1395'  --model-name='HCC1395 Somatic Variation WGS'
+genome model build start 'HCC1395 Somatic Variation WGS'
+
+#Exome data
+genome model define somatic-variation  --processing-profile='Oct 2012 Default Somatic Variation Exome'  --normal-model='HCC1395 Normal Ref Align Exome'  --tumor-model='HCC1395 Tumor Ref Align Exome'  --annotation-build='124434505'  --previously-discovered-variations-build='127786607'  --subject='H_NJ-HCC1395-HCC1395'  --model-name='HCC1395 somatic-variation Exome'
+genome model build start 'HCC1395 Somatic Variation Exome'
+```
 
 Define tumor and normal RNA-seq models to align all RNA-seq reads to the human reference sequence, perform transcript assembly, estimate isoform and gene expression, and complete extensive quality assessments of the data:
 ```bash
-#WGS data
-genome model define somatic-variation  --processing-profile='Oct 2012 Default Somatic Variation WGS'  --normal-model='HCC1395 normal ref-align WGS'  --tumor-model='HCC1395 tumor ref-align WGS'  --annotation-build='124434505'  --previously-discovered-variations-build='127786607'  --subject='H_NJ-HCC1395-HCC1395'  --model-name='HCC1395 somatic-variation WGS'
-genome model build start 'HCC1395 somatic-variation WGS'
+#normal
+genome model define rna-seq  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL_RNA'  --processing-profile='October 2012 Default Ovation V2 RNA-seq'  --model-name='HCC1395 Normal RNA-seq'
+genome model instrument-data assign --model='HCC1395 Normal RNA-seq' --all
+genome model build start 'HCC1395 Normal RNA-seq'
 
-#Exome data
-genome model define somatic-variation  --processing-profile='Oct 2012 Default Somatic Variation Exome'  --normal-model='HCC1395 normal ref-align Exome'  --tumor-model='HCC1395 tumor ref-align Exome'  --annotation-build='124434505'  --previously-discovered-variations-build='127786607'  --subject='H_NJ-HCC1395-HCC1395'  --model-name='HCC1395 somatic-variation WGS'
-genome model build start 'HCC1395 somatic-variation WGS'
-
+#tumor
+genome model define rna-seq  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_RNA'  --processing-profile='October 2012 Default Ovation V2 RNA-seq'  --model-name='HCC1395 Tumor RNA-seq'
+genome model instrument-data assign --model='HCC1395 Tumor RNA-seq' --all
+genome model build start 'HCC1395 Tumor RNA-seq'
 ```
 
 Define a differential expression model to compare expression of genes between tumor and normal:
