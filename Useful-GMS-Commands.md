@@ -306,11 +306,32 @@ genome model instrument-data assign --all --model='hcc1395-tumor-refalign-wgs'
 ```
 
 #### Databases
-Various file based databases are imported and used in the GMS.  These are stored in github and imported during the installation and basic tutorial steps.  Once imported, the databases present in your system can be queried as follows:
+Various file based databases are imported and used in the GMS.  These are stored in github and imported during the installation and basic tutorial steps.  Some of these databases are used as inputs on certain model types.  Once imported, the databases present in your system can be queried as follows:
 
 ```bash
 genome db list
 ```
+
+#### Defining new models
+Using various concepts and inputs described above the new section will review the creation of models of each type.  For illustration purposes we will re-create the models used in the HCC1395 demonstration analysis.
+
+Define tumor and normal WGS reference-alignment models to align all reads to the human genome reference sequence, perform germline variant calling, summarize coverage, and complete extensive quality assessments of the data:
+
+
+Define tumor and normal Exome reference-alignment models.  Note the main difference from the previous models is that we must now specify additional inputs to define the regions targeted by the Exome capture reagent:
+
+
+Define a somatic-variation model that compares tumor and normal to identify somatic variants.  Note that this model uses the reference-alignment models created above as inputs:
+
+
+Define tumor and normal RNA-seq models to align all RNA-seq reads to the human reference sequence, perform transcript assembly, estimate isoform and gene expression, and complete extensive quality assessments of the data:
+
+
+Define a differential expression model to compare expression of genes between tumor and normal:
+ 
+
+Define a med-seq (aka clin-seq) model to integrate WGS, exome and transcriptome data, to perform additional annotations, to create extensive visualizations of all somatic mutation types, and to assess druggability and clinical relevance of these events:
+
 
 ### Exercises to perform after completing the HCC1395 analysis builds
 
