@@ -1,6 +1,38 @@
 ## Introduction
 In the following sections we will go through many genome model system (GMS) commands that are useful for creating, running, monitoring and exploring analyses.  This tutorial assumes you have already completed the GMS installation.  Some commands will be relevant with a fresh install.  Some commands will assume that you have also downloaded our test data set (see installation document for details).  The test data consists of whole genome (WGS), exome, and RNA-seq data from HCC1395 and HCC1395/BL breast cancer cell lines.  Finally, some commands will only be relevant after you have successfully generated results from the test builds.  You should complete the installation and simple tutorial before getting into some of the more advanced commands here.  This document is provided as a reference.  There are many more possibilities than what is depicted here but the hope is that between these examples and the help documentation for each command, you will be able to figure out most things needed to use the standalone GMS (sGMS). 
 
+GMS commands follow a simple pattern. The top level program is genome and all other commands are subcommands of the genome command. Typing a command at the command line with either '--help' or no arguments will display available subcommands and a brief description of them. Subcommands with additional subcommands are indicated by an ellipsis next to the name (...) For example:
+```
+$ genome
+Sub-commands for genome:
+ analysis-project    ...  work with analysis projects
+ config              ...  commands that deal with analysis project configuration
+ db                  ...  external database interfaces
+ disk                ...  commands that work with allocations, volumes, etc
+ druggable-gene      ...  commands that work with druggable gene objects
+ feature-list        ...  work with feature-lists
+ individual          ...  work with individuals
+ instrument-data     ...  work with instrument data
+ library             ...  work with libraries
+ model               ...  commands that act on models
+ model-group         ...  work with model-groups
+ population-group    ...  work with population groups
+ processing-profile  ...  work with processing profiles.
+ project             ...  work with projects
+ project-part        ...  work with project parts
+ report                   work with reports
+ sample              ...  work with samples
+ search                   no description!!!: define 'doc' in the class definition for
+                           Genome::Command::Search
+ software-result     ...  commands that work with software results
+ subject             ...  works with subjects
+ sys                 ...  work with OS integration
+ task                ...  work with tasks
+ taxon               ...  work with taxons
+ tools               ...  bioinformatics tools for genomics
+ERROR: Please specify valid params for 'genome'.
+```
+
 Some commonly used commands have abbreviated versions.  For example, 'genome model build view' can also be executed as 'gmbv'.  This convention is followed throughout the GMS and this document.
 
 To view documentation on any GMS command, simply run the command without options and add '--help' to the end.  For example, 'genome model build view --help'.
@@ -104,7 +136,7 @@ genome library list --filter sample.common_name=tumor,sample.extraction_type=rna
 ```
 
 #### Models
-Genome models are a way of organizing and conceptualizing analyses.  A model may consist of a processing-profile, instrument data (e.g. lanes of Illumina sequence data), and other models used as input.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data to be aligned, and a reference-sequence model that contains the human reference genome sequence the data will be aligned to.  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features the GMS will be described in more detail below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
+Genome models are a way of organizing and conceptualizing analyses.  A model may consist of a processing-profile, instrument data (e.g. lanes of Illumina sequence data), and other models used as input.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data to be aligned, and a reference-sequence model that contains the human reference genome sequence the data will be aligned to.  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features of the GMS will be described in more detail below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
 
 List all models in the system:
 ```bash
@@ -527,7 +559,7 @@ gmt analysis coverage add-readcounts --genome-build=/opt/gms/GMS1/fs/ams1102/inf
 ```
 
 #### Software results
-Software results are associated with most pipelines in the GMS.  These are independent results that are linked into particular builds that where appropriate can be used by subsequent builds of the same model, or even builds of different models.  This prevents unnecessary duplication of analyses.  For example, when a new aligner is used, an index of the reference genome must be built for that aligner.  This index is stored as a software result.  In the future, if an alignment is being performed with the same aligner and parameters for that aligner, the existing index will be retrieved as a software result.
+Software results are associated with most pipelines in the GMS.  These are independent results that are linked into particular builds that, where appropriate, can be used by subsequent builds of the same model, or even builds of different models.  This prevents unnecessary duplication of analyses.  For example, when a new aligner is used, an index of the reference genome must be built for that aligner.  This index is stored as a software result.  In the future, if an alignment is being performed with the same aligner and parameters for that aligner, the existing index will be retrieved as a software result.
 
 List all software results in the system:
 ```bash
@@ -546,4 +578,4 @@ gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2
 ```
 
 ### Closing remarks
-The above examples, are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with GMS commands can require experimentation.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
+The above examples are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with GMS commands can require experimentation.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
