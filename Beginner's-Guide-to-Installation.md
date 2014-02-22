@@ -12,6 +12,12 @@ http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-i386.iso
 
 You will need to burn this image to a disk or copy to a usb device. You may need to configure your computer BIOS to allow booting from disk/usb.
 
+A good graphical guide for installing ubuntu exist here:
+https://help.ubuntu.com/community/GraphicalInstall
+
+A graphical guide for setting up your own partitions (as we will be doing) can be found here:
+http://askubuntu.com/questions/343268/how-to-use-manual-partitioning-during-installation
+
 ###Pre-installation options:
 You will be given the following options by the Ubuntu installer
 1. Download updates while installing - this is optional
@@ -22,9 +28,9 @@ You will be given the following options by the Ubuntu installer
 If installing for first time, create 'New Partition Table'. Otherwise change/edit/format as needed.
 A recommended set up might be configured as follows:
 * sda - three partitions:
-    * sda1 EFI boot (200MB)
-    * sda2 swap (64GB)
-    * sda3 ext4 / (choose this partition to install ubuntu) [format]
+    * sda1 - use as EFI boot (200MB)
+    * sda2 - use as swap (64GB)
+    * sda3 - use as ext4; set mount point to "/"; choose this partition to install ubuntu; format
 * sdb - single partition: sdb1 ext4 /tmp [format]
 * sdc - single partition: sdc1 ext4 /opt/gms [do not format if reinstalling to avoid re-download of data]
 * sda = Device for boot loader installation
