@@ -2,7 +2,7 @@
 This tutorial is part of a Beginner's Guide series that will walk a new user through the process of installing and running a small demonstration data set for review/evaluation purposes. The simplest path to installing the sGMS is on a fresh Ubuntu (Precise) box. Minimum system requirements and additional installation options can be found here: https://github.com/genome/gms/wiki/Install. 
 
 ##Installing Ubuntu
-First, obtain an installation disk for Ubuntu 12.04.3 LTS (PRECISE) from:
+First, obtain an installation image for Ubuntu 12.04.3 LTS (PRECISE) from:
 http://releases.ubuntu.com/precise/
 
 * For 64-bit processor (recommended) use:
@@ -10,21 +10,24 @@ http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-amd64.iso
 * For 32-bit processor use:
 http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-i386.iso
 
-###Installation options:
-1. Download updates while installing (optional)
-2. Install third-party software (optional but unnecessary)
+You will need to burn this image to a disk or copy to a usb device. You may need to configure your computer BIOS to allow booting from disk/usb.
+
+###Pre-installation options:
+You will be given the following options by the Ubuntu installer
+1. Download updates while installing - this is optional
+2. Install third-party software - this is optional
 3. Installation type - choose "Something else" (see "Setting up partitions")
 
 ###Setting up partitions
 If installing for first time, create 'New Partition Table'. Otherwise change/edit/format as needed.
 A recommended set up might be configured as follows:
-sda - three partitions:
-sda1 EFI boot (200MB)
-sda2 swap (64GB)
-sda3 ext4 / (choose this partition to install ubuntu) [format]
-sdb - single partition: sdb1 ext4 /tmp [format]
-sdc - single partition: sdc1 ext4 /opt/gms [do not format if reinstalling to avoid re-download of data]
-sda = Device for boot loader installation
+* sda - three partitions:
+** sda1 EFI boot (200MB)
+** sda2 swap (64GB)
+** sda3 ext4 / (choose this partition to install ubuntu) [format]
+* sdb - single partition: sdb1 ext4 /tmp [format]
+* sdc - single partition: sdc1 ext4 /opt/gms [do not format if reinstalling to avoid re-download of data]
+* sda = Device for boot loader installation
 
 Set name, computer name, username, and password. 
 Do not encrypt home folder.
