@@ -5,9 +5,9 @@ This tutorial is part of a Beginner's Guide series that will walk a new user thr
 First, obtain an installation disk for Ubuntu 12.04.3 LTS (PRECISE) from:
 http://releases.ubuntu.com/precise/
 
-For 64-bit processor (recommended) use:
+* For 64-bit processor (recommended) use:
 http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-amd64.iso
-For 32-bit processor use:
+* For 32-bit processor use:
 http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-i386.iso
 
 Installation options:
