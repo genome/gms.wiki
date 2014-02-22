@@ -12,26 +12,26 @@ http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-i386.iso
 
 You will need to burn this image to a disk or copy to a usb device. You may need to configure your computer BIOS to allow booting from disk/usb.
 
-A good graphical guide for installing ubuntu exist here:
+A good graphical guide for installing ubuntu exists here:
 https://help.ubuntu.com/community/GraphicalInstall
 
 A graphical guide for setting up your own partitions (as we will be doing) can be found here:
 http://askubuntu.com/questions/343268/how-to-use-manual-partitioning-during-installation
 
 ###Pre-installation options:
-You will be given the following options by the Ubuntu installer
+You will be given the following options by the Ubuntu installer:
 
 1. Download updates while installing - this is optional
 2. Install third-party software - this is optional
 3. Installation type - choose "Something else" (see "Setting up partitions")
 
 ###Setting up partitions
-If installing for first time, create 'New Partition Table'. Otherwise change/edit/format as needed.
+If installing for first time, choose 'New Partition Table'. Otherwise change/edit/format as needed.
 A recommended set up might be configured as follows:
 * sda - three partitions:
     * sda1 - use as EFI boot (200MB)
     * sda2 - use as swap (64000MB)
-    * sda3 - use as ext4; set mount point to "/"; choose this partition to install ubuntu; choose format option (all remaining space)
+    * sda3 - use as ext4; set mount point to "/"; choose this partition to install ubuntu; choose format option
 * sdb - single partition: 
     * sdb1 - use as ext4; set mount point to "/tmp"; choose format option
 * sdc - single partition:
@@ -40,7 +40,7 @@ A recommended set up might be configured as follows:
 
 ###Additional installation options
 
-1. Set name, computer name, username, and password. 
+1. Set name, computer name, username, and password as desired (take note of your password!)
 2. Do not encrypt home folder.
 
 ###First Ubuntu login
@@ -56,14 +56,15 @@ Before installing the GMS we will install a few missing/recommended packages
 All of the above can be installed with the following single command (enter password if prompted)
 ```sudo apt-get install git ssh make vim byobu```
 
+###Installing the GMS
+First, we will download the GMS installer. For non-development users do the following:
+```git clone https://github.com/genome/gms.git```
 
-
-In order to clone and be able to commit to GMS repo:
-Login to github.com, go to profile, SSH keys, Add SSH key.
-Follow instructions at: https://help.github.com/articles/generating-ssh-keys
-
-Clone git repo:
-git clone git@github.com:genome/gms.git
+If you wish to be able to commit to the GMS installer repo you will need to be given proper permissions and do the following:
+* Login to github.com, go to profile, SSH keys, Add SSH key.
+* Follow instructions at: https://help.github.com/articles/generating-ssh-keys
+* Clone the git repo:
+```git clone git@github.com:genome/gms.git```
 
 Install system:
 byobu
