@@ -30,17 +30,31 @@ If installing for first time, create 'New Partition Table'. Otherwise change/edi
 A recommended set up might be configured as follows:
 * sda - three partitions:
     * sda1 - use as EFI boot (200MB)
-    * sda2 - use as swap (64GB)
-    * sda3 - use as ext4; set mount point to "/"; choose this partition to install ubuntu; format
-* sdb - single partition: sdb1 ext4 /tmp [format]
-* sdc - single partition: sdc1 ext4 /opt/gms [do not format if reinstalling to avoid re-download of data]
-* sda = Device for boot loader installation
+    * sda2 - use as swap (64000MB)
+    * sda3 - use as ext4; set mount point to "/"; choose this partition to install ubuntu; choose format option (all remaining space)
+* sdb - single partition: 
+    * sdb1 - use as ext4; set mount point to "/tmp"; choose format option
+* sdc - single partition:
+    * sdc1 - use as ext4; set mount point to "/opt/gms"; choose format option UNLESS you are reinstalling GMS and do not wish to re-download
+* Device for boot loader installation - choose sda
 
-Set name, computer name, username, and password. 
-Do not encrypt home folder.
+###Additional installation options
 
-Installed git, ssh, make, etc:
-sudo apt-get install git ssh make vim byobu
+1. Set name, computer name, username, and password. 
+2. Do not encrypt home folder.
+
+###First Ubuntu login
+If the installation above succeeds you will be prompted to eject the installation media and reboot your system. You should end up at an Ubuntu linux login screen. Login using the username and password you chose above.
+
+Before installing the GMS we will install a few missing/recommended packages
+* git - The source code management system that we will use to download the GMS installer code
+* make - The make utility will be used for the actual installation of all necessary packages for GMS
+* ssh - Installing ssh will allow you to access this computer remotely (optional)
+* vim - A useful text editor (optional)
+* byobu - A useful utility to allow remote connection to terminal sessions (optional)
+
+All of the above can be installed with the following single command (enter password if prompted)
+```sudo apt-get install git ssh make vim byobu```
 
 
 
