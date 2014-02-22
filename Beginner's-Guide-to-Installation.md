@@ -54,19 +54,22 @@ Before installing the GMS we will install a few missing/recommended packages
 * byobu - A useful utility to allow remote connection to terminal sessions (optional)
 
 All of the above can be installed with the following single command (enter password if prompted)
+
 ```sudo apt-get install git ssh make vim byobu```
 
-###Installing the GMS
+###Downloading the GMS installer
 First, we will download the GMS installer. For non-development users do the following:
+
 ```git clone https://github.com/genome/gms.git```
 
 If you wish to be able to commit to the GMS installer repo you will need to be given proper permissions and do the following:
 * Login to github.com, go to profile, SSH keys, Add SSH key.
 * Follow instructions at: https://help.github.com/articles/generating-ssh-keys
 * Clone the git repo:
+
 ```git clone git@github.com:genome/gms.git```
 
-Install system:
+###Installing the GMS
 byobu
 cd gms
 make
