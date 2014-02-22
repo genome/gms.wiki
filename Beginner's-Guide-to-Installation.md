@@ -1,9 +1,8 @@
-A detailed beginner's guide will soon be added to walk a new user through the process of installation and running of a small demonstration data set for review/evaluation purposes.
+##Introduction
+This tutorial is part of a Beginner's Guide series that will walk a new user through the process of installing and running a small demonstration data set for review/evaluation purposes. The simplest path to installing the sGMS is on a fresh Ubuntu (Precise) box. Minimum system requirements and additional installation options can be found here: https://github.com/genome/gms/wiki/Install. 
 
-The simplest path to installing the sGMS is on a fresh Ubuntu (Precise) box. 
-
-Installing Ubuntu:
-Obtain an installation disk for Ubuntu 12.04.3 LTS (PRECISE) from:
+##Installing Ubuntu
+First, obtain an installation disk for Ubuntu 12.04.3 LTS (PRECISE) from:
 http://releases.ubuntu.com/precise/
 
 For 64-bit processor (recommended) use:
@@ -29,8 +28,7 @@ sda = Device for boot loader installation
 Set name, computer name, username, and password. 
 Do not encrypt home folder.
 
-git, ssh, make, etc were installed as per install instructions here:
-https://github.com/genome/gms
+Installed git, ssh, make, etc:
 sudo apt-get install git ssh make vim byobu
 
 
