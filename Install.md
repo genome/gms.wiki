@@ -13,6 +13,8 @@ The raw data and reference files needed for the tutorial below are made availabl
 
 Minimum System Requirements
 ------------
+To install the GMS you will need root/sudo access and a fast internet connection to download all packages and demonstration datasets (~700 Gb total)
+
 For testing or review purposes using the demonstration datasets we recommend (at minimum):
 * dual quad core @ 2.4GHz (64-bit)
 * 64GB ram
