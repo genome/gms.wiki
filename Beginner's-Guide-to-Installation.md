@@ -22,9 +22,9 @@ You will be given the following options by the Ubuntu installer
 If installing for first time, create 'New Partition Table'. Otherwise change/edit/format as needed.
 A recommended set up might be configured as follows:
 * sda - three partitions:
-*  sda1 EFI boot (200MB)
-*  sda2 swap (64GB)
-*  sda3 ext4 / (choose this partition to install ubuntu) [format]
+    * sda1 EFI boot (200MB)
+    * sda2 swap (64GB)
+    * sda3 ext4 / (choose this partition to install ubuntu) [format]
 * sdb - single partition: sdb1 ext4 /tmp [format]
 * sdc - single partition: sdc1 ext4 /opt/gms [do not format if reinstalling to avoid re-download of data]
 * sda = Device for boot loader installation
