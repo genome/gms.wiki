@@ -10,11 +10,12 @@ http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-amd64.iso
 * For 32-bit processor use:
 http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-i386.iso
 
-Installation options:
-1) Download updates while installing (optional)
-2) Install third-party software (optional but unnecessary)
-3) Installation type - choose "Something else"
+###Installation options:
+1. Download updates while installing (optional)
+2. Install third-party software (optional but unnecessary)
+3. Installation type - choose "Something else" (see "Setting up partitions")
 
+###Setting up partitions
 If installing for first time, create 'New Partition Table'. Otherwise change/edit/format as needed.
 A recommended set up might be configured as follows:
 sda - three partitions:
