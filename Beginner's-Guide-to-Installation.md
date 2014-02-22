@@ -20,6 +20,7 @@ http://askubuntu.com/questions/343268/how-to-use-manual-partitioning-during-inst
 
 ###Pre-installation options:
 You will be given the following options by the Ubuntu installer
+
 1. Download updates while installing - this is optional
 2. Install third-party software - this is optional
 3. Installation type - choose "Something else" (see "Setting up partitions")
