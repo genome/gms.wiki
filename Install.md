@@ -12,6 +12,34 @@ The raw data and reference files needed for the tutorial below are made availabl
 More detailed documentation and tutorials are available in the <a href="https://github.com/genome/gms/wiki">GMS wiki</a>
 
 
+System Requirements
+-------------------
+
+To install the GMS you will need root/sudo access and a fast internet connection to download all packages and demonstration datasets (~700 Gb total)
+
+Minimum System requirements for processing the example data through all pipelines:
+ * 100 GB for reference-related data used by pipelines
+ * 284 GB for test data
+ * 1 TB for the results (40x WGS tumor/normal, 1 lane of exome, 1 lane of tumor RNA, processing through MedSeq)
+ * 1 TB of /tmp space 
+ * 48+ GB of RAM
+ * 12+ cores
+ * 2 weeks of processing time for full analysis (varies)
+
+For running on full-sized data we recommend a single high-performance blade with:
+* ~80 processors
+* ~1TB ram
+* High performance storage system
+
+Or, a high performance cluster
+
+For testing or review purposes using the demonstration datasets we recommend (at minimum):
+ * dual quad core @ 2.4GHz (64-bit)
+ * 64GB ram
+ * 1 2TB 7200rpm 6Gb/s hd for operating system
+ * 1 2TB 7200rpm 6Gb/s hd for /tmp
+ * 1 3TB 7200rpm 6Gb/s hd for data (/opt/gms)
+
 Installation on Ubuntu 12.04
 ------------
 
@@ -266,34 +294,6 @@ To make a new set of models for that data once imported, this tool will walk you
 # use the common name you used during import ("individual.common_name")
 genome model clin-seq update-analysis --individual "common_name = 'TST1'"
 ```
-
-System Requirements
--------------------
-
-To install the GMS you will need root/sudo access and a fast internet connection to download all packages and demonstration datasets (~700 Gb total)
-
-Minimum System requirements for processing the example data through all pipelines:
- * 100 GB for reference-related data used by pipelines
- * 284 GB for test data
- * 1 TB for the results (40x WGS tumor/normal, 1 lane of exome, 1 lane of tumor RNA, processing through MedSeq)
- * 1 TB of /tmp space 
- * 48+ GB of RAM
- * 12+ cores
- * 2 weeks of processing time for full analysis (varies)
-
-For running on full-sized data we recommend a single high-performance blade with:
-* ~80 processors
-* ~1TB ram
-* High performance storage system
-
-Or, a high performance cluster
-
-For testing or review purposes using the demonstration datasets we recommend (at minimum):
- * dual quad core @ 2.4GHz (64-bit)
- * 64GB ram
- * 1 2TB 7200rpm 6Gb/s hd for operating system
- * 1 2TB 7200rpm 6Gb/s hd for /tmp
- * 1 3TB 7200rpm 6Gb/s hd for data (/opt/gms)
    
 Security
 --------
