@@ -3,6 +3,6 @@
 [[Explore Useful GMS Commands | Useful-GMS-Commands]]  
 
 
-### Quick navigation
+---------
 | [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
 |----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
