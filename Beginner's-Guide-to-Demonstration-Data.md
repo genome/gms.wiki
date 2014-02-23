@@ -13,7 +13,7 @@ After you have made these changes, reboot or send reboot signal (if working remo
 ```sudo reboot```
 
 ###Using the down-sampled data
-Rather than run this tutorial on the complete demonstration dataset (as described in the GMS paper) we offer the option to use an artificially down-sampled data set, for instructional purposes only. These down-sampled data were downloaded along with the complete dataset. The data set was created as follows:
+Rather than run this tutorial on the complete demonstration dataset (as described in the GMS paper) we offer the option to use an artificially down-sampled data set, for instructional purposes only. These down-sampled data should have been downloaded along with the complete dataset during GMS installation. The data set was created as follows:
 
 1. Sample 0.1% of total reads from all chromosomes
 2. Sample a similar number of reads from just chromosomes 21 and 22.
