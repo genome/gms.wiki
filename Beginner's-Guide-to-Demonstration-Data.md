@@ -1,7 +1,7 @@
 ##Introduction
-For demonstration purposes, we provide a set of small (down-sampled) bam files to illustrate running of commands and pipelines in a shorter time frame. Complete running of all pipelines may still take ~10 hours. This tutorial assumes that you are evaluating the system on "consumer hardware" with limited resources. However, we still recommend a system with at least 8 cpus, 64gb of ram, and three hard drives with at least 2TB of space each.
+For demonstration purposes, we provide a set of bam files to illustrate running of commands and pipelines. Complete running of all pipelines may take a few hours to several days. This tutorial assumes that you are evaluating the system on "consumer hardware" with limited resources. However, we still recommend a system with at least 8 cpus, 64gb of ram, and three hard drives with at least 2TB of space each.
 
-This tutorial assumes that you have completed the GMS installation as detailed in the [[Beginner's Guide to Installation | Beginner's-Guide-to-Installation]].
+This tutorial also assumes that you have completed the GMS installation as detailed in the [[Beginner's Guide to Installation | Beginner's-Guide-to-Installation]].
 
 ###Setting up the GMS installation for low resources 
 
@@ -11,3 +11,12 @@ This tutorial assumes that you have completed the GMS installation as detailed i
 After you have made these changes, reboot or send reboot signal (if working remotely):
 
 ```sudo reboot```
+
+###Using the down-sampled data
+Rather than run this tutorial on the complete demonstration dataset (as described in the GMS paper) we offer the option to use an artificially down-sampled data set, for instructional purposes only. These down-sampled data were downloaded along with the complete dataset. The data set was created as follows:
+
+1. Sample 0.1% of total reads from all chromosomes
+2. Sample a similar number of reads from just chromosomes 21 and 22.
+3. Extract all reads aligned to a targeted set of 50 genes representing all chromosomes.
+
+The reads from (1) ensure at least some minimum coverage across all windows of the genome. This is necessary to avoid errors from certain pipeline steps in whole genome somatic variation. The reads from (2) allow sufficient depth of a large enough region to identify some putative CNVs and SVs. The reads from (3) ensure sufficient depth for high-quality SNV and Indel calls to be made for at least some genes.
