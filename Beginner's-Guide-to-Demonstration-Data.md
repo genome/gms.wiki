@@ -36,7 +36,7 @@ During initial testing of the system you may find it necessary to start from scr
 
 ```genome sys gateway attach GMS1 --protocol ftp --rsync```
 
-###Running the GMS pipelines
+##Running the GMS pipelines
 
 First, we will build the genotype microarray models with the following commands:
 ```
