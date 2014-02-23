@@ -27,7 +27,9 @@ A helper script has been provided to replace the complete data files with down-s
 
 Another helper script can be run if you wish to restore the original data files:
 
-```~/gms/setup/restore_original_tst1_data.pl```
+```
+~/gms/setup/restore_original_tst1_data.pl
+```
 
 ###A note about re-installing the GMS
 During initial testing of the system you may find it necessary to start from scratch and re-install. To avoid re-downloading the data it is useful to keep /opt/gms on a separate partition and simply remount it. When repeating the install instructions, remember to restore the original demonstration data before rsyncing.
