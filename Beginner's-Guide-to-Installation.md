@@ -70,14 +70,19 @@ If you wish to be able to commit to the GMS installer repo you will need to be g
 ```git clone git@github.com:genome/gms.git```
 
 ###Installing the GMS
+First, start a byobu session. This will allow you to reattach to this session later if necessary. Then enter the new gms git repo and run the Makefile to install.
+```
 byobu
 cd gms
 make
+```
 
-If planning to run the small test datasets and physical resources are limited (e.g., only 8 cpus and 64gb ram:
-1) Set 'WF_LOW_RESOURCES=1' and GENOME_USER_EMAIL in /etc/genome.conf
-2) Set MXJ value for 'default' host to a larger number (e.g., to 48) instead of '!' in /opt/openlava-2.2/etc/lsb.hosts
-3) Set $job->resource->mem_request (e.g. to total_mem/48) in /Workflow/Dispatcher/Lsf.pm
+If you are planning to run the small test datasets and physical resources are limited (e.g., only 8 cpus and 64gb ram:
+
+1. Set 'WF_LOW_RESOURCES=1' and GENOME_USER_EMAIL in /etc/genome.conf
+2. Set MXJ value for 'default' host to a larger number (e.g., to 48) instead of '!' in /opt/openlava-2.2/etc/lsb.hosts
+3. Set $job->resource->mem_request (e.g. to total_mem/48) in /Workflow/Dispatcher/Lsf.pm
 
 After make finishes successfully, and you have made the changes above, reboot or send reboot signal (if working remotely):
-sudo reboot
+
+```sudo reboot```
