@@ -51,10 +51,12 @@ genome model build start "name='hcc1395-tumor-refalign-exome'"
 ```
 
 ###Tracking the progress of a build
-Each time you run a 'genome model build start' you may wish to follow the progress of this build. This can be done using several linux, openlava, and genome commands. If started successfully, the build ID will have been reported upon running the build start command. You can use this id to 'view' progress of the build. If you didn't take note of it you can find it by using a 'genome model build list' command or by searching/browsing in the web viewer.
+Each time you run a 'genome model build start' you may wish to follow the progress of the resulting build. This can be done using several linux, openlava, and genome commands. If started successfully, the build ID will have been reported upon running the 'build start' command. You can use this id to 'view' progress of the build. If you didn't take note of it you can find it by using a 'genome model build list' command or by searching/browsing in the web viewer.
 
 Let's see what builds we have underway. In this case I have limited the columns of output for display purposes. Run without the --show option to see a more detailed output.
 
 ```genome model build list --show id,model_id,model_name,run_by,status```
 
 ![genome model build view example](https://raw2.github.com/wiki/genome/gms/Images/gmbv_example.png)
+
+As you can see, there are several existing succeeded builds and two running builds. 
