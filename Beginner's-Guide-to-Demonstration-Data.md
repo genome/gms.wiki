@@ -57,3 +57,4 @@ Let's see what builds we have underway. In this case I have limited the columns 
 
 ```genome model build list --show id,model_id,model_name,run_by,status```
 
+![genome model build view example](https://raw2.github.com/wiki/genome/gms/Images/gmbv_example.png)
