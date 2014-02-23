@@ -84,7 +84,7 @@ Each time you run a 'genome model build start' command you may wish to follow th
 
 ![genome model build list example](https://raw2.github.com/wiki/genome/gms/Images/gmbl_example.png)
 
-Next, using the build ID and 'genome model build view' command we can see details of any of these builds. In this case, we are looking at part of the view report for a 'Running' exome reference alignment build including a detailed workflow.
+Next, using the build ID and 'genome model build view' command we can see details of any of these builds. In this case, we are looking at the report for a 'Running' exome reference alignment build. At top are general details about the build including the 'Data Directory' where all build data will be stored. The workflow section lists all steps in the pipeline and their current status. Finally, paths to error logs are shown for running steps and crashed steps (if any).
 
 ```genome model build view 77bf344b12d94186b7a19191fcfe65ea```
 
@@ -96,4 +96,4 @@ Each step in the workflow represents a job that is submitted to the job queue. W
 
 ###Trouble-shooting a failed build
 
-In progress...
+If a build fails it will be listed as "Failed" status when queried by 'genome model build list', 'genome model build view' or if selected in the web viewer. As described above, a 'genome model build view' for the failed build id will list failed steps in the workflow and provide paths to detailed error log files. This is normally the starting point for trouble-shooting a failed build. The nature of the error may indicate a problem with the input data or a bug in the software. Bugs can be submitted to https://github.com/genome/gms/issues
