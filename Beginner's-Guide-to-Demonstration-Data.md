@@ -42,7 +42,7 @@ genome model build start "name='hcc1395-tumor-snparray'"
 ```
 
 This should look something like:
-![genome model build start example](https://raw2.github.com/wiki/genome/gms/Images/gmbl_example.png)
+![genome model build start example](https://raw2.github.com/wiki/genome/gms/Images/gmbs_example.png)
 
 Once those have completed, let's start exome reference alignments:
 ```
