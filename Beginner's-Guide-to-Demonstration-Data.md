@@ -52,7 +52,7 @@ When exome reference alignments have completely successfully we can run the exom
 genome model build start "name='hcc1395-somatic-exome'"
 ```
 
-Again, once that is completed we can repeat the process for WGS reference alignments:
+Again, once that is completed we can repeat the pattern for WGS reference alignments:
 ```
 genome model build start "name='hcc1395-normal-refalign-wgs'"
 genome model build start "name='hcc1395-tumor-refalign-wgs'"
