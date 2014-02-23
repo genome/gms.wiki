@@ -155,3 +155,7 @@ genome sys gateway attach GMS1 --protocol ftp --rsync
 
 The above will mount a local copy of the GMS1 data on your system at /opt/gms/GMS1.
 **WARNING**: This data set is ~385 GB.
+
+--------
+| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
+|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
