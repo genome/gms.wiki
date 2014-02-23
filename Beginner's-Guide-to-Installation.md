@@ -63,9 +63,9 @@ First, we will download the GMS installer. For non-development users do the foll
 ```git clone https://github.com/genome/gms.git```
 
 If you wish to be able to commit to the GMS installer repo you will need to be given proper permissions and do the following:
-* Login to github.com, go to profile, SSH keys, Add SSH key.
+* Login to github.com, go to 'profile' -> 'SSH keys' -> 'Add SSH key'.
 * Follow instructions at: https://help.github.com/articles/generating-ssh-keys
-* Clone the git repo:
+* Clone the git repo as follows:
 
 ```git clone git@github.com:genome/gms.git```
 
