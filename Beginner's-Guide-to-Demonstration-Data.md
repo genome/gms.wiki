@@ -49,3 +49,7 @@ Once those have completed, let's start exome reference alignments:
 genome model build start "name='hcc1395-normal-refalign-exome'"
 genome model build start "name='hcc1395-tumor-refalign-exome'"
 ```
+
+###Tracking the progress of a build
+Each time you run a 'genome model build start' you may wish to follow the progress of this build. This can be done using several linux, openlava, and genome commands. If started successfully, the build ID will have been reported upon running the build start command. You can use this id to 'view' progress of the build. If you didn't take note of it you can find it by using a 'genome model build list' command or by searching/browsing in the web viewer.
+
