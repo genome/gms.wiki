@@ -78,13 +78,13 @@ genome model build start "name='hcc1395-differential-expression'"
 ```
 
 ###Tracking the progress of a build
-Each time you run a 'genome model build start' you may wish to follow the progress of the resulting build. This can be done using several linux, openlava, and genome commands. If started successfully, the build ID will have been reported upon running the 'build start' command. You can use this id to 'view' progress of the build. If you didn't take note of it you can find it by using a 'genome model build list' command or by searching/browsing in the web viewer. Let's see what builds we currently have underway. In this case I have limited the columns of output for display purposes. Run without the --show option to see a more detailed output. As you can see, there are several existing succeeded builds and two running builds.
+Each time you run a 'genome model build start' command you may wish to follow the progress of the resulting build. This can be done using several linux, openlava, and genome commands. If started successfully, the build ID will have been reported upon running the 'build start' command. You can use this id to 'view' progress of the build. If you didn't take note of it you can find it by using a 'genome model build list' command or by searching/browsing in the web viewer. Let's see what builds we currently have underway. In this case I have limited the columns of output for display purposes. Run without the --show option to see a more detailed output. As you can see, there are several existing succeeded builds and two running builds.
 
 ```genome model build list --show id,model_id,model_name,run_by,status```
 
 ![genome model build list example](https://raw2.github.com/wiki/genome/gms/Images/gmbl_example.png)
 
-Next, using the build ID and 'genome model build view' command we can see details of any of these builds. In this case, we are looking at part of the view report for a 'Running' exome reference alignment build including a detailed workflow. 
+Next, using the build ID and 'genome model build view' command we can see details of any of these builds. In this case, we are looking at part of the view report for a 'Running' exome reference alignment build including a detailed workflow.
 
 ```genome model build view 77bf344b12d94186b7a19191fcfe65ea```
 
