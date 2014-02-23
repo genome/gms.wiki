@@ -80,3 +80,89 @@ make
 After make finishes successfully, reboot or send reboot signal (if working remotely):
 
 ```sudo reboot```
+
+Initial Sanity Checks
+-------------
+
+The following checks can be made after logging into the GMS:
+
+```bash
+lsid                      # You should see the openlava cluster identification
+lsload                    # You should see a report of available resources
+bjobs                     # You should not have any unfinished jobs yet
+bsub 'sleep 60'           # You should be able to submit a job to openlava (run bjobs again to see it)
+bhosts                    # You should see one host
+bqueues                   # You should see four queues
+genome disk group list    # You should see four disk groups
+genome disk volume list   # You should see at least one volume for your local drive
+genome sys gateway list   # You should see two gateways, one for your new home system and one for the test data "GMS1"
+```
+
+Your New System:
+-------------
+
+Each GMS has a unique ID:
+
+```bash
+cat /etc/genome/sysid
+echo $GENOME_SYS_ID
+```
+
+The entire installation lives in a directory with the ID embedded:
+
+```bash
+echo $GENOME_HOME # /opt/gms/$GENOME_SYS_ID
+```
+
+The initial system has one node, and that node has only its local disk on which to perform analysis.  
+To expand the system to multiple nodes, add disks, or use network-attached storage, see the secion below
+System Expansion.
+
+
+Usage
+-----
+
+To install the full set of example human cancer data, including reference sequences and annotation data sets:
+
+```bash
+# download
+wget http://genome.wustl.edu/pub/software/gms/testdata/GMS1/export/18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
+    
+# import
+genome model import metadata 18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
+  
+# list the data you just imported
+genome taxon list
+genome individual list
+genome sample list
+genome library list
+genome instrument-data list solexa
+    
+# list the pre-defined models (no results yet ... you will launch these and generate results)
+genome model list
+    
+# list the processing profiles associated with those models
+genome processing-profile list reference-alignment
+genome processing-profile list somatic-variation
+genome processing-profile list rna-seq
+genome processing-profile list differential-expression    
+genome processing-profile list clin-seq
+```
+
+You now have metadata about reads from GMS1 in your system, but no access to the real underlying 
+files (reads, alignments, variant calls).
+
+This will allow you to attach GMS1 disks so you can process the data.
+
+```bash
+genome sys gateway attach GMS1
+```
+
+The above will mount GMS1 data on your system at /opt/gms/GMS1.
+
+If you would prefer to have a local copy the GMS1 data rather than mount it via FTP (highly recommended), use this:
+**WARNING**: This data set is 385 GB.  It may consume considerable bandwidth and be very slow to install.
+
+```bash
+genome sys gateway attach GMS1 --protocol ftp --rsync
+```
