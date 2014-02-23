@@ -1,4 +1,4 @@
-The Genome Modelling System(GMS) is the genome analysis platform developed at The Genome Institute at Washington University, St Louis. This wiki documents the standalone version of the GMS(sGMS) which is a freely downloadable version of the GMS.
+The Genome Modelling System(GMS) is the genome analysis platform developed at The Genome Institute at Washington University, St Louis. This wiki documents the standalone version of the GMS (sGMS) which is a freely downloadable version of the GMS.
 
 ## Quick navigation
 | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]]|
