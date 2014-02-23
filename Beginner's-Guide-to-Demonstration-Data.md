@@ -62,3 +62,9 @@ Next, using the build ID and 'genome model build view' command we can see detail
 ```genome model build view 77bf344b12d94186b7a19191fcfe65ea```
 
 ![genome model build view sample](https://raw2.github.com/wiki/genome/gms/Images/gmbv_example.png)
+
+Each step in the workflow represents a job that is submitted to the job queue. With the ovenlava 'bjobs' command we can see what jobs have been submitted to the queue and their status.  
+
+###Trouble-shooting a failed build
+
+In progress...
