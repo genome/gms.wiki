@@ -34,7 +34,7 @@ genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
 
 ##Running the GMS pipelines
-
+###Starting a build
 First, we will build the genotype microarray models with the following commands:
 ```
 genome model build start "name='hcc1395-normal-snparray'"
