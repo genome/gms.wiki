@@ -57,6 +57,8 @@ All of the above can be installed with the following single command (enter passw
 
 ```sudo apt-get install git ssh make vim byobu```
 
+##Installing the Genome Model System (GMS)
+
 ###Downloading the GMS installer
 First, we will download the GMS installer. For non-development users do the following:
 
