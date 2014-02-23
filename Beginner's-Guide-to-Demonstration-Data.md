@@ -63,7 +63,7 @@ Next, using the build ID and 'genome model build view' command we can see detail
 
 ![genome model build view sample](https://raw2.github.com/wiki/genome/gms/Images/gmbv_example.png)
 
-Each step in the workflow represents a job that is submitted to the job queue. With the ovenlava 'bjobs' command we can see what jobs have been submitted to the queue and their status.  
+Each step in the workflow represents a job that is submitted to the job queue. With the ovenlava 'bjobs' command we can see what jobs have been submitted to the queue and their status. As you can see, at the moment there are 13 jobs in the queue, all running concurrently. You can also use 'bhosts' to get a general summary of status in the queue and the linux command 'top' to see what jobs are actually running on the system. 
 
 ![bjobs example](https://raw2.github.com/wiki/genome/gms/Images/bjobs_example.png)
 
