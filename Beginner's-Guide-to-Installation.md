@@ -81,9 +81,7 @@ After make finishes successfully, reboot or send reboot signal (if working remot
 
 ```sudo reboot```
 
-Initial Sanity Checks
--------------
-
+###Initial Sanity Checks
 The following checks can be made after logging into the GMS:
 
 ```bash
@@ -98,8 +96,7 @@ genome disk volume list   # You should see at least one volume for your local dr
 genome sys gateway list   # You should see two gateways, one for your new home system and one for the test data "GMS1"
 ```
 
-Your New System:
--------------
+###Your New System:
 
 Each GMS has a unique ID:
 
@@ -119,9 +116,7 @@ To expand the system to multiple nodes, add disks, or use network-attached stora
 System Expansion.
 
 
-Usage
------
-
+###Usage
 To install the full set of example human cancer data, including reference sequences and annotation data sets:
 
 ```bash
@@ -150,19 +145,11 @@ genome processing-profile list clin-seq
 ```
 
 You now have metadata about reads from GMS1 in your system, but no access to the real underlying 
-files (reads, alignments, variant calls).
-
-This will allow you to attach GMS1 disks so you can process the data.
-
-```bash
-genome sys gateway attach GMS1
-```
-
-The above will mount GMS1 data on your system at /opt/gms/GMS1.
-
-If you would prefer to have a local copy the GMS1 data rather than mount it via FTP (highly recommended), use this:
-**WARNING**: This data set is 385 GB.  It may consume considerable bandwidth and be very slow to install.
+files (reads, alignments, variant calls). To download a copy of this data:
 
 ```bash
 genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
+
+The above will mount GMS1 data on your system at /opt/gms/GMS1.
+**WARNING**: This data set is ~385 GB.
