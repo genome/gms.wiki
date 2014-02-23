@@ -585,3 +585,7 @@ gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2
 
 ### Closing remarks
 The above examples are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with GMS commands can require experimentation.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
+
+--------
+| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
+|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
