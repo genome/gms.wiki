@@ -43,3 +43,9 @@ First, we will build the genotype microarray models with the following commands:
 genome model build start "name='hcc1395-normal-snparray'"
 genome model build start "name='hcc1395-tumor-snparray'"
 ```
+
+Once those have completed, let's start exome reference alignments:
+```
+genome model build start "name='hcc1395-normal-refalign-exome'"
+genome model build start "name='hcc1395-tumor-refalign-exome'"
+```
