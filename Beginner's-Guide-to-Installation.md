@@ -18,7 +18,7 @@ https://help.ubuntu.com/community/GraphicalInstall
 A graphical guide for setting up your own partitions (as we will be doing) can be found here:
 http://askubuntu.com/questions/343268/how-to-use-manual-partitioning-during-installation
 
-###Pre-installation options:
+###Pre-installation options
 You will be given the following options by the Ubuntu installer:
 
 1. Download updates while installing - this is optional
@@ -98,7 +98,7 @@ genome disk volume list   # You should see at least one volume for your local dr
 genome sys gateway list   # You should see two gateways, one for your new home system and one for the test data "GMS1"
 ```
 
-###Your New System:
+###Your New System
 
 Each GMS has a unique ID:
 
