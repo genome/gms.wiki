@@ -59,4 +59,4 @@ Let's see what builds we have underway. In this case I have limited the columns 
 
 ![genome model build view example](https://raw2.github.com/wiki/genome/gms/Images/gmbv_example.png)
 
-As you can see, there are several existing succeeded builds and two running builds. 
+As you can see, there are several existing succeeded builds and two running builds. Using the build ID we can see details of any of these builds.
