@@ -63,4 +63,4 @@ As you can see, there are several existing succeeded builds and two running buil
 
 ```genome model build view 77bf344b12d94186b7a19191fcfe65ea```
 
-![genome model build view example](https://raw2.github.com/wiki/genome/gms/Images/gmbv_example.png)
+![genome model build view example](https://raw2.github.com/wiki/genome/gms/Images/gmbl_example.png)
