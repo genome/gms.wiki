@@ -6,7 +6,7 @@ This tutorial also assumes that you have completed the GMS installation as detai
 ###Setting up the GMS installation for low resources 
 
 1. Set 'WF_LOW_RESOURCES=1' and GENOME_USER_EMAIL in /etc/genome.conf
-2. Set MXJ value for 'default' host to a larger number (e.g., to 48) instead of '!' in /opt/openlava-2.2/etc/lsb.hosts
+2. Set MXJ value for 'default' host to a larger number (e.g., to 64) instead of '!' in /opt/openlava-2.2/etc/lsb.hosts
 
 After you have made these changes, reboot or send reboot signal (if working remotely):
 
