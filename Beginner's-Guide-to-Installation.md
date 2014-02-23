@@ -112,8 +112,8 @@ echo $GENOME_HOME # /opt/gms/$GENOME_SYS_ID
 ```
 
 The initial system has one node, and that node has only its local disk on which to perform analysis.  
-To expand the system to multiple nodes, add disks, or use network-attached storage, see the secion below
-System Expansion.
+To expand the system to multiple nodes, add disks, or use network-attached storage, see the documentation on
+System Expansion (**DOCUMENT AND LINK FROM HERE**).
 
 
 ###Usage
@@ -145,11 +145,11 @@ genome processing-profile list clin-seq
 ```
 
 You now have metadata about reads from GMS1 in your system, but no access to the real underlying 
-files (reads, alignments, variant calls). To download a copy of this data:
+files (e.g., raw reads in bam files). To download a copy of this data:
 
 ```bash
 genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
 
-The above will mount GMS1 data on your system at /opt/gms/GMS1.
+The above will mount a local copy of the GMS1 data on your system at /opt/gms/GMS1.
 **WARNING**: This data set is ~385 GB.
