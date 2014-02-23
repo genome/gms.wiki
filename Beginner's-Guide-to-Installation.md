@@ -1,5 +1,5 @@
 ##Introduction
-This tutorial is part of a Beginner's Guide series that will walk a new user through the process of installing and running a small demonstration data set for review/evaluation purposes. The simplest path to installing the sGMS is on a fresh Ubuntu (Precise) box. Minimum system requirements and additional installation options can be found here: https://github.com/genome/gms/wiki/Install. 
+This tutorial is part of a Beginner's Guide series that will walk a new user through the process of installing and running a small demonstration data set for review/evaluation purposes. The simplest path to installing the sGMS is on a fresh Ubuntu (Precise) box. Minimum system requirements and additional installation options are also available on the [Install](https://github.com/genome/gms/wiki/Install) page. 
 
 ##Installing Ubuntu
 First, obtain an installation image for Ubuntu 12.04.3 LTS (PRECISE) from:
