@@ -22,9 +22,11 @@ Rather than run this tutorial on the complete demonstration dataset (as describe
 The reads from (1) ensure at least some minimum coverage across all windows of the genome. This is necessary to avoid errors from certain pipeline steps in whole genome somatic variation. The reads from (2) allow sufficient depth of a large enough region to identify some putative CNVs and SVs. The reads from (3) ensure sufficient depth for high-quality SNV and Indel calls to be made for at least some genes.
 
 A helper script has been provided to replace the complete data files with down-sampled data files:
+
 ```~/gms/setup/use_sampled_tst1_data.pl --ds=1000```
 
 Another helper script can be run if you wish to restore the original data files:
+
 ```~/gms/setup/restore_original_tst1_data.pl```
 
 ###A note about re-installing the GMS
