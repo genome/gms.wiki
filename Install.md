@@ -335,3 +335,7 @@ copying it, providing centralization of metdata, while distributiong load, and k
 At its most extreme, in an environment that requires per-user security, each user could install a GMS independently, 
 and use the "federation" capabilities to attach the systems of co-workers, share data, and peform larger scale analysis
 entirely within that framework. 
+
+---------
+| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
+|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
