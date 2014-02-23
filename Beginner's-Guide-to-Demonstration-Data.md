@@ -62,4 +62,5 @@ Let's see what builds we have underway. In this case I have limited the columns 
 As you can see, there are several existing succeeded builds and two running builds. Using the build ID we can see details of any of these builds.
 
 ```genome model build view 77bf344b12d94186b7a19191fcfe65ea```
+
 ![genome model build view sample](https://raw2.github.com/wiki/genome/gms/Images/gmbv_example.png)
