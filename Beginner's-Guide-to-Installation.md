@@ -77,12 +77,6 @@ cd gms
 make
 ```
 
-If you are planning to run the small test datasets and physical resources are limited (e.g., only 8 cpus and 64gb ram:
-
-1. Set 'WF_LOW_RESOURCES=1' and GENOME_USER_EMAIL in /etc/genome.conf
-2. Set MXJ value for 'default' host to a larger number (e.g., to 48) instead of '!' in /opt/openlava-2.2/etc/lsb.hosts
-3. Set $job->resource->mem_request (e.g. to total_mem/48) in /Workflow/Dispatcher/Lsf.pm
-
-After make finishes successfully, and you have made the changes above, reboot or send reboot signal (if working remotely):
+After make finishes successfully, reboot or send reboot signal (if working remotely):
 
 ```sudo reboot```
