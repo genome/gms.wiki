@@ -25,16 +25,13 @@ A helper script has been provided to replace the complete data files with down-s
 
 ```~/gms/setup/use_sampled_tst1_data.pl --ds=1000```
 
-Another helper script can be run if you wish to restore the original data files:
+###A note about re-installing the GMS
+Another helper script can be run if you wish to restore the original data files. During initial testing of the system you may find it necessary to start from scratch and re-install. To avoid re-downloading the data it is useful to keep '/opt/gms' on a separate partition and simply remount it during ubuntu installation. When repeating the GMS install instructions, remember to restore the original demonstration data before rsyncing.
 
 ```
 ~/gms/setup/restore_original_tst1_data.pl
+genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
-
-###A note about re-installing the GMS
-During initial testing of the system you may find it necessary to start from scratch and re-install. To avoid re-downloading the data it is useful to keep '/opt/gms' on a separate partition and simply remount it during ubuntu installation. When repeating the GMS install instructions, remember to restore the original demonstration data before rsyncing with:
-
-```genome sys gateway attach GMS1 --protocol ftp --rsync```
 
 ##Running the GMS pipelines
 
@@ -49,6 +46,23 @@ Once those have completed, let's start exome reference alignments:
 genome model build start "name='hcc1395-normal-refalign-exome'"
 genome model build start "name='hcc1395-tumor-refalign-exome'"
 ```
+
+When exome reference alignments have completely successfully we can run the exome somatic variation pipeline:
+```
+genome model build start "name='hcc1395-somatic-exome'"
+```
+
+Again, once that is completed we can repeat the process for WGS reference alignments:
+```
+genome model build start "name='hcc1395-normal-refalign-wgs'"
+genome model build start "name='hcc1395-tumor-refalign-wgs'"
+```
+
+And, then WGS somatic variation:
+```
+genome model build start "name='hcc1395-somatic-wgs'"
+```
+
 
 ###Tracking the progress of a build
 Each time you run a 'genome model build start' you may wish to follow the progress of the resulting build. This can be done using several linux, openlava, and genome commands. If started successfully, the build ID will have been reported upon running the 'build start' command. You can use this id to 'view' progress of the build. If you didn't take note of it you can find it by using a 'genome model build list' command or by searching/browsing in the web viewer. Let's see what builds we currently have underway. In this case I have limited the columns of output for display purposes. Run without the --show option to see a more detailed output. As you can see, there are several existing succeeded builds and two running builds.
