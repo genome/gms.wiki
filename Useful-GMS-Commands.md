@@ -1,7 +1,7 @@
 ## Introduction
 In the following sections we will go through many genome model system (GMS) commands that are useful for creating, running, monitoring and exploring analyses.  This tutorial assumes you have already completed the GMS installation.  Some commands will be relevant with a fresh install.  Some commands will assume that you have also downloaded our test data set (see installation document for details).  The test data consists of whole genome (WGS), exome, and RNA-seq data from HCC1395 and HCC1395/BL breast cancer cell lines.  Finally, some commands will only be relevant after you have successfully generated results from the test builds.  You should complete the installation and simple tutorial before getting into some of the more advanced commands here.  This document is provided as a reference.  There are many more possibilities than what is depicted here but the hope is that between these examples and the help documentation for each command, you will be able to figure out most things needed to use the standalone GMS (sGMS). 
 
-GMS commands follow a simple pattern. The top level program is genome and all other commands are subcommands of the genome command. Typing a command at the command line with either '--help' or no arguments will display available subcommands and a brief description of them. Subcommands with additional subcommands are indicated by an ellipsis next to the name (...) For example:
+GMS commands follow a simple pattern. The top level program is `genome` and all other commands are subcommands of the genome command. Typing a command at the command line with either `--help` or no arguments will display available subcommands and a brief description of them. Subcommands with additional subcommands are indicated by an ellipsis next to the name (...) For example:
 ```
 $ genome
 Sub-commands for genome:
@@ -33,19 +33,19 @@ Sub-commands for genome:
 ERROR: Please specify valid params for 'genome'.
 ```
 
-Some commonly used commands have abbreviated versions.  For example, 'genome model build view' can also be executed as 'gmbv'.  This convention is followed throughout the GMS and this document.
+Some commonly used commands have abbreviated versions.  For example, `genome model build view` can also be executed as 'gmbv'.  This convention is followed throughout the GMS and this document.
 
-To view documentation on any GMS command, simply run the command without options and add '--help' to the end.  For example, 'genome model build view --help'.
+To view documentation on any GMS command, simply run the command without options and add `--help` to the end.  For example, `genome model build view --help`.
 
 Many commands, sub-commands, and options will also display by tab-completion. In many of the GMS lister commands used below, multiple output styles can be selected.  Most listers allow filtering where a query can be constructed with an 'SQL like' syntax.
 
 ### The GMS environment
 Some notes on the location of various GMS components.
-* /opt/gms/$SYS_ID is the location of all GMS software and results.  Where $SYS_ID is a unique 7 character alphanumeric string, randomly generated at install time.
+* /opt/gms/$GENOME_SYS_ID is the location of all GMS software and results.  Where $SYS_ID is a unique 7 character alphanumeric string, randomly generated at install time.
 * /opt/gms/GMS1 is the location of the test data 
-* /opt/gms/$SYS_ID/db is the location of certain file based databases used during analysis (e.g. COSMIC)
-* /opt/gms/$SYS_ID/fs is where disk allocations for all analysis results are stored.
-* /opt/gms/$SYS_ID/sw is where all software, git repositories, packages, etc. related to the GMS system are stored. 
+* /opt/gms/$GENOME_SYS_ID/db is the location of certain file based databases used during analysis (e.g. COSMIC)
+* /opt/gms/$GENOME_SYS_ID/fs is where disk allocations for all analysis results are stored.
+* /opt/gms/$GENOME_SYS_ID/sw is where all software, git repositories, packages, etc. related to the GMS system are stored. 
 
 ## Example commands
 
@@ -136,7 +136,7 @@ genome library list --filter sample.common_name=tumor,sample.extraction_type=rna
 ```
 
 #### Models
-Genome models are a way of organizing and conceptualizing analyses.  A model may consist of a processing-profile, instrument data (e.g. lanes of Illumina sequence data), and other models used as input.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data to be aligned, and a reference-sequence model that contains the human reference genome sequence the data will be aligned to.  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features of the GMS will be described in more detail below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
+Genome models are a way of organizing and conceptualizing analyses.  It represents a particular conclusion about a genome given a particular set of input data and a given "processing profile".  A model may take instrument data (e.g. lanes of Illumina sequence data), annotation, reference sequences or other relevant inputs.  For example, a reference-alignment model might consist of a processing-profile describing alignment with BWA, three lanes of Illumina instrument data to be aligned, and a reference sequence representing the our prior expectations about humans in general.  (The reference sequence is itself model constructed by other means.)  A processing-profile is a description or refinement of how the analysis of a model is to be performed.  A 'build' is an attempt to perform the analysis described in a model.  Builds, processing-profiles and other features of the GMS will be described in more detail below.  Also please refer to the GMS manuscript and supplementary materials for detailed descriptions of GMS concepts.
 
 List all models in the system:
 ```bash
@@ -289,7 +289,7 @@ genome feature-list list
 ```
 
 #### Instrument data
-Instrument data are single pieces of data from some high-throughput platform.  In the GMS we use primarily Illumina sequence data and genotype microarray data.  A single piece of Illumina instrument data is usually a single lane from a flowcell.  If multiple samples were pooled, indexed and sequenced in a single lane, there will be one piece of instrument data for each lane/index combination.  Note that exome or other capture data is defined as such by the presence of a 'target_region_set_name' associated with the instrument data.  Whole genome data and RNA-seq data will not have a target region set associated with it. 
+Instrument data are single pieces of data from some high-throughput platform.  In the GMS we use primarily Illumina sequence data and genotype microarray data.  A single piece of Illumina instrument data is usually a single lane from a flowcell.  If multiple samples were pooled, indexed and sequenced in a single lane, there will be one piece of instrument data for each lane/index combination.  Note that exome or other capture data is defined as such by the presence of a `target_region_set_name` associated with the instrument data.  Whole genome data and RNA-seq data will not have a target region set associated with it. 
 
 List all Illumina instrument data in the system:
 ```bash
