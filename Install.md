@@ -32,6 +32,7 @@ For testing or review purposes using the demonstration datasets we recommend (at
 
 Installation on Ubuntu 12.04
 ------------
+Be sure to log out and back in after install.  You will need the system to recognize that you are in the "genome" group.
 
 For a standard, standalone, configuration on Ubuntu 12.04 run:
 
