@@ -14,7 +14,7 @@ Software that is used within TGI comes in one of several ways:
 
 The archives mentioned above get placed in the following directory within TGI and from there they are staged to an FTP server that serves them up:
 /gscmnt/sata102/info/ftp-staging/pub/software/gms/testdata/GMS1/setup/archive-files
-http://genome.wustl.edu/pub/software/gms/testdata/GMS1/setup/archive-files
+https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/setup/archive-files
 
 ---------
 | [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
