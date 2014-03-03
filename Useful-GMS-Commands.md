@@ -73,7 +73,7 @@ genome sys gateway list
 ### Exercises to perform after downloading the test data
 Once you have completed the installation, don't forget to sync over the test data as follows:
 ```bash
-wget http://genome.wustl.edu/pub/software/gms/testdata/GMS1/export/18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
+wget https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/export/18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
 genome model import metadata 18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
 genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
@@ -552,7 +552,7 @@ There are many genome model tools ('gmt's) used in the GMS pipelines and many mo
 
 Run the GMS annotator on an example list of variants:
 ```bash
-wget http://genome.wustl.edu/pub/software/gms/testdata/GMS1/examples/example_variants.tsv
+wget https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/examples/example_variants.tsv
 grep -v chr example_variants.tsv > example_variants.noheader.tsv
 gmt annotate transcript-variants --annotation-filter=top --variant-file=example_variants.noheader.tsv --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --output-file='example_variants.annotated.tsv'
 ```
