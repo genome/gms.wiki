@@ -7,7 +7,7 @@ First, a couple of configuration changes need to be made before using the GMS on
 
 ###Setting up the GMS installation for low resources 
 
-1. Set 'WF_LOW_RESOURCES=1', this ensures that the job requests made to open-lava have relatively low resource requirements.
+1. Set 'WF_LOW_RESOURCES=1', this parameter ensures that the job requests made to open-lava have relatively low resource requirements.
 2. Set GENOME_USER_EMAIL to the GMS-user's email address in /etc/genome.conf, this is the email address where the user wishes to receive emails when open-lava jobs complete.
 2. Set MXJ value for 'default' host to a larger number (e.g., to 64) instead of '!' in /opt/openlava-2.2/etc/lsb.hosts. This value controls the maximum number of open-lava jobs that can run at one point of time.
 
