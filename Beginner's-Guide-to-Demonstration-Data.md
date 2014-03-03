@@ -1,12 +1,15 @@
 ##Introduction
-For demonstration purposes, we provide a set of bam files to illustrate running of commands and pipelines. Complete running of all pipelines may take a few hours to several days. This tutorial assumes that you are evaluating the system on "consumer hardware" with limited resources. However, we still recommend a system with at least 8 cpus, 64gb of ram, and three hard drives with at least 2TB of space each.
+For demonstration purposes, we provide a set of BAM files to illustrate running of commands and pipelines. Complete running of all pipelines may take a few hours to several days. This tutorial assumes that you are evaluating the system on "consumer hardware" with limited resources. However, we highly recommend a system with at least 8 cpus, 64gb of ram, and three hard drives with at least 2TB of space each.
 
 This tutorial also assumes that you have completed the GMS installation as detailed in the [[Beginner's Guide to Installation | Beginner's-Guide-to-Installation]].
 
+First, a couple of configuration changes need to be made before using the GMS on 'consumer hardware'.
+
 ###Setting up the GMS installation for low resources 
 
-1. Set 'WF_LOW_RESOURCES=1' and GENOME_USER_EMAIL in /etc/genome.conf
-2. Set MXJ value for 'default' host to a larger number (e.g., to 64) instead of '!' in /opt/openlava-2.2/etc/lsb.hosts
+1. Set 'WF_LOW_RESOURCES=1', this ensures that the job requests made to open-lava have relatively low resource requirements.
+2. Set GENOME_USER_EMAIL to the GMS-user's email address in /etc/genome.conf, this is the email address where the user wishes to receive emails when open-lava jobs complete.
+2. Set MXJ value for 'default' host to a larger number (e.g., to 64) instead of '!' in /opt/openlava-2.2/etc/lsb.hosts. This value controls the maximum number of open-lava jobs that can run at one point of time.
 
 After you have made these changes, reboot or send reboot signal (if working remotely):
 
@@ -19,7 +22,7 @@ Rather than run this tutorial on the complete demonstration dataset (as describe
 2. Sample a similar number of reads from just chromosomes 21 and 22.
 3. Extract all reads aligned to a targeted set of 50 genes representing all chromosomes.
 
-The reads from (1) ensure at least some minimum coverage across all windows of the genome. This is necessary to avoid errors from certain pipeline steps in whole genome somatic variation. The reads from (2) allow sufficient depth of a large enough region to identify some putative CNVs and SVs. The reads from (3) ensure sufficient depth for high-quality SNV and Indel calls to be made for at least some genes.
+The reads from (1) ensure at least some minimum coverage across all windows of the genome. This is necessary to avoid errors from certain pipeline steps in whole genome somatic variation. The reads from (2) allow sufficient depth of a large enough region (chr21 and chr22) to identify some putative CNVs and SVs. The reads from (3) ensure sufficient depth for high-quality SNV and Indel calls to be made for at least some genes.
 
 A helper script has been provided to replace the complete data files with down-sampled data files:
 
