@@ -8,18 +8,19 @@ While stored in BAM format for efficiency, all files below contain ALL reads.  S
 
 | Data type  | File name | Link |
 | ------------- | ------------- | ------------- |
-| WGS Tumor | gerald_D1VCPACXX_1.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135293260/gerald_D1VCPACXX_1.bam) |
-| WGS Normal | gerald_D1VCPACXX_6.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291690/gerald_D1VCPACXX_6.bam) |
-| WGS Normal | gerald_D1VCPACXX_7.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135292156/gerald_D1VCPACXX_7.bam) | 
-| WGS Normal | gerald_D1VCPACXX_8.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291998/gerald_D1VCPACXX_8.bam) | 
-| WGS Tumor | gerald_D1VCPACXX_5.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135294298/gerald_D1VCPACXX_5.bam) |
-| WGS Tumor | gerald_D1VCPACXX_4.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291736/gerald_D1VCPACXX_4.bam) | 
-| WGS Tumor | gerald_D1VCPACXX_2.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135290829/gerald_D1VCPACXX_2.bam) | 
-| WGS Tumor | gerald_D1VCPACXX_3.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135290878/gerald_D1VCPACXX_3.bam) | 
-| Exome Tumor | gerald_C1TD1ACXX_7_ATCACG.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135417932/gerald_C1TD1ACXX_7_ATCACG.bam) | 
-| Exome Normal | gerald_C1TD1ACXX_7_CGATGT.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135416282/gerald_C1TD1ACXX_7_CGATGT.bam) |
-| RNAseq Tumor | gerald_C1TD1ACXX_8_ACAGTG.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135450623/gerald_C1TD1ACXX_8_ACAGTG.bam) | 
-| RNAseq Normal | gerald_C2DBEACXX_3.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_142880229/gerald_C2DBEACXX_3.bam) | 
+| WGS Normal (lane 1) | gerald_D1VCPACXX_6.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291690/gerald_D1VCPACXX_6.bam) |
+| WGS Normal (lane 2) | gerald_D1VCPACXX_7.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135292156/gerald_D1VCPACXX_7.bam) | 
+| WGS Normal (lane 3) | gerald_D1VCPACXX_8.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291998/gerald_D1VCPACXX_8.bam) | 
+| WGS Tumor (lane 1) | gerald_D1VCPACXX_1.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135293260/gerald_D1VCPACXX_1.bam) |
+| WGS Tumor (lane 2) | gerald_D1VCPACXX_2.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135290829/gerald_D1VCPACXX_2.bam) | 
+| WGS Tumor (lane 3) | gerald_D1VCPACXX_3.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135290878/gerald_D1VCPACXX_3.bam) | 
+| WGS Tumor (lane 4) | gerald_D1VCPACXX_4.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291736/gerald_D1VCPACXX_4.bam) | 
+| WGS Tumor (lane 5) | gerald_D1VCPACXX_5.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135294298/gerald_D1VCPACXX_5.bam) |
+| Exome Normal (lane 1) | gerald_C1TD1ACXX_7_CGATGT.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135416282/gerald_C1TD1ACXX_7_CGATGT.bam) |
+| Exome Tumor (lane 1) | gerald_C1TD1ACXX_7_ATCACG.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135417932/gerald_C1TD1ACXX_7_ATCACG.bam) | 
+| RNAseq Normal (lane 1) | gerald_C2DBEACXX_3.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_142880229/gerald_C2DBEACXX_3.bam) | 
+| RNAseq Tumor (lane 1) | gerald_C1TD1ACXX_8_ACAGTG.bam | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135450623/gerald_C1TD1ACXX_8_ACAGTG.bam) | 
 
 Various downsampled versions of these BAMs are available here:
+
 https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/subsampled_bams/
