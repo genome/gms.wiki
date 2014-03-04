@@ -1,0 +1,23 @@
+If you wish to use the HCC1395 and HCC1395/BL whole genome (WGS), exome, and/or RNA-seq data you are welcome to do so but please cite the GMS manuscript and website.
+
+Refer to the following ATCC links for details on the breast cancer and matched normal lymphoblastoid cell lines: [HCC1395 at ATCC](http://www.atcc.org/products/all/CRL-2324.aspx) and [http://www.atcc.org/products/all/CRL-2325.aspx](HCC1395/BL at ATCC) cell lines 
+
+All data are 2x100 bp reads generated on an Illumina HiSeq 2000 instrument.  For precise details on how the libraries were isolated please refer to the GMS manuscript.
+
+While stored in BAM format for efficiency, all files below contain ALL reads.  Some will not actually align (percentage will depend on alignment strategy).  We recommend using [http://picard.sourceforge.net/command-line-overview.shtml#SamToFastq](Picard SamToFastq) to convert these BAMs back to Fastq format.
+
+WGS Tumor gerald_D1VCPACXX_1.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135293260/gerald_D1VCPACXX_1.bam
+WGS Normal gerald_D1VCPACXX_6.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291690/gerald_D1VCPACXX_6.bam
+WGS Normal gerald_D1VCPACXX_7.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135292156/gerald_D1VCPACXX_7.bam
+WGS Normal gerald_D1VCPACXX_8.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291998/gerald_D1VCPACXX_8.bam
+WGS Tumor gerald_D1VCPACXX_5.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135294298/gerald_D1VCPACXX_5.bam
+WGS Tumor gerald_D1VCPACXX_4.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291736/gerald_D1VCPACXX_4.bam
+WGS Tumor gerald_D1VCPACXX_2.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135290829/gerald_D1VCPACXX_2.bam
+WGS Tumor gerald_D1VCPACXX_3.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135290878/gerald_D1VCPACXX_3.bam
+Exome Tumor gerald_C1TD1ACXX_7_ATCACG.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135417932/gerald_C1TD1ACXX_7_ATCACG.bam
+Exome Normal gerald_C1TD1ACXX_7_CGATGT.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135416282/gerald_C1TD1ACXX_7_CGATGT.bam
+RNAseq Tumor gerald_C1TD1ACXX_8_ACAGTG.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135450623/gerald_C1TD1ACXX_8_ACAGTG.bam
+RNAseq Normal gerald_C2DBEACXX_3.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_142880229/gerald_C2DBEACXX_3.bam
+
+Various downsampled versions of these BAMs are available here:
+https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/subsampled_bams/
