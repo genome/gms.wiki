@@ -1,10 +1,10 @@
 If you wish to use the HCC1395 and HCC1395/BL whole genome (WGS), exome, and/or RNA-seq data you are welcome to do so but please cite the GMS manuscript and website.
 
-Refer to the following ATCC links for details on the breast cancer and matched normal lymphoblastoid cell lines: [HCC1395 at ATCC](http://www.atcc.org/products/all/CRL-2324.aspx) and [http://www.atcc.org/products/all/CRL-2325.aspx](HCC1395/BL at ATCC) cell lines 
+Refer to the following ATCC links for details on the breast cancer and matched normal lymphoblastoid cell lines: [HCC1395 at ATCC](http://www.atcc.org/products/all/CRL-2324.aspx) and [HCC1395/BL at ATCC](http://www.atcc.org/products/all/CRL-2325.aspx) cell lines 
 
 All data are 2x100 bp reads generated on an Illumina HiSeq 2000 instrument.  For precise details on how the libraries were isolated please refer to the GMS manuscript.
 
-While stored in BAM format for efficiency, all files below contain ALL reads.  Some will not actually align (percentage will depend on alignment strategy).  We recommend using [http://picard.sourceforge.net/command-line-overview.shtml#SamToFastq](Picard SamToFastq) to convert these BAMs back to Fastq format.
+While stored in BAM format for efficiency, all files below contain ALL reads.  Some will not actually align (percentage will depend on alignment strategy).  We recommend using [Picard SamToFastq](http://picard.sourceforge.net/command-line-overview.shtml#SamToFastq) to convert these BAMs back to Fastq format.
 
 | Data type  | File name | Link |
 | ------------- | ------------- | ------------- |
