@@ -6,6 +6,8 @@ All data are 2x100 bp reads generated on an Illumina HiSeq 2000 instrument.  For
 
 While stored in BAM format for efficiency, all files below contain ALL reads.  Some will not actually align (percentage will depend on alignment strategy).  We recommend using [http://picard.sourceforge.net/command-line-overview.shtml#SamToFastq](Picard SamToFastq) to convert these BAMs back to Fastq format.
 
+| Data type  | File name | Link |
+| ------------- | ------------- | ------------- |
 WGS Tumor gerald_D1VCPACXX_1.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135293260/gerald_D1VCPACXX_1.bam
 WGS Normal gerald_D1VCPACXX_6.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135291690/gerald_D1VCPACXX_6.bam
 WGS Normal gerald_D1VCPACXX_7.bam download https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/fs/gc6001/production/csf_135292156/gerald_D1VCPACXX_7.bam
