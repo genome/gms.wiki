@@ -1,4 +1,6 @@
-Notes on configuring virtual machines
+For instructions on how to install the GMS within a vagrant/virtualbox virtual machine, refer to the installation documentation.  
+
+Following are some notes on configuring and working with GMS virtual machines
 
 Once you clone the GMS installation repo:
 ```
@@ -8,7 +10,7 @@ cd gms
 
 You can modify the vagrantfile `Vagrantfile.standalone.virtualbox` to configure host resources used by the virtual machine.  In particular refer to the `--memory` and `--cpus` options in this file.
 
-If you want to run multiple GMS virtual machines concurrently you can clone the gms repo into multiple locations and install the GMS as normal except each of these must have a unique host port in their vagrant file.  For example, 
+If you want to run multiple GMS virtual machines concurrently you can clone the gms repo into multiple locations (e.g. 'gms1' and 'gms2') and install the GMS as normal in each of these.  The one exception is that each of these must have a unique host port in their vagrant file `Vagrantfile.standalone.virtualbox`.  For example, 
 
 gms1:
 ```
