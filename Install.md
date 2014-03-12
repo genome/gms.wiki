@@ -194,13 +194,6 @@ files (reads, alignments, variant calls).
 
 This will allow you to attach GMS1 disks so you can process the data.
 
-```bash
-genome sys gateway attach GMS1
-```
-
-The above will mount GMS1 data on your system at /opt/gms/GMS1.
-
-If you would prefer to have a local copy the GMS1 data rather than mount it via FTP (highly recommended), use this:
 **WARNING**: This data set is 385 GB.  It may consume considerable bandwidth and be very slow to install.
 
 ```bash
