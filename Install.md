@@ -166,10 +166,10 @@ To install the full set of example human cancer data, including reference sequen
 
 ```bash
 # download
-wget https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/export/18177dd5eca44514a47f367d9804e17a-2014.3.2.dat
+wget https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/export/18177dd5eca44514a47f367d9804e17a-2014.3.12.dat
     
 # import
-genome model import metadata 18177dd5eca44514a47f367d9804e17a-2014.3.2.dat
+genome model import metadata 18177dd5eca44514a47f367d9804e17a-2014.3.12.dat
   
 # list the data you just imported
 genome taxon list
