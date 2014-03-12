@@ -17,7 +17,7 @@ config.vm.network :forwarded_port, guest: 80, host: 9003
 
 gms2:
 ```
-config.vm.network :forwarded_port, guest: 80, host: 9003
+config.vm.network :forwarded_port, guest: 80, host: 9004
 ```
 
 To control the location of VDI images you will have to modify both `Vagrantfile.standalone.virtualbox` and `setup/bin/vm-drive-setup-host.sh`.  For example, in `Vagrantfile.standalone.virtualbox` you might change `vagrant_root + tmp-disk.vdi` to `/Volumes/Data1/tmp-disk.vdi`.  Similarly, in `setup/bin/vm-drive-setup-host.sh` you would replace all instances of `tmp-disk.vdi` with `/Volumes/Data1/tmp-disk.vdi`.  And so on for other VDI locations.
