@@ -2,13 +2,13 @@
 This tutorial is part of a Beginner's Guide series that will walk a new user through the process of installing and running a small demonstration data set for review/evaluation purposes. The simplest path to installing the sGMS is on a fresh Ubuntu (Precise) box. Minimum system requirements and additional installation options are also available on the [Install](https://github.com/genome/gms/wiki/Install) page. 
 
 ##Installing Ubuntu
-First, obtain an installation image for Ubuntu 12.04.3 LTS (PRECISE) from:
+First, obtain an installation image for Ubuntu 12.04.4 LTS (PRECISE) from:
 http://releases.ubuntu.com/precise/
 
 * For 64-bit processor (recommended) use:
-http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-amd64.iso
+http://releases.ubuntu.com/precise/ubuntu-12.04.4-desktop-amd64.iso
 * For 32-bit processor use:
-http://releases.ubuntu.com/precise/ubuntu-12.04.3-desktop-i386.iso
+http://releases.ubuntu.com/precise/ubuntu-12.04.4-desktop-i386.iso
 
 You will need to burn this image to a disk or copy to a usb device. You may need to configure your computer BIOS to allow booting from disk/usb.
 
