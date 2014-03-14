@@ -58,3 +58,5 @@ genome library create                                                           
 The `genome library create` command creates a record of a library in GMS.  The library links to the sample from which it was created, so it is important that the argument to `--sample` here matches the argument to `--name` given above, to indicate which sample record in GMS this library record should link to.
 
 The `--transcript-strand` parameter is specified because the extraction-type of this library's sample is rna.  The `--transcript-strand` parameter accepts one of three values as its argument.  Possible values are 'unstranded', 'firststrand', or 'secondstrand'.  This parameter should not be used for samples with extraction type `genomic dna`.
+
+If your library is a capture library, create it just as you would a library for genomic dna.  When you import the instrument data, you will have the opportunity to specify a capture set during import.
