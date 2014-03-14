@@ -22,7 +22,7 @@ The value of the `--name` argument is arbitrary, but it should be something repr
 
 
 
-### Setup the Sample
+### Setup the Samples
 
 ```shell
 genome sample create                                                            \
@@ -43,44 +43,18 @@ Repeat the `genome sample create` command for each sample in your dataset.  The 
 
 
 
-### Import Sequence Reads for WGS Library
-
-### Import Sequence Reads for Capture Library
-
-### Import Sequence Reads for RNA Seq Library
+### Setup the Libraries
 
 ```shell
 genome library create                                                           \
-  --name="$LIBRARY_RNA_NORMAL"                                                  \
-  --sample="$SAMPLE_RNA_NORMAL"                                                 \
+  --name="Pooled_RNA_2891006726-mR1-cD1-lg1-lib1ds"                             \
+  --sample="H_NJ-HCC1395-HCC1395_BL_RNAds"                                      \
   --protocol='Illumina Library Construction'                                    \
   --original-insert-size='364'                                                  \
   --library-insert-size='483'                                                   \
   --transcript-strand='unstranded'
 ```
-The `--transcript-strand` parameter can take arguments other than `unstranded`, and it should not be used for genomic dna libraries.  See `genome library create --help` for more information.
 
+The `genome library create` command creates a record of a library in GMS.  The library links to the sample from which it was created, so it is important that the argument to `--sample` here matches the argument to `--name` given above, to indicate which sample record in GMS this library record should link to.
 
-#### Import instrument data
-```shell
-genome instrument-data import basic                                             \
-    --import-source-name='GMS'                                                  \
-    --instrument-data-properties='read_length=100,clusters=170049877'           \
-    --source-files="$INSTRUMENT_DATA_DIRECTORY/gerald_C2DBEACXX_3.bam"          \
-    --library="$LIBRARY_RNA_NORMAL"
-```
-Should the `--import-source-name` parameter be specified?  The `--library` parameter should match the name of the library corresponding to the instrument data.  The `--description` used here will be referenced while creating reference alignment models.
-
-
-#### Create a reference alignment model for this instrument data
-```shell
-genome model define rna-seq                                                     \
-    --model-name="$MODEL_NORMAL_RNASEQ"                                         \
-    --subject="$SAMPLE_RNA_NORMAL"                                              \
-    --processing-profile="$PROCESSING_PROFILE_RNA_SEQ"                          \
-    --annotation-build="model_name=$GENOME_BUILD_ANNOTATION"                    \
-    --reference-sequence-build="model_name=$GENOME_BUILD_REFERENCE"             \
-    --instrument-data="sample_name=$SAMPLE_RNA_NORMAL"
-```
-
-
+The `--transcript-strand` parameter is specified because the extraction-type of this library's sample is rna.  The `--transcript-strand` parameter accepts one of three values as its argument.  Possible values are 'unstranded', 'firststrand', or 'secondstrand'.  This parameter should not be used for samples with extraction type `genomic dna`.
