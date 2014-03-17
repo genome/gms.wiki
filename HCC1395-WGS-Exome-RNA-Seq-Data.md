@@ -24,3 +24,8 @@ While stored in BAM format for efficiency, all files below contain ALL reads.  S
 Various downsampled versions of these BAMs are available here:
 
 https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/subsampled_bams/
+
+
+---------
+| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
+|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
