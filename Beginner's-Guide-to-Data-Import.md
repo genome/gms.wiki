@@ -61,7 +61,15 @@ The `--transcript-strand` parameter is specified because the extraction-type of 
 
 If your library is a capture library, create it just as you would a library for genomic dna.  When you import the instrument data, you will have the opportunity to specify a capture set during import.
 
+### Import the Instrument Data
 
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
+```shell
+genome instrument-data import basic                                             \
+    --import-source-name='GMS'                                                  \
+    --instrument-data-properties='read_length=100,clusters=170049877'           \
+    --source-files="gerald_C2DBEACXX_3.bam"          \
+    --library="Pooled_RNA_2891006726-mR1-cD1-lg1-lib1ds"
+```
+
+The `genome instrument-data import basic` command imports sequence reads.  In this example, our data source is a bam file in the current directory and we're importing as sequence produced from the library we created in the previous step.
+
