@@ -125,8 +125,9 @@ To install the an example set of human cancer data, including reference sequence
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball
 ```
 
-The example above will download a down-sampled demonstration data set.  Valid values of `--data` are `hcc1395`, `hcc1395_1percent`, `hcc1395_1tenth_percent`, and `none`.  If you chose the full `hcc1395` dataset consisting of whole genome, exome and transcriptome data for tumor and normal, this data set is 313 GB.  It may consume considerable bandwidth and be very slow to install.
-  
+The example above will download a down-sampled demonstration data set.  Valid values of `data` are `hcc1395`, `hcc1395_1percent`, `hcc1395_1tenth_percent`, and `none`.  If you chose the full `hcc1395` dataset consisting of whole genome, exome and transcriptome data for tumor and normal, this data set is 313 GB.  It may consume considerable bandwidth and be very slow to install.
+
+```  
 # list the data you just imported
 genome taxon list
 genome individual list
