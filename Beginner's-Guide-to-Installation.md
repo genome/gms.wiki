@@ -119,14 +119,13 @@ System Expansion (**DOCUMENT AND LINK FROM HERE**).
 
 
 ###Usage
-To install the full set of example human cancer data, including reference sequences and annotation data sets:
+To install the an example set of human cancer data, including reference sequences and annotation data sets, log into the system, move into the gms repo directory, and running the following:
 
 ```bash
-# download
-wget https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/export/18177dd5eca44514a47f367d9804e17a-2014.3.14.dat
-    
-# import
-genome model import metadata 18177dd5eca44514a47f367d9804e17a-2014.3.14.dat
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball
+```
+
+The example above will download a down-sampled demonstration data set.  Valid values of `--data` are `hcc1395`, `hcc1395_1percent`, `hcc1395_1tenth_percent`, and `none`.  If you chose the full `hcc1395` dataset consisting of whole genome, exome and transcriptome data for tumor and normal, this data set is 313 GB.  It may consume considerable bandwidth and be very slow to install.
   
 # list the data you just imported
 genome taxon list
@@ -145,16 +144,6 @@ genome processing-profile list rna-seq
 genome processing-profile list differential-expression    
 genome processing-profile list clin-seq
 ```
-
-You now have metadata about reads from GMS1 in your system, but no access to the real underlying 
-files (e.g., raw reads in bam files). To download a copy of this data:
-
-```bash
-genome sys gateway attach GMS1 --protocol ftp --rsync
-```
-
-The above will mount a local copy of the GMS1 data on your system at /opt/gms/GMS1.
-**WARNING**: This data set is ~385 GB.
 
 --------
 | [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
