@@ -4,6 +4,8 @@ In order to import an instrument data file, there must exist a record in GMS of 
 
 In this guide, you'll walk through the steps required to setup the individual, sample, and library records.  Then you'll walk through how to import the instrument data itself.
 
+To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  A description of how to do that is outside the scope of this guide.
+
 
 
 ### Setup the Individual
