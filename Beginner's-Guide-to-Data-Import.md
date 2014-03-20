@@ -1,5 +1,3 @@
-_This document is a work in progress._
-
 The document describes how to import instrument data into GMS using the downsampled TST1 dataset (TST1ds) as an example.  You can follow these steps to import TST1ds yourself.  The commands have also been scripted so that you may simply run the shell script to import the TST1ds data set.
 
 In order to import an instrument data file, there must exist a record in GMS of the library which was sequenced, the sample from which the library was derived, and the individual from which the sample was collected.  So, in order to import a set of instrument data files, an individual, one or more samples, and one or more libraries must first exist or be created in GMS.
