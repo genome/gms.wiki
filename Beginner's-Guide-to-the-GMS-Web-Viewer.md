@@ -88,20 +88,25 @@ Clicking on a Build Name or Build ID from any page in the web viewer will take a
 
 ## Workflow Stderr
 
+For the overall workflow and each individual step stderr (shown below) and stdout files are stored in the [Build Data Directory](#build-data-directory) and linked from the [Build Details](#build-details) page. These files are particularly helpful when trouble-shooting crashed steps and failed builds.
+
 ![Workflow Stderr](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/std_error.png)
 
 ## Workflow Stdout
+
+For the overall workflow and each individual step stderr and stdout (shown below) files are stored in the [Build Data Directory](#build-data-directory) and linked from the [Build Details](#build-details) page. These files are particularly helpful when trouble-shooting crashed steps and failed builds.
 
 ![Workflow Stdout](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/std_output.png)
 
 ## Build Data Directory
 
-![Build Data Directory](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/data_dir.png)
+The Build Data Directory is linked to from the Build Details page and Model Details Page. This will display the actual results files of the build in your web browser and also corresponds to a file path in your GMS system. In this case we are looking at the build data directory for an Exome Somatic Variation build. The Variants folder will contain the raw and filtered variants from this pipeline. The Effects folder contains various annotated/tiered versions of these files, and so on.
 
+![Build Data Directory](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/data_dir.png)
 
 ## Apache Configuration and Security
 
-The default apache configuration hosts the gms web viewer app at [http://localhost](http://localhost) and serves all data in /opt/gms/ at [http://localhost/data/](http://localhost/data/)
+The default apache configuration hosts the gms web viewer app at [http://localhost](http://localhost) and serves all data in /opt/gms/ at [http://localhost/data/](http://localhost/data/). To serve the web viewer in your intranet or on the web, further configuration can be made by editing the configuration files in /etc/apache2/. Apache configuration is beyond the scope of this tutorial. CAUTION: The web viewer makes accessible any patient/sample details which are imported as well as bam files containing raw sequence data. Such data might include Personal Health Information (PHI). Consult a system administrator and someone familiar with PHI concerns before re-configuring your GMS for hosting beyond localhost.
 
 
 --------
