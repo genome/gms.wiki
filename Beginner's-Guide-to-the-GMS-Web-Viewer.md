@@ -1,6 +1,7 @@
 ## Contents
 * [Introduction](#introduction)
 * [Search Models Page](#search-models-page)
+* [Apache Configuration and Security](#apache-configuration-and-security)
 
 ## Introduction
 The GMS comes pre-installed with a fully functional web viewer. The web viewer is configured as a ruby on rails app with apache server. It is accessible by default at http://localhost.
@@ -12,7 +13,7 @@ The app allows rapid searching and filtering of models, builds, processing profi
 
 ![Search Models Page](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/models.png)
 
-Apache configuration and security
+## Apache Configuration and Security
 
 
 --------
