@@ -6,7 +6,13 @@ In this guide, you'll walk through the steps required to setup the individual, s
 
 To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  A description of how to do that is outside the scope of this guide.
 
+##Before You Begin
 
+This guide assumes that you have already installed GMS by following the installation [instructions](https://github.com/genome/gms/wiki/Install) at least up through the `./setup/prime-system.pl` step.
+
+The steps in this guide have been scripted.  The script is located in the gms directory under `./setup/tst1ds/tst1ds_import.sh`.
+
+## Manually Importing Data
 
 ### Setup the Individual
 
@@ -72,4 +78,3 @@ genome instrument-data import basic                                             
 ```
 
 The `genome instrument-data import basic` command imports sequence reads.  In this example, our data source is a bam file in the current directory and we're importing as sequence produced from the library we created in the previous step.
-
