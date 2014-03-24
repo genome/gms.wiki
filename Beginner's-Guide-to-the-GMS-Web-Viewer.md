@@ -1,6 +1,8 @@
 ## Contents
 * [Introduction](#introduction)
 * [Search Models Page](#search-models-page)
+* [Searching and Filtering](#searching-and-filtering)
+* [Search Processing Profiles](#search-processing-profiles)
 * [Apache Configuration and Security](#apache-configuration-and-security)
 
 ## Introduction
