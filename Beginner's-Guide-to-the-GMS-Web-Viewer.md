@@ -28,6 +28,8 @@ The main page of the GMS webviewer (shown below) defaults to the list of current
 
 ## Searching and Filtering
 
+Each of the main tabs in the GMS web viewer has a live filtering/searching box in the upper right corner. In the example shown below models are being filtered to show only those with the phrase 'Somatic' in their name. This filtering works on any text or sub-text in any displayed column.
+
 ![Searching and Filtering](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/filtering.png)
 
 ## Model Details
