@@ -17,6 +17,10 @@ The app allows rapid searching and filtering of models, builds, processing profi
 
 ![Searching and Filtering](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/filtering.png)
 
+## Search Processing Profiles
+
+![Search Processing Profiles](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/processing_profiles.png)
+
 
 ## Apache Configuration and Security
 
