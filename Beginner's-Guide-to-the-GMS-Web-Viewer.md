@@ -15,6 +15,8 @@ The app allows rapid searching and filtering of models, builds, processing profi
 
 ## Apache Configuration and Security
 
+The default apache configuration hosts the gms web viewer app at http://localhost and serves all data in /opt/gms/ at http://localhost/data/
+
 
 --------
 | [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
