@@ -4,6 +4,7 @@
 * [Searching and Filtering](#searching-and-filtering)
 * [Model Details](#model-details)
 * [Search Processing Profiles](#search-processing-profiles)
+* [Processing Profile Details](#processing-profile-details)
 * [Search Instrument Data](#search-instrument-data)
 * [Instrument Data Details](#instrument-data-details)
 * [Search Subjects](#search-subjects)
@@ -33,6 +34,10 @@ The app allows rapid searching and filtering of models, builds, processing profi
 ## Search Processing Profiles
 
 ![Search Processing Profiles](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/processing_profiles.png)
+
+## Processing Profile Details
+
+![Processing Profile Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/processing_profile_somvar.png)
 
 ## Search Instrument Data
 
