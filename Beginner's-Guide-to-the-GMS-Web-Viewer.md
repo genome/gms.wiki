@@ -34,6 +34,8 @@ Each of the main tabs in the GMS web viewer has a live filtering/searching box i
 
 ## Model Details
 
+Clicking on a Model Name or Model ID on any page in the web viewer will take a user to the corresponding Model Details page (shown below). The Model Details page is broken into several parts. (1) Model Attributes lists the Model ID, User, Creation Date, and links to the corresponding [Subject Details](#subject-details) page and [Last Completed Build Details Page](#build-details) and [Data Directory](#build-data-directory). 
+
 ![Model Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/model_page.png)
 
 ## Search Processing Profiles
