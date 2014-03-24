@@ -21,7 +21,7 @@ For running on full-sized data we recommend a single high-performance blade with
 * ~1TB ram
 * High performance storage system
 
-Or, a high performance cluster
+Or, a high performance cluster.
 
 For testing or review purposes using the demonstration datasets we recommend (at minimum):
  * dual quad core @ 2.4GHz (64-bit)
