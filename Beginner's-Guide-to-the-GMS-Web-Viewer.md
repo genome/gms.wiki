@@ -1,5 +1,6 @@
-[Introduction](#introduction)
-[Search Models Page](#search-models-page)
+## Contents
+* [Introduction](#introduction)
+* [Search Models Page](#search-models-page)
 
 ## Introduction
 The GMS comes pre-installed with a fully functional web viewer. The web viewer is configured as a ruby on rails app with apache server. It is accessible by default at http://localhost.
