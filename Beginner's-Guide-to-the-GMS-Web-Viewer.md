@@ -1,15 +1,15 @@
 ## Contents
 * [Introduction](#introduction)
-* [Search Models](#search-models)
+* [Models](#models)
 * [Searching and Filtering](#searching-and-filtering)
 * [Model Details](#model-details)
-* [Search Processing Profiles](#search-processing-profiles)
+* [Processing Profiles](#processing-profiles)
 * [Processing Profile Details](#processing-profile-details)
-* [Search Instrument Data](#search-instrument-data)
+* [Instrument Data](#instrument-data)
 * [Instrument Data Details](#instrument-data-details)
-* [Search Subjects](#search-subjects)
+* [Subjects](#subjects)
 * [Subject Details](#subject-details)
-* [Search Builds](#search-builds)
+* [Builds](#builds)
 * [Build Details](#build-details)
 * [Workflow Stderr](#workflow-stderr)
 * [Workflow Stdout](#workflow-stdout)
@@ -22,7 +22,7 @@ The GMS comes pre-installed with a fully functional web viewer. The web viewer i
 The app allows rapid searching and filtering of models, builds, processing profiles, instrument data and subjects. It also allows convenient browsing of data directories for all builds at [http://localhost/data/](http://localhost/data/). This tutorial will walk through screenshot examples of many of the views available. 
 
 
-## Search Models
+## Models
 The main page of the GMS webviewer (shown below) defaults to the list of current models in the GMS database. It shows the model names and their corresponding processing profile. Clicking on the Model Name takes a user to the [Model Details Page](#model-details) for that model. Similarly, clicking on a Processing Profile Name takes a user to the corresponding [Processing Profile Details](#processing-profile-details) Page. Additional tabs show similar views for [Processing Profiles](#search-processing-profiles), [Instrument Data](#search-instrument-data), [Subjects](#search-subjects), [Builds](#search-builds).
 ![Search Models Page](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/models.png)
 
@@ -38,7 +38,7 @@ Clicking on a Model Name or Model ID on any page in the web viewer will take a u
 
 ![Model Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/model_page.png)
 
-## Search Processing Profiles
+## Processing Profiles
 
 ![Search Processing Profiles](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/processing_profiles.png)
 
@@ -46,7 +46,7 @@ Clicking on a Model Name or Model ID on any page in the web viewer will take a u
 
 ![Processing Profile Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/processing_profile_somvar.png)
 
-## Search Instrument Data
+## Instrument Data
 
 ![Search Instrument Data](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/instrument_data.png)
 
@@ -54,7 +54,7 @@ Clicking on a Model Name or Model ID on any page in the web viewer will take a u
 
 ![Instrument Data Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/instrument_data_list.png)
 
-## Search Subjects
+## Subjects
 
 ![Search Subjects](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/subjects.png)
 
@@ -62,7 +62,7 @@ Clicking on a Model Name or Model ID on any page in the web viewer will take a u
 
 ![Subject Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/subject_sample.png)
 
-## Search Builds
+## Builds
 
 ![Search Builds](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/builds.png)
 
