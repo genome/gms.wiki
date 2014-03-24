@@ -10,6 +10,8 @@
 * [Search Subjects](#search-subjects)
 * [Search Builds](#search-builds)
 * [Build Details](#build-details)
+* [Workflow Stderr](#workflow-stderr)
+* [Workflow Stdout](#workflow-stdout)
 * [Build Data Directory](#build-data-directory)
 * [Apache Configuration and Security](#apache-configuration-and-security)
 
@@ -58,6 +60,14 @@ The app allows rapid searching and filtering of models, builds, processing profi
 ## Build Details
 
 ![Build Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/build_page.png)
+
+## Workflow Stderr
+
+![Workflow Stderr](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/std_error.png)
+
+## Workflow Stdout
+
+![Workflow Stdout](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/std_output.png)
 
 ## Build Data Directory
 
