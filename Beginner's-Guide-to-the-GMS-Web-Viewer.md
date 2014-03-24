@@ -5,6 +5,7 @@
 * [Search Processing Profiles](#search-processing-profiles)
 * [Search Instrument Data](#search-instrument-data)
 * [Search Subjects](#search-subjects)
+* [Search Builds](#search-builds)
 * [Apache Configuration and Security](#apache-configuration-and-security)
 
 ## Introduction
@@ -32,6 +33,10 @@ The app allows rapid searching and filtering of models, builds, processing profi
 ## Search Subjects
 
 ![Search Subjects](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/subjects.png)
+
+## Search Builds
+
+![Search Builds](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/builds.png)
 
 
 ## Apache Configuration and Security
