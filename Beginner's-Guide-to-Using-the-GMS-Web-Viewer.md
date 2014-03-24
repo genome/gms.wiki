@@ -1,8 +1,10 @@
+## Introduction
 The GMS comes pre-installed with a fully functional web viewer. The web viewer is configured as a ruby on rails app with apache server. It is accessible by default at http://localhost.
 
 The app allows rapid searching and filtering of models, builds, processing profiles, instrument data and subjects. It also allows convenient browsing of data directories for all builds. This tutorial will walk through screenshot examples of many of the many views. 
 
 
+## Search Models Page
 
 ![Search Models Page](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/models.png)
 
