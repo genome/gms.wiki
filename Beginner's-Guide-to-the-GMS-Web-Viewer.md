@@ -34,7 +34,7 @@ Each of the main tabs in the GMS web viewer has a live filtering/searching box i
 
 ## Model Details
 
-Clicking on a Model Name or Model ID on any page in the web viewer will take a user to the corresponding Model Details page (shown below). The Model Details page is broken into several parts. (1) Model Attributes lists the Model ID, User, Creation Date, and links to the corresponding [Subject Details](#subject-details) page and Last Completed [Build Details Page](#build-details) and [Data Directory](#build-data-directory). 
+Clicking on a Model Name or Model ID on any page in the web viewer will take a user to the corresponding Model Details page (shown below). The Model Details page is broken into several sections. (1) The Model Attributes section lists the Model ID, User, Creation Date, and links to the corresponding [Subject Details](#subject-details) page and Last Completed [Build Details] (#build-details) page and [Data Directory](#build-data-directory). (2) The Processing Profile section lists the corresponding Processing Profile for this Model with a link to the [Processing Profile Details](#processing-profile-details) page. (3) The Inputs sections list the inputs for the model. In this case we are looking at a Somatic Variation Exome model. Its inputs include an annotation build, normal and tumor reference alignment builds, and a previously discovered variations build. (4) The builds section lists all the builds attempted for this model with their Build IDs, run status, dates scheduled and completed along with links to the corresponding [Build Details](#build-details) page and [Data Directory](#build-data-directory).
 
 ![Model Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/model_page.png)
 
