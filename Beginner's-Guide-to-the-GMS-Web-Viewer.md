@@ -8,6 +8,7 @@
 * [Search Subjects](#search-subjects)
 * [Search Builds](#search-builds)
 * [Build Details](#build-details)
+* [Build Data Directory](#build-data-directory)
 * [Apache Configuration and Security](#apache-configuration-and-security)
 
 ## Introduction
@@ -47,6 +48,11 @@ The app allows rapid searching and filtering of models, builds, processing profi
 ## Build Details
 
 ![Build Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/build_page.png)
+
+## Build Data Directory
+
+![Build Data Directory](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/data_dir.png)
+
 
 ## Apache Configuration and Security
 
