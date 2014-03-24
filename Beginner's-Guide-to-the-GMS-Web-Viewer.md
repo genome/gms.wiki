@@ -1,6 +1,6 @@
 ## Contents
 * [Introduction](#introduction)
-* [Search Models Page](#search-models-page)
+* [Search Models](#search-models)
 * [Searching and Filtering](#searching-and-filtering)
 * [Model Details](#model-details)
 * [Search Processing Profiles](#search-processing-profiles)
@@ -22,8 +22,8 @@ The GMS comes pre-installed with a fully functional web viewer. The web viewer i
 The app allows rapid searching and filtering of models, builds, processing profiles, instrument data and subjects. It also allows convenient browsing of data directories for all builds at [http://localhost/data/](http://localhost/data/). This tutorial will walk through screenshot examples of many of the views available. 
 
 
-## Search Models Page
-The main page of the GMS webviewer (shown below) defaults to the list of current models in the GMS database. Additional tabs show similar views for [Processing Profiles](#search-processing-profiles), [Instrument Data](search-instrument-data), [Subjects](search-subjects), [Builds](search-builds).
+## Search Models
+The main page of the GMS webviewer (shown below) defaults to the list of current models in the GMS database. Additional tabs show similar views for [Processing Profiles](#search-processing-profiles), [Instrument Data](#search-instrument-data), [Subjects](#search-subjects), [Builds](#search-builds).
 ![Search Models Page](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/models.png)
 
 ***
