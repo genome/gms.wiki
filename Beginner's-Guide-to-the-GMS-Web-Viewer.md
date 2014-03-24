@@ -34,25 +34,31 @@ Each of the main tabs in the GMS web viewer has a live filtering/searching box i
 
 ## Model Details
 
-Clicking on a Model Name or Model ID on any page in the web viewer will take a user to the corresponding Model Details page (shown below). The Model Details page is broken into several sections. (1) The Model Attributes section lists the Model ID, User, Creation Date, and links to the corresponding [Subject Details](#subject-details) page and Last Completed [Build Details] (#build-details) page and [Data Directory](#build-data-directory). (2) The Processing Profile section lists the corresponding Processing Profile for this Model with a link to the [Processing Profile Details](#processing-profile-details) page. (3) The Inputs sections list the inputs for the model. In this case we are looking at a Somatic Variation Exome model. Its inputs include an annotation build, normal and tumor reference alignment builds, and a previously discovered variations build. (4) The builds section lists all the builds attempted for this model with their Build IDs, run status, dates scheduled and completed along with links to the corresponding [Build Details](#build-details) page and [Data Directory](#build-data-directory).
+Clicking on a Model Name or Model ID from any page in the web viewer will take a user to the corresponding Model Details page (shown below). The Model Details page is broken into several sections. (1) The Model Attributes section lists the Model ID, User, Creation Date, and links to the corresponding [Subject Details](#subject-details) page and Last Completed [Build Details] (#build-details) page and [Data Directory](#build-data-directory). (2) The Processing Profile section lists the corresponding Processing Profile for this Model with a link to the [Processing Profile Details](#processing-profile-details) page. (3) The Inputs sections list the inputs for the model. In this case we are looking at a Somatic Variation Exome model. Its inputs include an annotation build, normal and tumor reference alignment builds, and a previously discovered variations build. (4) The builds section lists all the builds attempted for this model with their Build IDs, run status, dates scheduled and completed along with links to the corresponding [Build Details](#build-details) page and [Data Directory](#build-data-directory).
 
 ![Model Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/model_page.png)
 
 ## Processing Profiles
 
-The second tab of the web viewer displays a simple list of the Processing Profiles available in the GMS database. Each Processing Profile Name is linked to its corresponding [Processing Profile Details](#processing-profile-details) page.
+The second tab of the web viewer displays a simple list of the Processing Profiles available in the GMS database (shown below). Each Processing Profile Name is linked to its corresponding [Processing Profile Details](#processing-profile-details) page.
 
 ![Search Processing Profiles](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/processing_profiles.png)
 
 ## Processing Profile Details
 
+Clicking on a Processing Profile Name or ID from any page in the web viewer will take a user to the corresponding Processing Profile Details page (shown below). As described this details the specific parameters that define a processing profile. In this example we are looking at the Processing Profile for Somatic Variation Exome. 
+
 ![Processing Profile Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/processing_profile_somvar.png)
 
 ## Instrument Data
 
+The third tab of the web viewer displays the list of the Instrument Data currently imported in the GMS database (shown below). Each piece of Instrument Data is associated with a library and has an ID that is linked to its corresponding [Instrument Data Details](#instrument-data-details) page.
+
 ![Search Instrument Data](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/instrument_data.png)
 
 ## Instrument Data Details
+
+Clicking on an Instrument Data Name or ID from any page in the web viewer will take a user to the corresponding Instrument Data Details page (shown below). In this case, the instrument data corresponds to a single lane (lane 8) of Illumina data with flowcell D1VCPACXX, ~171 million clusters, consisting of 100bp reads and imported as a bam file.
 
 ![Instrument Data Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/instrument_data_list.png)
 
