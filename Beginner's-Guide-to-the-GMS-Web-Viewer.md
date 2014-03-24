@@ -4,7 +4,7 @@
 * [Apache Configuration and Security](#apache-configuration-and-security)
 
 ## Introduction
-The GMS comes pre-installed with a fully functional web viewer. The web viewer is configured as a ruby on rails app with apache server. It is accessible by default at http://localhost.
+The GMS comes pre-installed with a fully functional web viewer. The web viewer is configured as a ruby on rails app with apache server. It is accessible by default at [http://localhost](http://localhost).
 
 The app allows rapid searching and filtering of models, builds, processing profiles, instrument data and subjects. It also allows convenient browsing of data directories for all builds. This tutorial will walk through screenshot examples of many of the many views. 
 
@@ -15,7 +15,7 @@ The app allows rapid searching and filtering of models, builds, processing profi
 
 ## Apache Configuration and Security
 
-The default apache configuration hosts the gms web viewer app at http://localhost and serves all data in /opt/gms/ at http://localhost/data/
+The default apache configuration hosts the gms web viewer app at [http://localhost](http://localhost) and serves all data in /opt/gms/ at [http://localhost/data/](http://localhost/data/)
 
 
 --------
