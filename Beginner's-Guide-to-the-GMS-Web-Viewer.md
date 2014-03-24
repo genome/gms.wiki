@@ -26,7 +26,7 @@ The app allows rapid searching and filtering of models, builds, processing profi
 The main page of the GMS webviewer (shown below) defaults to the list of current models in the GMS database. It shows the model names and their corresponding processing profile. Clicking on the Model Name takes a user to the [Model Details Page](#model-details) for that model. Similarly, clicking on a Processing Profile Name takes a user to the corresponding [Processing Profile Details](#processing-profile-details) Page. Additional tabs show similar views for [Processing Profiles](#search-processing-profiles), [Instrument Data](#search-instrument-data), [Subjects](#search-subjects), [Builds](#search-builds).
 ![Search Models Page](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/models.png)
 
----
+---------
 
 ## Searching and Filtering
 
