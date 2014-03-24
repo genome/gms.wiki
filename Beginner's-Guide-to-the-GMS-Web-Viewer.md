@@ -13,6 +13,11 @@ The app allows rapid searching and filtering of models, builds, processing profi
 
 ![Search Models Page](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/models.png)
 
+## Searching and Filtering
+
+![Searching and Filtering](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/filtering.png)
+
+
 ## Apache Configuration and Security
 
 The default apache configuration hosts the gms web viewer app at [http://localhost](http://localhost) and serves all data in /opt/gms/ at [http://localhost/data/](http://localhost/data/)
