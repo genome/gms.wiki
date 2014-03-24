@@ -64,6 +64,8 @@ Clicking on an Instrument Data Name or ID from any page in the web viewer will t
 
 ## Subjects
 
+The fourth tab of the web viewer displays the list of Subjects currently imported in the GMS database (shown below). Each Subject (Individual, sample, or taxon) is named and linked to its corresponding [Subject Details](#subject-details) page.
+
 ![Search Subjects](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/subjects.png)
 
 ## Subject Details
