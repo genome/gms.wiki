@@ -25,7 +25,7 @@ The app allows rapid searching and filtering of models, builds, processing profi
 
 ## Model Details
 
-![Model Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/models_page.png)
+![Model Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/model_page.png)
 
 ## Search Processing Profiles
 
