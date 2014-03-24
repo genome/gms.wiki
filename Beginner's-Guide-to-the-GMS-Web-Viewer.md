@@ -70,9 +70,13 @@ The fourth tab of the web viewer displays the list of Subjects currently importe
 
 ## Subject Details
 
+Clicking on a Subject Name or ID from any page in the web viewer will take a user to the corresponding Subject Details page (shown below). In this case, the subject is a sample of tumor genomic DNA from the HCC1395 cell line. Additional details for the sample are shown. This sample is a subject for many of the models built in the demonstration data. 
+
 ![Subject Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/subject_sample.png)
 
 ## Builds
+
+The fifth and final tab of the web viewer displays the list of Builds currently defined in the GMS database (shown below). The Build ID, current Build Status, and parent Model Name are shown. The Build ID and Model Names link to the corresponding [Build Details](#build-details) and [Model Details](#model-details) pages.
 
 ![Search Builds](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/builds.png)
 
