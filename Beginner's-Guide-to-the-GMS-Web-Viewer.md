@@ -8,6 +8,7 @@
 * [Search Instrument Data](#search-instrument-data)
 * [Instrument Data Details](#instrument-data-details)
 * [Search Subjects](#search-subjects)
+* [Subject Details](#subject-details)
 * [Search Builds](#search-builds)
 * [Build Details](#build-details)
 * [Workflow Stderr](#workflow-stderr)
@@ -52,6 +53,10 @@ The app allows rapid searching and filtering of models, builds, processing profi
 ## Search Subjects
 
 ![Search Subjects](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/subjects.png)
+
+## Subject Details
+
+![Subject Details](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/subject_sample.png)
 
 ## Search Builds
 
