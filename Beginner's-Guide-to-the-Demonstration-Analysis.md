@@ -24,17 +24,16 @@ Rather than run this tutorial on the complete demonstration dataset (as describe
 
 The reads from (1) ensure at least some minimum coverage across all windows of the genome. This is necessary to avoid errors from certain pipeline steps in whole genome somatic variation. The reads from (2) allow sufficient depth of a large enough region (chr21 and chr22) to identify some putative CNVs and SVs. The reads from (3) ensure sufficient depth for high-quality SNV and Indel calls to be made for at least some genes.
 
-A helper script has been provided to replace the complete data files with down-sampled data files:
+###Usage
+To install the an example set of human cancer data, including reference sequences and annotation data sets, log into the system, move into the gms repo directory, and running the following:
 
-```~/gms/setup/use_sampled_tst1_data.pl --ds=1000```
-
-###A note about re-installing the GMS
-Another helper script can be run if you wish to restore the original data files. During initial testing of the system you may find it necessary to start from scratch and re-install. To avoid re-downloading the data it is useful to keep '/opt/gms' on a separate partition and simply remount it during ubuntu installation. When repeating the GMS install instructions, remember to restore the original demonstration data before rsyncing.
-
+```bash
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball
 ```
-~/gms/setup/restore_original_tst1_data.pl
-genome sys gateway attach GMS1 --protocol ftp --rsync
-```
+
+The example above will download a down-sampled demonstration data set.  Valid values of `data` are `hcc1395`, `hcc1395_1percent`, `hcc1395_1tenth_percent`, and `none`.  If you chose the full `hcc1395` dataset consisting of whole genome, exome and transcriptome data for tumor and normal, this data set is 313 GB.  It may consume considerable bandwidth and be very slow to install.
+
+
 
 ##Running the GMS pipelines
 ###Starting a build
