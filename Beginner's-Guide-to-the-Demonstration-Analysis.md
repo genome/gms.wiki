@@ -24,16 +24,11 @@ Rather than run this tutorial on the complete demonstration dataset (as describe
 
 The reads from (1) ensure at least some minimum coverage across all windows of the genome. This is necessary to avoid errors from certain pipeline steps in whole genome somatic variation. The reads from (2) allow sufficient depth of a large enough region (chr21 and chr22) to identify some putative CNVs and SVs. The reads from (3) ensure sufficient depth for high-quality SNV and Indel calls to be made for at least some genes.
 
-###Usage
-To install the an example set of human cancer data, including reference sequences and annotation data sets, log into the system, move into the gms repo directory, and running the following:
+To install the demo data you should have chosen the "hcc1395_1tenth_percent" option described in the [Install instructions](https://github.com/genome/gms/wiki/Install) or [Beginner's Guide to Installation](https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-Installation) tutorial:
 
 ```bash
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball
 ```
-
-The example above will download a down-sampled demonstration data set.  Valid values of `data` are `hcc1395`, `hcc1395_1percent`, `hcc1395_1tenth_percent`, and `none`.  If you chose the full `hcc1395` dataset consisting of whole genome, exome and transcriptome data for tumor and normal, this data set is 313 GB.  It may consume considerable bandwidth and be very slow to install.
-
-
 
 ##Running the GMS pipelines
 ###Starting a build
