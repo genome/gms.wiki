@@ -102,11 +102,11 @@ If a build fails it will be listed as "Failed" status when queried by 'genome mo
 
 ###Abandoning a running build
 
-In some cases, for example running the demonstration data on a computer with limited resources, it can sometimes occur that a workflow enters a "hung state". This happens if there are parent workflow steps running that require child processes to succeed but insufficient job slots are available to start those child processes. The workflow may get into a state where it is waiting for additional job slots to become available that never will. This problem can sometimes be resolved by simply abandoning and restarting the build. To abandon a build issue a command like:
+In some cases, for example running the demonstration data on a computer with limited resources, it can sometimes occur that a workflow enters a "hung state". This happens if there are parent workflow steps running that require child processes to succeed but insufficient job slots are available to start those child processes. The workflow may get into a state where it is waiting for additional job slots to become available that never will. The final results of the build workflow are non-stochastic. However the exact timing and order of workflow steps are subject to some stochasticity. Therefore, this problem can sometimes be resolved by simply abandoning and restarting the build. The other option is obviously to provide more resources. To abandon a build you can issue a command like:
 
 ```genome model build abandon 77bf344b12d94186b7a19191fcfe65ea```
 
-Then restart the build as before:
+Then restart the build as before with a command like:
 ```
 genome model build start "name='hcc1395-somatic-wgs'"
 ```
