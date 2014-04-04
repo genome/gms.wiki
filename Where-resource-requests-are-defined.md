@@ -8,3 +8,7 @@ For example:
 - Cuffdiff in the differential-expression pipeline: 
 
 For now these resource requests must be adjusted by modifying the `gms-core` (aka `genome`) code directly, however, we are working towards defining some global environment variables that would allow the user to adjust these.
+
+---------
+| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
+|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
