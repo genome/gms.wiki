@@ -12,7 +12,7 @@
 * [Can I used SGE, PBS, or (insert my favorite job scheduler) instead of OpenLava/LSF?](#can-i-used-sge-pbs-or-insert-my-favorite-job-scheduler-instead-of-openlavalsf)
 * [What languages can I write components in?](#what-languages-can-i-write-components-in)
 * [Why aren’t the tool modules in XML, or YAML?](#why-arent-the-tool-modules-in-xml-or-yaml)
-* [You have a web interface for process monitoring. Why use a command-line interface for running tools/builds?]()
+* [You have a web interface for process monitoring. Why use a command-line interface for running tools/builds?](#your-web-interface-is-mostly-for-process-monitoring--why-a-command-line-interface-for-running-tools-instead-of-doing-that-on-the-web-too)
 * [Why do you use UUIDs as IDs in the database, instead of integers like most databases do?]()
 * [I want to pre-process my reads before analysis manually.  What is the best thing to do?]()
 * [Why can’t I edit processing profiles?]()
