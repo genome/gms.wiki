@@ -1,3 +1,7 @@
+### Contents
+* [How do I cite the GMS?](#how-do-i-cite-the-GMS?)
+
+
 #### How do I cite the GMS?
 A paper submission is under way. Please check back here for citation details.
 
