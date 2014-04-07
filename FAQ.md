@@ -15,7 +15,7 @@
 * [You have a web interface for process monitoring. Why use a command-line interface for running tools/builds?](#your-web-interface-is-mostly-for-process-monitoring--why-a-command-line-interface-for-running-tools-instead-of-doing-that-on-the-web-too)
 * [Why do you use UUIDs as IDs in the database, instead of integers like most databases do?](#why-do-you-use-uuids-as-ids-in-the-database-instead-of-integers-like-most-databases-do)
 * [I want to pre-process my reads before analysis manually.  What is the best thing to do?](#i-want-to-pre-process-my-reads-before-analysis-manually--what-is-the-best-thing-to-do)
-* [Why can’t I edit processing profiles?]()
+* [Why can’t I edit processing profiles?](#why-cant-i-edit-processing-profiles)
 * [What is “shortcutting”?]()
 * [Can I use a different database besides PostgreSQL?]()
 * [Why don’t you put alignments and variants into PostgreSQL?]()
