@@ -71,7 +71,7 @@ A component in the GMS can be written in any language.  The “glue” layer is 
 
 When the wrapper around the tool really is just data, a hash the associated Perl module is just as simple as XML, probably simpler.  When a small amount of logic is required to wrap a tool, embedding code into XML or YAML becomes more cumbersome, and doesn’t provide much value in return.  We find that these tool wrappers are often much more complicated than one might initially expect.
 
-#### Your web interface is mostly for process monitoring.  Why a command-line interface for running tools instead of doing that on the web too?
+#### You have a web interface for process monitoring. Why use a command-line interface for running tools/builds?
 
 A bioinformatician that cannot use the command-line is not likely to be able to perform leading-edge analysis.  The goal of the GMS is to empower those people.  Other tools aim to allow simpler tasks to be performed by staff with lower skill levels, but this is not the target audience of the GMS.
 
