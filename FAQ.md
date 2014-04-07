@@ -20,9 +20,9 @@
 * [Can I use a different database besides PostgreSQL?](#can-i-use-a-different-database-besides-postgresql)
 * [Why don’t you put alignments and variants into PostgreSQL?](#why-dont-you-put-alignments-and-variants-into-postgresql)
 * [Why don't you use Hadoop/HDFS?](#why-dont-you-use-hadoophdfs)
-* [What is the best way to share data between GMS systems?]()
-* [How is the code organized at a high level?]()
-* [I found something that I think could be done better.  What should I do?]()
+* [What is the best way to share data between GMS systems?](#what-is-the-best-way-to-share-data-between-gms-systems)
+* [How is the code organized at a high level?](#how-is-the-code-organized-at-a-high-level)
+* [I found something that I think could be done better. What should I do?](#i-found-something-that-i-think-could-be-done-better-what-should-i-do)
 
 #### How do I cite the GMS?
 A paper submission is under way. Please check back here for citation details.
