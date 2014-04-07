@@ -1,5 +1,5 @@
 ### Contents
-* [How do I cite the GMS?](#how-do-i-cite-the-GMS)
+* [How do I cite the GMS?](#how-do-i-cite-the-gms)
 
 
 #### How do I cite the GMS?
