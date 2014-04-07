@@ -3,6 +3,26 @@
 * [I think I have discovered a bug. How should I report it?](#i-think-i-have-discovered-a-bug-how-should-i-report-it)
 * [The GMS uses BAM files to store raw data, even as input to alignment. What if I only have FASTQ files?](#the-gms-uses-bam-files-to-store-raw-data-even-as-input-to-alignment-what-if-i-only-have-fastq-files)
 * [The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?](#the-gms-manuscript-is-focused-on-somatic-analysis--what-about-germline-analysis-of-single-samples)
+* [Are the pipelines you make available really the ones that produce the data for TGI publications and consortium projects?](#are-the-pipelines-you-make-available-really-the-ones-that-produce-the-data-for-tgi-publications-and-consortium-projects)
+* [How does the GMS compare to other genome analysis software frameworks like GATK, Picard, and Firehose?]()
+* [How does the GMS compare to Galaxy?]()
+* [ow does the GMS compare to SeqWare?]()
+* [Can I use LSF instead of OpenLava?]()
+* [Is the GMS Secure?]()
+* [Can I used SGE, PBS, or (insert my favorite job scheduler) instead of OpenLava/LSF?]()
+* [What languages can I write components in?]()
+* [Why aren’t the tool modules in XML, or YAML?]()
+* [Your web interface is mostly for process monitoring.  Why a command-line interface for running tools instead of doing that on the web too?]()
+* [Why do you use UUIDs as IDs in the database, instead of integers like most databases do?]()
+* [I want to pre-process my reads before analysis manually.  What is the best thing to do?]()
+* [Why can’t I edit processing profiles?]()
+* [What is “shortcutting”?]()
+* [Can I use a different database besides PostgreSQL?]()
+* [Why don’t you put alignments and variants into PostgreSQL?]()
+* [Why don’t you use Hadoop/HDFS?]()
+* [What is the best way to share data between GMS systems?]()
+* [How is the code organized at a high level?]()
+* [I found something that I think could be done better.  What should I do?]()
 
 #### How do I cite the GMS?
 A paper submission is under way. Please check back here for citation details.
@@ -19,7 +39,7 @@ A typical tumor analysis involves running the `reference-alignment` pipeline for
 #### Are the pipelines you make available really the ones that produce the data for TGI publications and consortium projects?
 Yes.  As part of our commitment to the scientific community, and as our interpretation of fulfilling our grant obligations as a large-scale sequencing center, we make both our data and the means of producing it available.  It is our strongly held belief that this kind of transparency should be the cornerstone of publicly funded research.
 
-#### How does the GMS compare to genome analysis software frameworks by other genome centers, like GATK, Picard, and Firehose.
+#### How does the GMS compare to other genome analysis software frameworks like GATK, Picard, and Firehose?
 
 The GMS is a pipeline / data management framework, while GATK and Picard are lower level tool collections used as parts of pipelines.  Picard and GATK are somewhat like a software library turned inside-out, for which components that use them are also launched as sub-commands.  Several GMS pipelines use Picard core functionality.  GATK can be used in GMS pipelines, as well, for users with a license.  Firehose is used for analysis that parallels that of GMS pipelines not discussed in the publication: Mutational Significance.
 
@@ -87,7 +107,7 @@ A large number of the leading tools used in genome analysis operate on regular f
 
 This can be handled by a standard Unix administrator.  Make the data you intend to share mountable.  Then export the metadata from the database with “genome model export metadata”, and send it to the intended recipient.  You can revoke access to the low level data with standard permissions changes.
 
-#### How is the code organized at a high level.
+#### How is the code organized at a high level?
 
 The `gms` repository is just the installer.  Most pipeline code is in `genome/gms-core`, with thousands of modules and over a million lines of source.  The low level workflow infrastructure is in `genome/tgi-workflow`.  The component layer and ORM are in `genome/UR`.  The web interface is in `genome/genome_rails_prod`.  Other applications are packaged under `genome`, or `genome-vendor`
 
