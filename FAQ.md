@@ -16,7 +16,7 @@ We store all read data, even unaligned reads in BAM format to save space.  If we
 #### The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?
 A typical tumor analysis involves running the `reference-alignment` pipeline for normal and tumor and then using these as inputs to the `somatic-variation` pipeline. If you have samples that you would like to analyze for germline variants, you simply define one `reference-alignment` model per sample and use the results from those directly. `reference-alignment` build result directories contain annotated VCFs of variants.
 
-#### Are the pipelines you make available really the ones that produce the data for TGI major publications and consortium projects?
+#### Are the pipelines you make available really the ones that produce the data for TGI publications and consortium projects?
 Yes.  As part of our commitment to the scientific community, and as our interpretation of fulfilling our grant obligations as a large-scale sequencing center, we make both our data and the means of producing it available.  It is our strongly held belief that this kind of transparency should be the cornerstone of publicly funded research.
 
 #### How does the GMS compare to genome analysis software frameworks by other genome centers, like GATK, Picard, and Firehose.
