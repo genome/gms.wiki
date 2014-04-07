@@ -2,7 +2,7 @@
 * [How do I cite the GMS?](#how-do-i-cite-the-gms)
 * [I think I have discovered a bug. How should I report it?](#i-think-i-have-discovered-a-bug-how-should-i-report-it)
 * [The GMS uses BAM files to store raw data, even as input to alignment. What if I only have FASTQ files?](#the-gms-uses-bam-files-to-store-raw-data-even-as-input-to-alignment-what-if-i-only-have-fastq-files)
-* [The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?](#)
+* [The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?](#the-gms-manuscript-is-focused-on-somatic-analysis--what-about-germline-analysis-of-single-samples)
 
 #### How do I cite the GMS?
 A paper submission is under way. Please check back here for citation details.
