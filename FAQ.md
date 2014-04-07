@@ -1,6 +1,7 @@
 ### Contents
 * [How do I cite the GMS?](#how-do-i-cite-the-gms)
 * [I think I have discovered a bug. How should I report it?](#i-think-i-have-discovered-a-bug-how-should-i-report-it)
+* [The documentation of the GMS seems to indicate that BAM files are used to store data even as input to alignment. Why? What if I only have FASTQ files?](#the-documentation-of-the-gms-seems-to-indicate-that-bam-files-are-used-to-store-data-even-as-input-to-alignment-why-what-if-i-only-have-fastq-files)
 
 #### How do I cite the GMS?
 A paper submission is under way. Please check back here for citation details.
