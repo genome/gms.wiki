@@ -266,7 +266,7 @@ To make a new set of models for that data once imported, this tool will walk you
 
 ```bash
 # use the common name you used during import ("individual.common_name")
-genome model clin-seq update-analysis --individual "common_name = 'TST1'"
+genome model clin-seq advise --individual "common_name = 'TST1'"
 ```
    
 Security
