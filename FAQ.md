@@ -1,11 +1,11 @@
 ### Contents
 * [How do I cite the GMS?](#how-do-i-cite-the-gms)
-
+* [I think I have discovered a bug. How should I report it?](#i-think-i-have-discovered-a-bug--how-should-i-report-it)
 
 #### How do I cite the GMS?
 A paper submission is under way. Please check back here for citation details.
 
-#### I think I have discovered a bug.  How should I report it?
+#### I think I have discovered a bug. How should I report it?
 This is an open source project. Bug reports and other contributions are welcome. To report a bug please open a GitHub issue here: https://github.com/genome/gms/issues
 
 #### The documentation of the GMS seems to indicate that BAM files are used to store data even as input to alignment. Why? What if I only have FASTQ files?
