@@ -476,9 +476,9 @@ genome model input add hcc1395-tumor-refalign-wgs --name=instrument_data --value
 genome model input update hcc1395-tumor-refalign-wgs --name=annotation_reference_build --value=124434505
 ```
 
-Update models using the 'update-analysis' tool:
+Update models using the 'advise' tool:
 ```bash
-genome model clin-seq update-analysis --individual "common_name = 'TST1'" --samples='id in [2889981253,2889981254,2889953341,2889953342]'
+genome model clin-seq advise --individual "common_name = 'TST1'" --samples='id in [2889981253,2889981254,2889953341,2889953342]'
 ```
 
 #### Finding result directories, BAM files, and other output
