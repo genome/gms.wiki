@@ -22,7 +22,7 @@
 * [Why don't you use Hadoop/HDFS?](#why-dont-you-use-hadoophdfs)
 * [What is the best way to share data between GMS systems?](#what-is-the-best-way-to-share-data-between-gms-systems)
 * [How is the code organized at a high level?](#how-is-the-code-organized-at-a-high-level)
-* [I found something that I think could be done better. What should I do?](#i-found-something-that-i-think-could-be-done-better-what-should-i-do)
+* [I found something that I think could be done better. What should I do?](#i-found-something-that-i-think-could-be-done-better--what-should-i-do)
 
 #### How do I cite the GMS?
 A paper submission is under way. Please check back here for citation details.
