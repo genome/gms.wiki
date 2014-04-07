@@ -1,7 +1,8 @@
 ### Contents
 * [How do I cite the GMS?](#how-do-i-cite-the-gms)
 * [I think I have discovered a bug. How should I report it?](#i-think-i-have-discovered-a-bug-how-should-i-report-it)
-* [The documentation of the GMS seems to indicate that BAM files are used to store data even as input to alignment. Why? What if I only have FASTQ files?](#the-documentation-of-the-gms-seems-to-indicate-that-bam-files-are-used-to-store-data-even-as-input-to-alignment-why-what-if-i-only-have-fastq-files)
+* [The GMS uses BAM files to store raw data, even as input to alignment. What if I only have FASTQ files?](#the-gms-uses-bam-files-to-store-raw-data-even-as-input-to-alignment-what-if-i-only-have-fastq-files)
+* [The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?](#)
 
 #### How do I cite the GMS?
 A paper submission is under way. Please check back here for citation details.
@@ -12,7 +13,7 @@ This is an open source project. Bug reports and other contributions are welcome.
 #### The GMS uses BAM files to store raw data, even as input to alignment. What if I only have FASTQ files?
 We store all read data, even unaligned reads in BAM format to save space.  If we absolutely need fastq files for a particular step the GMS alignment API will generate them, use them and then discard them. If you only have fastq files for your input data, these should work once imported in the GMS. Or you can convert them to BAM format using the tool: Picard FastqToSam.  If the GMS has generated a BAM file and you want to go back to Fastq, use the tool: Picard SamToFastq.    
 
-#### The GMS as described in the manuscript seems focused on somatic analysis (i.e. tumor/normal comparisons).  How about germline analysis of single samples?
+#### The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?
 A typical tumor analysis involves running the `reference-alignment` pipeline for normal and tumor and then using these as inputs to the `somatic-variation` pipeline. If you have samples that you would like to analyze for germline variants, you simply define one `reference-alignment` model per sample and use the results from those directly. `reference-alignment` build result directories contain annotated VCFs of variants.
 
 #### Are the pipelines you make available really the ones that produce the data for TGI major publications and consortium projects?
