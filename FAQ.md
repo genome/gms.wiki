@@ -11,11 +11,11 @@ We store all read data, even unaligned reads in BAM format to save space.  If we
 A typical tumor analysis involves running the `reference-alignment` pipeline for normal and tumor and then using these as inputs to the `somatic-variation` pipeline. If you have samples that you would like to analyze for germline variants, you simply define one `reference-alignment` model per sample and use the results from those directly. `reference-alignment` build result directories contain annotated VCFs of variants.
 
 #### Are the pipelines you make available really the ones that produce the data for TGI major publications and consortium projects?
-Yes.  As part of our commitment to the scientific community, an as our interpretation of fulfilling our grant obligations as a large-scale sequencing center, we make both our data and the means of producing it available.  It is our strongly held belief that this kind of transparency should be the cornerstone of publicly funded research.
+Yes.  As part of our commitment to the scientific community, and as our interpretation of fulfilling our grant obligations as a large-scale sequencing center, we make both our data and the means of producing it available.  It is our strongly held belief that this kind of transparency should be the cornerstone of publicly funded research.
 
 #### How does the GMS compare to genome analysis software frameworks by other genome centers, like GATK, Picard, and Firehose.
 
-The GMS is a pipeline / data management framework, while GATK and Picard are lower level tools collections used as parts of pipelines.  Picard and GATK are somewhat like a software library turned inside-out, for which components that use them are also launched as sub-commands.  Several GMS pipelines use Picard core functionality.  GATK can be used in GMS pipelines, as well, for users with a license.  Firehose is used for analysis that parallels that of GMS pipelines not discussed in the publication: Mutational Significance.
+The GMS is a pipeline / data management framework, while GATK and Picard are lower level tool collections used as parts of pipelines.  Picard and GATK are somewhat like a software library turned inside-out, for which components that use them are also launched as sub-commands.  Several GMS pipelines use Picard core functionality.  GATK can be used in GMS pipelines, as well, for users with a license.  Firehose is used for analysis that parallels that of GMS pipelines not discussed in the publication: Mutational Significance.
 
 #### How does the GMS compare to Galaxy?
 
@@ -31,7 +31,7 @@ Yes!  Nothing in the GMS depends on proprietary software, but Platform LSF (IBM)
 
 #### Is the GMS Secure?
 
-The GMS runs on Linux, and can be made as secure as anything on that platform, including most leading sites on the the internet.  If installed on an existing system it is as secure as that system.  You must configure Linux security yourself, so if you are not familiar with security standards consult someone who is.
+The GMS runs on Linux, and can be made as secure as anything on that platform, including most leading sites on the the internet.  If installed on an existing system it is as secure as that system.  You must configure Linux security yourself, so if you are not familiar with security standards, consult someone who is.
 
 #### Can I used SGE, PBS, or (insert my favorite job scheduler) instead of OpenLava/LSF?
 
@@ -45,11 +45,11 @@ A component in the GMS can be written in any language.  The “glue” layer is 
 
 When the wrapper around the tool really is just data, a hash the associated Perl module is just as simple as XML, probably simpler.  When a small amount of logic is required to wrap a tool, embedding code into XML or YAML becomes more cumbersome, and doesn’t provide much value in return.  We find that these tool wrappers are often much more complicated than one might initially expect.
 
-#### You web interface is mostly for process monitoring.  Why a command-line interface for running tools instead of doing that on the web too?
+#### Your web interface is mostly for process monitoring.  Why a command-line interface for running tools instead of doing that on the web too?
 
 A bioinformatician that cannot use the command-line is not likely to be able to perform leading-edge analysis.  The goal of the GMS is to empower those people.  Other tools aim to allow simpler tasks to be performed by staff with lower skill levels, but this is not the target audience of the GMS.
 
-#### Why do you UUIDs as IDs in the database, instead of integers like most databases do?
+#### Why do you use UUIDs as IDs in the database, instead of integers like most databases do?
 
 A UUID ensures that two labs can install the GMS separately, and later transfer data without collisions.  It also prevents an extra trip to the database to get an ID.
 
@@ -59,7 +59,7 @@ Write a read preprocessor, and stick it into the pipeline.  Then make a processi
 
 #### Why can’t I edit processing profiles?
 
-To “change” a processing profile you make a new processing profile.  The old processing profile can be deleted if there are zero models in the system that use it, but they will have different IDs.  Only the name is editable.  This principle holds with builds of genome models as well.  They can be replaced, but not changed.  The principle of immutability, popularized by the recent resurgence in functional programming languages, is not limited to those languaes.  It is key for concurrency/scaling, as well as trustworthy results.
+To “change” a processing profile you make a new processing profile.  The old processing profile can be deleted if there are zero models in the system that use it, but they will have different IDs.  Only the name is editable.  This principle holds with builds of genome models as well.  They can be replaced, but not changed.  The principle of immutability, popularized by the recent resurgence in functional programming languages, is not limited to those languages.  It is key for concurrency/scaling, as well as trustworthy results.
 
 #### What is “shortcutting”?
 
