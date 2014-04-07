@@ -76,3 +76,6 @@ After the `make` step, double check to make sure that the updated tar ball and a
 
 Now this tar-ball can be used in the sGMS install process by updating the 'APT_DUMP_VERSION=', line in the `gms` Makefile to the latest version of the APT DUMP. So for example APT_DUMP_VERSION=2013.03.10 will attempt to install using apt-mirror-min-ubuntu-12.04-2014.03.10.tgz.
 
+---------
+| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
+|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
