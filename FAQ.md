@@ -1,6 +1,6 @@
 ### Contents
 * [How do I cite the GMS?](#how-do-i-cite-the-gms)
-* [I think I have discovered a bug. How should I report it?](#i-think-i-have-discovered-a-bug--how-should-i-report-it)
+* [I think I have discovered a bug. How should I report it?](#i-think-i-have-discovered-a-bug-how-should-i-report-it)
 
 #### How do I cite the GMS?
 A paper submission is under way. Please check back here for citation details.
