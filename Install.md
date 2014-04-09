@@ -5,7 +5,7 @@ This document provides a general overview of the system requirements and install
 System Requirements
 -------------------
 
-To install the GMS you will need root/sudo access and a fast internet connection to download all packages and demonstration datasets (~700 Gb total)
+To install the GMS you will need root/sudo access and a fast internet connection to download all packages and demonstration data sets (~700 Gb total)
 
 Minimum System requirements for processing the example data through all pipelines:
  * 100 GB for reference-related data used by pipelines
@@ -23,7 +23,7 @@ For running on full-sized data we recommend a single high-performance blade with
 
 Or, a high performance cluster.
 
-For testing or review purposes using the demonstration datasets we recommend (at minimum):
+For testing or review purposes using the demonstration data sets we recommend (at minimum):
  * dual quad core @ 2.4GHz (64-bit)
  * 64GB ram
  * 1 2TB 7200rpm 6Gb/s hd for operating system
@@ -50,7 +50,7 @@ Installation on Mac OS X, Linux distributions other than Ubuntu 12.04, or other 
 ------------
 
 Installation on another platform requires a virtual machine (VM).  On a POSIX system that supports vagrant
-a Vagrant/VirtualBox install can be automaticaly performed.  The provides advantages over the third option
+a Vagrant/VirtualBox install can be automatically performed.  The provides advantages over the third option
 below, usable on Windows, because the Vagrant configuration can be extended to manage a whole cluster
 on Amazon, OpenStack, VMWare, etc. 
 
@@ -278,7 +278,7 @@ needs, and to change those decisions over time.
 
 Independent GMS installations lean entirely on standard Unix/Linux permissions and sharing facilities (SSH, NFS, etc.), 
 and are as secure as those facilities.  Another GMS cannot access your data any more than a random user on the internet 
-could, but the system is configured to allow sharing to be as convienient and granular as the adminstrators prefer later.
+could, but the system is configured to allow sharing to be as convenient and granular as the administrators prefer later.
 
 Within a GMS instance, all users are in a single Unix group, and all directories are writable by that group.  If 
 a given group of users cannot be trusted to this level, it is best to install independent systems, and use the
@@ -287,67 +287,11 @@ Institute uses one system for a staff of several hundred (combining programmers,
 with isolated instances in preparation only for medical diagnostics.
 
 In a hierarchical organization, a group of individual GMS installations can export metadata to a larger GMS, without 
-copying it, providing centralization of metadata, while distributiong load, and keeping data in cost centers.
+copying it, providing centralization of metadata, while distributing load, and keeping data in cost centers.
 
 At its most extreme, in an environment that requires per-user security, each user could install a GMS independently, 
-and use the "federation" capabilities to attach the systems of co-workers, share data, and peform larger scale analysis
+and use the "federation" capabilities to attach the systems of co-workers, share data, and perform larger scale analysis
 entirely within that framework. 
-
-
-System Expansion (under development)
-------------
-Step 1.  Add a host to the network running Ubuntu 12.04
-Step 2.  Ensure you can log into the remote matchine with ssh without a password, and can sudo
-Step 3.  On the original machine, run this: genome sys node add $IP ##FIXME: not pushed
-
-To work with expanding the system beyond one node:
-
-```bash
-genome sys node list    ##FIXME not pushed
-genome sys node add     ##FIXME not pushed
-genome sys node remove  ##FIXME not pushed
-```
-
-To make the GMS aware of disk at a given mount point:
-
-```bash
-genome disk volume list
-genome disk volume attach               ##FIXME not pushed
-genome disk volume detach               ##FIXME not pushed
-genome disk volume disable-allocation   ##FIXME not pushed
-genome disk volume enable-allocation    ##FIXME not pushed
-```
-
-To attach/detach other systems:
-
-```bash
-genome sys gateway list
-genome sys gateway attach
-genome sys gateway detach
-```
-
-Because the system always uses unique paths, data across systems can be federated easily.  No path to any
-data you generate will match the path anyone else uses, allowing mounting and copying of data to occur without collisions.
-
-There is a special GMS user and group on every system, with a name like gms$GENOME_SYS_ID
-
-```bash
-finger gms$GENOME_SYS_ID ##FIXME: still using the genome user
-groups gms$GENOME_SYS_ID ##FIXME: still using the genome group
-```
-
-All users on a given GMS installation will also be members of the above group.
-
-To do this for new users beyond the user that installs the system, run:
-
-```bash
-genome sys user init ##FIXME: not pushed
-```
-
-When other GMS installations give your installation permissions, they will add a user with that name 
-and give permissions to that user.  When you attach their systems, you will do so as that user, and
-their data will, conversely, be owned by the matching user on your system. 
-
 
 ---------
 | [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
