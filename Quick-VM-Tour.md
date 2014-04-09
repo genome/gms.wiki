@@ -80,7 +80,7 @@ Open a Terminal window by clicking the black icon on the left.  Then execute the
 
 ```
 genome model list
-``
+```
 
 Start a the `genotype-microarray` builds for tumor and normal as follows: 
 ```
