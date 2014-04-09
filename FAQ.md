@@ -3,6 +3,7 @@
 * [I think I have discovered a bug. How should I report it?](#i-think-i-have-discovered-a-bug-how-should-i-report-it)
 * [The GMS uses BAM files to store raw data, even as input to alignment. What if I only have FASTQ files?](#the-gms-uses-bam-files-to-store-raw-data-even-as-input-to-alignment-what-if-i-only-have-fastq-files)
 * [The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?](#the-gms-manuscript-is-focused-on-somatic-analysis--what-about-germline-analysis-of-single-samples)
+* [Can I just download the HCC1395 cell line data?](#can-i-just-download-the-hcc1395-cell-line-data)
 * [Are the pipelines you make available really the ones that produce the data for TGI publications and consortium projects?](#are-the-pipelines-you-make-available-really-the-ones-that-produce-the-data-for-tgi-publications-and-consortium-projects)
 * [I just want to do exome analysis. Can I do that?](#i-just-want-to-do-exome-analysis-can-i-do-that)
 * [How does the GMS compare to other genome analysis software frameworks like GATK, Picard, and Firehose?](#how-does-the-gms-compare-to-other-genome-analysis-software-frameworks-like-gatk-picard-and-firehose)
@@ -36,6 +37,9 @@ We store all read data, even unaligned reads in BAM format to save space.  If we
 
 #### The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?
 A typical tumor analysis involves running the `reference-alignment` pipeline for normal and tumor and then using these as inputs to the `somatic-variation` pipeline. If you have samples that you would like to analyze for germline variants, you simply define one `reference-alignment` model per sample and use the results from those directly. `reference-alignment` build result directories contain annotated VCFs of variants.
+
+#### Can I just download the HCC1395 cell line data?
+We provide a complete set of high quality, 2x100 bp Illumina sequence data for HCC1395 (tumor) and HCC1395/BL. This data consists of whole genome, whole exome, and whole transcriptome data for both cell lines. A total of 12 lanes of HiSeq 2000 data are provided. Yes, you are welcome to use this data for your own purposes. Please cite the GMS manuscript if you use this data. Details on how to downloaded the data can be found here: <a href="https://github.com/genome/gms/wiki/HCC1395-WGS-Exome-RNA-Seq-Data">HCC1395 WGS, Exome, and RNA-Seq Data</a>
 
 #### Are the pipelines you make available really the ones that produce the data for TGI publications and consortium projects?
 Yes.  As part of our commitment to the scientific community, and as our interpretation of fulfilling our grant obligations as a large-scale sequencing center, we make both our data and the means of producing it available.  It is our strongly held belief that this kind of transparency should be the cornerstone of publicly funded research.
