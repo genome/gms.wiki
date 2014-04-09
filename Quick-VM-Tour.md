@@ -1,7 +1,7 @@
 The simplest way to get a quick sense of what the GMS is all about might be to try loading a virtual machine where the GMS has already been installed and configured.  
 
-### Step 1. Install VirtualBox
-The virtual machine was created with [VirtualBox](https://www.virtualbox.org/).  Download and install VirtualBox for your system here:<br>
+### Step 1. Install VirtualBox (>= 4.3.8)
+The virtual machine was created with [VirtualBox](https://www.virtualbox.org/) version 4.3.8.  VirtualBox is open-source and freely available for the Mac, Linux, and Windows platforms.  Download and install VirtualBox for your system here:<br>
 [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
 ### Step 2. Download a Pre-configured GMS VirtualMachine Image
@@ -13,3 +13,44 @@ The image files are large (~48 Gb) and will take some time to download. You shou
 ```
 wget https://xfer.genome.wustl.edu/gxfer1/project/gms/vms/GMS_VM_V1.zip
 ```
+
+### Step 3. Unpack the Image 
+
+Use your favorite decompression software to unpack the virtual machine.  For example, in a Mac or Linux terminal you could use `unzip GMS_VM_V1.zip`.  On Mac or Windows you can probably simply double-click the archive file.  
+
+### Step 4. Import the Image
+
+Open VirtualBox and add the GMS virtual machine by selecting the GMS .vbox file as follows.
+
+Within VirtualBox, use the `Machine -> Add` option:
+
+![Adding a Virtual Machine in VirtualBox](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_01.png)
+
+Find the GMS `.vbox` file and open it:
+
+![Open the GMS .vbox file](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_02.png)
+
+### Step 5. Configure system resources to be used for the virtual machine
+
+Depending on the resources available on your system you may want to adjust resource usage.  For example, you might adjust the base memory, video memory, CPUs, and network connection type. To adjust each of these and more, select the machine `GMS_VM_V1` and press the `Settings` button at the top left of the VirtualBox interface.
+
+General settings:
+
+![General settings](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_06.png)
+
+Number of processors:
+
+![Number of processors](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_07.png)
+
+Base memory:
+
+![Base memory](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_08.png)
+
+Video memory:
+
+![Video memory](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_09.png)
+
+Network (set to `NAT` by default by `Bridged Adaptor` may be faster):
+
+![Network](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_10.png)
+
