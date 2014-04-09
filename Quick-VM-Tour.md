@@ -68,14 +68,47 @@ Logging into the GMS
 
 ![Logging into the GMS](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_11.png)
 
-### Step 6. Open the GMS web-viewer and explore demonstration models, processing-profiles, instrument-data, etc.
+### Step 7. Open the GMS web-viewer and explore demonstration models, processing-profiles, instrument-data, etc.
 
 Open the FireFox browser by clicking the orange and blue icon on the left.
 
 ![GMS Web-viewer](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_05.png)
 
-### Step 7. Start some test builds and monitor their progress
+### Step 8. Perform some initial sanity checks of the system
+Open a Terminal window by clicking the black icon on the left.  Then execute the following commands to test various basic components of the system:
+```
+lsid                      # You should see the openlava cluster identification
+lsload                    # You should see a report of available resources
+bjobs                     # You should not have any unfinished jobs yet
+bsub 'sleep 60'           # You should be able to submit a job to openlava (run bjobs again to see it)
+bhosts                    # You should see one host
+bqueues                   # You should see four queues
+genome disk group list    # You should see four disk groups
+genome disk volume list   # You should see at least one volume for your local drive
+genome sys gateway list   # You should see two gateways, one for your new home system and one for the test data "GMS1"
+```
 
+### Step 9. Perform some basic queries of the database
+```
+# list the metadata that is already present in the database:
+genome taxon list
+genome individual list
+genome sample list
+genome library list
+genome instrument-data list solexa
+
+# list the pre-defined models (no results yet ... you will launch these and generate results):
+genome model list
+
+# view the processing profiles (pipeline descriptions) associated with those models:
+genome processing-profile view --processing-profile='Default Reference Alignment'
+genome processing-profile view --processing-profile='Default Somatic Variation Exome'
+genome processing-profile view --processing-profile='Default Somatic Variation WGS'
+genome processing-profile view --processing-profile='Default Ovation V2 RNA-seq'
+genome processing-profile view --processing-profile='cuffcompare/cuffdiff 2.0.2 protein_coding only'
+```
+
+### Step 10. Start some test builds and monitor their progress
 Open a Terminal window by clicking the black icon on the left.  Then execute the following command to view models that have already been defined in the system for demonstration purposes:
 
 ```
