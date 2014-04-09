@@ -78,3 +78,7 @@ genome instrument-data import basic                                             
 ```
 
 The `genome instrument-data import basic` command imports sequence reads.  In this example, our data source is a bam file in the current directory and we're importing as sequence produced from the library we created in the previous step.
+
+---------
+| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
+|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
