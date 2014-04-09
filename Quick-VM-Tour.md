@@ -4,6 +4,8 @@ The virtual machine is a self contained sandbox. The idea is for you to take a s
 
 Please note that the pre-configured GMS is meant for simple demonstration purposes only.  If you wish to use the system in earnest for large-scale analysis you will want to identify appropriate hardware and adopt one of the installation methods described in the <a href="https://github.com/genome/gms/wiki/Install">Install Manual</a>. 
 
+Finally, to keep this tutorial simple, many details are left out. These details can be found throughout the GMS manuscript and elsewhere in the GMS wiki. For example, the <a href="https://github.com/genome/gms/wiki/Install">Installation Guide</a>, the <a href="https://github.com/genome/gms/wiki/HCC1395-WGS-Exome-RNA-Seq-Data">Location and Description of the HCC1395 Data</a>, the <a href="https://github.com/genome/gms/wiki/FAQ">FAQ page</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Guide to Importing your own Data</a>, the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Beginners Guide to Demonstration analysis</a>, and much more... 
+
 ### Step 1. Install VirtualBox (>= 4.3.8)
 The virtual machine was created with [VirtualBox](https://www.virtualbox.org/) version 4.3.8.  VirtualBox is open-source and freely available for the Mac, Linux, and Windows platforms.  Download and install VirtualBox for your system here:<br>
 [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
@@ -61,3 +63,41 @@ Network (set to `NAT` by default by `Bridged Adaptor` may be faster):
 ### Step 6. Start the GMS system
 
 Select the machine `GMS_VM_V1` and press the `Start ->` button at the top left of the VirtualBox interface. The machine will boot and you will be automatically logged in as the user `genome`.  If you are ever prompted for a password, remember that both the username and password for the system are `genome`.  When the machine boots, you may prompted with some messages about keyboard and mouse settings. You can safely dismiss these.  
+
+Logging into the GMS
+
+![Logging into the GMS](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_11.png)
+
+### Step 6. Open the GMS web-viewer and explore demonstration models, processing-profiles, instrument-data, etc.
+
+Open the FireFox browser by clicking the orange and blue icon on the left.
+
+![GMS Web-viewer](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_05.png)
+
+### Step 7. Start some test builds and monitor their progress
+
+Open a Terminal window by clicking the black icon on the left.  Then execute the following command to view models that have already been defined in the system for demonstration purposes:
+
+```
+genome model list
+``
+
+Start a the `genotype-microarray` builds for tumor and normal as follows: 
+```
+genome model build start 'hcc1395-normal-snparray'
+genome model build start 'hcc1395-tumor-snparray'
+```
+
+![Starting a genotype microarray build for the normal DNA sample](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_03.png)
+
+You can monitor progress of ongoing analysis runs in several ways.  For example, you can load the GMS web-viewer and go to the `builds` tab.  Or you can view the status of all builds in a Terminal using the command `genome model build list`.  Or you can view a much more detailed status of a running build using the following command for the build of interest (replacing '$build_id' with your own build ID): 
+
+```
+genome model build view '$build_id'
+```
+
+![View a running build](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_04.png)
+
+
+
+
