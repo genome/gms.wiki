@@ -9,7 +9,18 @@ Please note that the pre-configured GMS is meant for simple demonstration purpos
 Finally, to keep this tutorial simple, many details are left out. These details can be found throughout the GMS manuscript and elsewhere in the GMS wiki. For example, the <a href="https://github.com/genome/gms/wiki/Install">Installation Guide</a>, the <a href="https://github.com/genome/gms/wiki/HCC1395-WGS-Exome-RNA-Seq-Data">Location and Description of the HCC1395 Data</a>, the <a href="https://github.com/genome/gms/wiki/FAQ">FAQ page</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Guide to Importing your own Data</a>, the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Beginners Guide to Demonstration analysis</a>, and much more... 
 
 ## Table of contents
+* [Introduction](#introduction) 
+* [Table of contents](#table-of-contents) 
 * [Step 1. Install VirtualBox](#step-1-install-virtualbox)
+* [Step 2. Download a Pre-configured GMS VirtualMachine Image](#step-2-download-a-pre-configured-gms-virtualmachine-image)
+* [Step 3. Unpack the Image](#step-3-unpack-the-image)
+* [Step 4. Import the Image](#step-4-import-the-image)
+* [Step 5. Configure system resources to be used for the virtual machine](#step-5-configure-system-resources-to-be-used-for-the-virtual-machine)
+* [Step 6. Start the GMS system](#step-6-start-the-gms-system)
+* [Step 7. Open the GMS web-viewer and explore demonstration models, processing-profiles, instrument-data, etc.](#step-7-open-the-gms-web-viewer-and-explore-demonstration-models-processing-profiles-instrument-data-etc)
+* [Step 8. Perform some initial sanity checks of the system](#step-8-perform-some-initial-sanity-checks-of-the-system)
+* [Step 9. Perform some basic queries of the database](#step-9-perform-some-basic-queries-of-the-database)
+* [Step 10. Start some test builds and monitor their progress](#step-10-start-some-test-builds-and-monitor-their-progress)
 
 ## Steps
 
