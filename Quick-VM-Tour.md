@@ -98,6 +98,19 @@ genome model build view '$build_id'
 
 ![View a running build](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_04.png)
 
+Once the `genotype-microarray` builds are done launch the `reference-alignment` builds for the exome data as follows (you may want to do one at a time if you are running on a small machine like a laptop):
 
+```
+genome model build start 'hcc1395-normal-refalign-exome'
+```
 
+![Starting a reference-alignment build](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_12.png)
+
+Once again you can view the progress of this build as follows:
+
+```
+genome model build view '$build_id'
+```
+
+![View a progress of a reference-alignment build](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_13.png)
 
