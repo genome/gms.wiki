@@ -1,5 +1,7 @@
 The simplest way to get a quick sense of what the GMS is all about might be to try loading a virtual machine where the GMS has already been installed and configured.  
 
+The pre-configured GMS is meant for demonstration purposes only.  If you wish to use the system in earnest for analysis you will eventually need to identify appropriate hardware and adopt one of the installation methods described in the <a href="https://github.com/genome/gms/wiki/Install">Install Manual</a>.
+
 ### Step 1. Install VirtualBox (>= 4.3.8)
 The virtual machine was created with [VirtualBox](https://www.virtualbox.org/) version 4.3.8.  VirtualBox is open-source and freely available for the Mac, Linux, and Windows platforms.  Download and install VirtualBox for your system here:<br>
 [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
@@ -54,3 +56,6 @@ Network (set to `NAT` by default by `Bridged Adaptor` may be faster):
 
 ![Network](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_10.png)
 
+### Step 6. Start the GMS system
+
+Select the machine `GMS_VM_V1` and press the `Start ->` button at the top left of the VirtualBox interface. The machine will boot and you will be automatically logged in as the user `genome`.  If you are ever prompted for a password, remember that both the username and password for the system are `genome`.
