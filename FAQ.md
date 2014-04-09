@@ -4,7 +4,7 @@
 * [The GMS uses BAM files to store raw data, even as input to alignment. What if I only have FASTQ files?](#the-gms-uses-bam-files-to-store-raw-data-even-as-input-to-alignment-what-if-i-only-have-fastq-files)
 * [The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?](#the-gms-manuscript-is-focused-on-somatic-analysis--what-about-germline-analysis-of-single-samples)
 * [Are the pipelines you make available really the ones that produce the data for TGI publications and consortium projects?](#are-the-pipelines-you-make-available-really-the-ones-that-produce-the-data-for-tgi-publications-and-consortium-projects)
-* [I just want to do exome analysis. Can I do that?](I-just-want-to-do-exome-analysis--Can-I-do-that)
+* [I just want to do exome analysis. Can I do that?](#I-just-want-to-do-exome-analysis--Can-I-do-that)
 * [How does the GMS compare to other genome analysis software frameworks like GATK, Picard, and Firehose?](#how-does-the-gms-compare-to-other-genome-analysis-software-frameworks-like-gatk-picard-and-firehose)
 * [How does the GMS compare to Galaxy?](#how-does-the-gms-compare-to-galaxy)
 * [How does the GMS compare to SeqWare?](#how-does-the-gms-compare-to-seqware)
