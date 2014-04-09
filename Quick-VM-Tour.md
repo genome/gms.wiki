@@ -1,6 +1,8 @@
-The simplest way to get a quick sense of what the GMS is all about might be to try loading a virtual machine where the GMS has already been installed and configured.  
+The simplest way to get a quick sense of what the GMS is all about might be to try loading a virtual machine where the GMS has already been installed and configured. When the GMS virtual machine loads you will be logged in as the user `genome` (with a password that is also `genome`).  All installation and configuration steps will be complete and demonstration data will be in place. The system can be immediately tested by running `genotype-microarray`, `reference-alignment`, `somatic-variation`, `rna-seq`, `differential-expression`, and `clin-seq pipelines` on this demonstration data.
 
-The pre-configured GMS is meant for demonstration purposes only.  If you wish to use the system in earnest for analysis you will eventually need to identify appropriate hardware and adopt one of the installation methods described in the <a href="https://github.com/genome/gms/wiki/Install">Install Manual</a>.
+The virtual machine is a self contained sandbox. The idea is for you to take a short tour of the GMS, execute some simple GMS commands, view some features in the GMS web-viewer, etc.  When you are done, you can remove the Virtual Machine and your system will be completely unaffected by the test.
+
+Please note that the pre-configured GMS is meant for simple demonstration purposes only.  If you wish to use the system in earnest for large-scale analysis you will want to identify appropriate hardware and adopt one of the installation methods described in the <a href="https://github.com/genome/gms/wiki/Install">Install Manual</a>. 
 
 ### Step 1. Install VirtualBox (>= 4.3.8)
 The virtual machine was created with [VirtualBox](https://www.virtualbox.org/) version 4.3.8.  VirtualBox is open-source and freely available for the Mac, Linux, and Windows platforms.  Download and install VirtualBox for your system here:<br>
@@ -58,4 +60,4 @@ Network (set to `NAT` by default by `Bridged Adaptor` may be faster):
 
 ### Step 6. Start the GMS system
 
-Select the machine `GMS_VM_V1` and press the `Start ->` button at the top left of the VirtualBox interface. The machine will boot and you will be automatically logged in as the user `genome`.  If you are ever prompted for a password, remember that both the username and password for the system are `genome`.
+Select the machine `GMS_VM_V1` and press the `Start ->` button at the top left of the VirtualBox interface. The machine will boot and you will be automatically logged in as the user `genome`.  If you are ever prompted for a password, remember that both the username and password for the system are `genome`.  When the machine boots, you may prompted with some messages about keyboard and mouse settings. You can safely dismiss these.  
