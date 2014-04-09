@@ -1,3 +1,5 @@
+## Introduction
+
 The simplest way to get a quick sense of what the GMS is all about might be to try loading a virtual machine where the GMS has already been installed and configured. When the GMS virtual machine loads you will be logged in as the user `genome` (with a password that is also `genome`).  All installation and configuration steps will be complete and demonstration data will be in place. The system can be immediately tested by running `genotype-microarray`, `reference-alignment`, `somatic-variation`, `rna-seq`, `differential-expression`, and `clin-seq pipelines` on this demonstration data.
 
 The virtual machine is a self contained sandbox. The idea is for you to take a short tour of the GMS, execute some simple GMS commands, view some features in the GMS web-viewer, etc.  When you are done, you can remove the Virtual Machine and your system will be completely unaffected by the test.
@@ -6,8 +8,13 @@ Please note that the pre-configured GMS is meant for simple demonstration purpos
 
 Finally, to keep this tutorial simple, many details are left out. These details can be found throughout the GMS manuscript and elsewhere in the GMS wiki. For example, the <a href="https://github.com/genome/gms/wiki/Install">Installation Guide</a>, the <a href="https://github.com/genome/gms/wiki/HCC1395-WGS-Exome-RNA-Seq-Data">Location and Description of the HCC1395 Data</a>, the <a href="https://github.com/genome/gms/wiki/FAQ">FAQ page</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Guide to Importing your own Data</a>, the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Beginners Guide to Demonstration analysis</a>, and much more... 
 
-### Step 1. Install VirtualBox (>= 4.3.8)
-The virtual machine was created with [VirtualBox](https://www.virtualbox.org/) version 4.3.8.  VirtualBox is open-source and freely available for the Mac, Linux, and Windows platforms.  Download and install VirtualBox for your system here:<br>
+## Table of contents
+* [Install VirtualBox](#install-virtualBox)
+
+## Steps
+
+### Step 1. Install VirtualBox
+The virtual machine was created with [VirtualBox](https://www.virtualbox.org/) version 4.3.8.  VirtualBox is open-source and freely available for the Mac, Linux, and Windows platforms.  You should install VirtualBox version >=4.3.8. Download and install VirtualBox for your system here:<br>
 [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
 ### Step 2. Download a Pre-configured GMS VirtualMachine Image
