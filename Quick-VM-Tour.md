@@ -182,3 +182,7 @@ genome model list --filter name='hcc1395-tumor-refalign-exome' --show id,name,la
 ```
 
 For many more examples, refer to the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>.
+
+---------
+| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
+|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
