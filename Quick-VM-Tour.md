@@ -119,3 +119,15 @@ genome model build view '$build_id'
 
 ![View a progress of a reference-alignment build](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_13.png)
 
+As above you can find the results files for the `reference-alignment` pipeline including BAM files and germline variants in VCF format as follows: 
+```
+genome model build list --filter model.name='hcc1395-normal-refalign-exome' --show model.name,data_directory
+genome model build list --filter model.name='hcc1395-tumor-refalign-exome' --show model.name,data_directory
+```
+
+To get the final, merged, sorted, duplicate-marked BAM from the tumor exome alignment, you can use the following method:
+```
+genome model list --filter name='hcc1395-tumor-refalign-exome' --show id,name,last_complete_build.merged_alignment_result.bam_path
+```
+
+For many more examples, refer to the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>.
