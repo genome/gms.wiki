@@ -4,6 +4,7 @@
 * [The GMS uses BAM files to store raw data, even as input to alignment. What if I only have FASTQ files?](#the-gms-uses-bam-files-to-store-raw-data-even-as-input-to-alignment-what-if-i-only-have-fastq-files)
 * [The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?](#the-gms-manuscript-is-focused-on-somatic-analysis--what-about-germline-analysis-of-single-samples)
 * [Are the pipelines you make available really the ones that produce the data for TGI publications and consortium projects?](#are-the-pipelines-you-make-available-really-the-ones-that-produce-the-data-for-tgi-publications-and-consortium-projects)
+* [I just want to do exome analysis. Can I do that?](I-just-want-to-do-exome-analysis--Can-I-do-that)
 * [How does the GMS compare to other genome analysis software frameworks like GATK, Picard, and Firehose?](#how-does-the-gms-compare-to-other-genome-analysis-software-frameworks-like-gatk-picard-and-firehose)
 * [How does the GMS compare to Galaxy?](#how-does-the-gms-compare-to-galaxy)
 * [How does the GMS compare to SeqWare?](#how-does-the-gms-compare-to-seqware)
@@ -38,6 +39,9 @@ A typical tumor analysis involves running the `reference-alignment` pipeline for
 
 #### Are the pipelines you make available really the ones that produce the data for TGI publications and consortium projects?
 Yes.  As part of our commitment to the scientific community, and as our interpretation of fulfilling our grant obligations as a large-scale sequencing center, we make both our data and the means of producing it available.  It is our strongly held belief that this kind of transparency should be the cornerstone of publicly funded research.
+
+#### I just want to do exome analysis. Can I do that?
+Yes. You can process exome or wgs data alone through the `reference-alignment`, `somatic-variation`, and `clin-seq` pipelines.  Similarly you can just process rna-seq data through the `rna-seq`, `differential-expression`, and `clin-seq` pipelines. Once you have your samples and instrument data imported, you can also use `genome model clin-seq advise`.  This tool will attempt to guide you through the process of defining and running all of the pipelines suitable for the data you have.
 
 #### How does the GMS compare to other genome analysis software frameworks like GATK, Picard, and Firehose?
 
