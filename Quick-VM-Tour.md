@@ -98,6 +98,11 @@ genome model build view '$build_id'
 
 ![View a running build](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_04.png)
 
+You can find the `genotype-microarray` results files as follows:
+```
+genome model build list --filter model.name='hcc1395-normal-snparray' --show data_directory
+```
+
 Once the `genotype-microarray` builds are done launch the `reference-alignment` builds for the exome data as follows (you may want to do one at a time if you are running on a small machine like a laptop):
 
 ```
