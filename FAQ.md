@@ -1,6 +1,6 @@
 ### Contents
 * [How do I cite the GMS?](#how-do-i-cite-the-gms)
-* [The GMS installation is time consuming. What is the fastest and easiest way for me to take a tour of the system?](#the-gms-installation-is-time-consuming-what-is-the-fastest-and-easiest-way-for-me-to-take-a-tour-of the-system)
+* [The GMS installation is time consuming. What is the fastest and easiest way for me to take a tour of the system?](#the-gms-installation-is-time-consuming-what-is-the-fastest-and-easiest-way-for-me-to-take-a-tour-of-the-system)
 * [I think I have discovered a bug. How should I report it?](#i-think-i-have-discovered-a-bug-how-should-i-report-it)
 * [The GMS uses BAM files to store raw data, even as input to alignment. What if I only have FASTQ files?](#the-gms-uses-bam-files-to-store-raw-data-even-as-input-to-alignment-what-if-i-only-have-fastq-files)
 * [The GMS manuscript is focused on somatic analysis.  What about germline analysis of single samples?](#the-gms-manuscript-is-focused-on-somatic-analysis--what-about-germline-analysis-of-single-samples)
