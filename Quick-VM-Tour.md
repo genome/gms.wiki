@@ -9,7 +9,7 @@ Please note that the pre-configured GMS is meant for simple demonstration purpos
 Finally, to keep this tutorial simple, many details are left out. These details can be found throughout the GMS manuscript and elsewhere in the GMS wiki. For example, the <a href="https://github.com/genome/gms/wiki/Install">Installation Guide</a>, the <a href="https://github.com/genome/gms/wiki/HCC1395-WGS-Exome-RNA-Seq-Data">Location and Description of the HCC1395 Data</a>, the <a href="https://github.com/genome/gms/wiki/FAQ">FAQ page</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Guide to Importing your own Data</a>, the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Beginners Guide to Demonstration analysis</a>, and much more... 
 
 ## Table of contents
-* [Install VirtualBox](#install-virtualBox)
+* [Step 1. Install VirtualBox](#step-1-install-virtualbox)
 
 ## Steps
 
