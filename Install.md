@@ -161,7 +161,7 @@ To expand the system to multiple nodes, add disks, or use network-attached stora
 Usage
 -----
 
-To install the an example set of human cancer data, including reference sequences and annotation data sets, log into the system, move into the gms repo directory, and running the following:
+To install the an example set of human cancer data, including reference sequences and annotation data sets, *log into the system*, then move into the gms repo directory (e.g. `cd /vagrant/gms` or `cd ~/gms`), and running the following:
 
 ```bash
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball
