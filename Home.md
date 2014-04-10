@@ -6,6 +6,9 @@ GMS also serves as a platform for bioinformatics development, allowing a large t
 
 As a demonstration of the GMS, we performed an integrated analysis of whole genome, exome and transcriptome sequencing data from a breast cancer cell line (HCC1395) and matched lymphoblastoid line (HCC1395 BL) and produced an integrated analysis of these data. The results are available for users to test the software, complete tutorials and develop novel GMS pipeline configurations. 
 
+For a brief demonstration of the GMS please start with the: 
+<a href="https://github.com/genome/gms/wiki/Quick-VM-Tour">Quick Tour in a Pre-configured Virtual Machine</a>.
+
 #### Quick navigation:
 
 | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]]|
