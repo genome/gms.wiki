@@ -5,7 +5,7 @@ This document provides a general overview of the system requirements and install
 System Requirements
 -------------------
 
-To install the GMS you will need root/sudo access and a fast internet connection to download all packages and demonstration data sets (~700 Gb total)
+To install the GMS you will need root/sudo access and a fast internet connection to download all packages and demonstration data sets (150 - 500 Gb total depending on which data set you select).
 
 Minimum System requirements for processing the example data through all pipelines:
  * 100 GB for reference-related data used by pipelines
