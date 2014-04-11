@@ -115,7 +115,7 @@ echo $GENOME_HOME # /opt/gms/$GENOME_SYS_ID
 
 The initial system has one node, and that node has only its local disk on which to perform analysis.  
 To expand the system to multiple nodes, add disks, or use network-attached storage, see the documentation on
-System Expansion (**DOCUMENT AND LINK FROM HERE**).
+<a href="https://github.com/genome/gms/wiki/GMS-System-Expansion">System Expansion</a>.
 
 
 ###Usage
