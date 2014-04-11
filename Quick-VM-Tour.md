@@ -8,8 +8,12 @@ Please note that the pre-configured GMS is meant for simple demonstration purpos
 
 Finally, to keep this tutorial simple, many details are left out. These details can be found throughout the GMS manuscript and elsewhere in the GMS wiki. For example, the <a href="https://github.com/genome/gms/wiki/Install">Installation Guide</a>, the <a href="https://github.com/genome/gms/wiki/HCC1395-WGS-Exome-RNA-Seq-Data">Location and Description of the HCC1395 Data</a>, the <a href="https://github.com/genome/gms/wiki/FAQ">FAQ page</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Guide to Importing your own Data</a>, the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>, the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">Beginners Guide to Demonstration analysis</a>, and much more... 
 
+## System Requirements
+Genome analysis is computationally intense and involves very large data files. Even the following demonstration analysis with down-sampled data will require considerable cpu, memory, and storage. That being said, we have been able to get the demonstration analysis to succeed on a 2013 MacBook Pro Laptop (OSX 10.9.2) within a VirtualBox virtual machine that was allocated: 3 cpus, 12 GB memory, and ~250 Gb of disk space. We recommend testing with resources greater than this if possible.
+
 ## Table of contents
 * [Introduction](#introduction) 
+* [System Requirements](#system-requirements)
 * [Table of contents](#table-of-contents) 
 * [Step 1. Install VirtualBox](#step-1-install-virtualbox)
 * [Step 2. Download a Pre-configured GMS VirtualMachine Image](#step-2-download-a-pre-configured-gms-virtualmachine-image)
@@ -56,7 +60,7 @@ Find the GMS `.vbox` file and open it:
 
 ### Step 5. Configure system resources to be used for the virtual machine
 
-Depending on the resources available on your system you may want to adjust resource usage.  For example, you might adjust the base memory, video memory, CPUs, and network connection type. To adjust each of these and more, select the machine `GMS_VM_V1` and press the `Settings` button at the top left of the VirtualBox interface.
+Depending on the resources available on your system you may want to adjust resource usage.  For example, you might adjust the base memory, video memory, CPUs, and network connection type. To adjust each of these and more, select the machine `GMS_VM_V1` and press the `Settings` button at the top left of the VirtualBox interface. As a general role you might allocate 50-75% of system resources to you virtual machine.  For example: 3 of 4 cpus, 8 of 12 Gb base memory, and 64 of 128 Mb video memory. If you have more memory and cpus available, we recommend using them, but make sure you leave enough resources for your host to continue normal operation. 
 
 General settings:
 
