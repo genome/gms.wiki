@@ -119,13 +119,15 @@ To expand the system to multiple nodes, add disks, or use network-attached stora
 
 
 ###Usage
-To install the an example set of human cancer data, including reference sequences and annotation data sets, log into the system, move into the gms repo directory, and running the following:
+To install an example set of human cancer data, including reference sequences and annotation data sets, first *log into the system*, then move into the gms repo directory (e.g. `cd /vagrant/gms` or `cd ~/gms`), and finally run the following:
 
 ```bash
-./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb
 ```
 
 The example above will download a down-sampled demonstration data set.  Valid values of `data` are `hcc1395`, `hcc1395_1percent`, `hcc1395_1tenth_percent`, and `none`.  If you chose the full `hcc1395` dataset consisting of whole genome, exome and transcriptome data for tumor and normal, this data set is 313 GB.  It may consume considerable bandwidth and be very slow to install.
+
+The example above assumes you are testing on a system with limited resources (`--low_resources`) and `X` GB of memory (`--memory=Xgb`).  If you are on a large server you should drop these two options. Otherwise, specify the memory available on your system or within you VM if applicable.  See `./setup/prime-system.pl --help` for details.
 
 ```  
 # list the data you just imported
