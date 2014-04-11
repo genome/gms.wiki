@@ -23,12 +23,12 @@ For running on full-sized data we recommend a single high-performance blade with
 
 Or, a high performance cluster.
 
-For testing or review purposes using the demonstration data sets we recommend (at minimum):
- * dual quad core @ 2.4GHz (64-bit)
- * 64GB ram
- * 1 2TB 7200rpm 6Gb/s hd for operating system
- * 1 2TB 7200rpm 6Gb/s hd for /tmp
- * 1 3TB 7200rpm 6Gb/s hd for data (/opt/gms)
+For testing or review purposes using the down-sampled demonstration data sets we recommend (at minimum):
+ * Dual quad core @ 2.4GHz (64-bit)
+ * 16GB ram
+ * 1 2TB 7200rpm 6Gb/s storage
+
+Refer to the Supplementary Materials of the GMS manuscript for detailed examples of test systems we used for benchmarking.
 
 Installation on Ubuntu 12.04
 ------------
