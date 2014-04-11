@@ -1,5 +1,8 @@
 ##Introduction
-This tutorial is part of a Beginner's Guide series that will walk a new user through the process of installing and running a small demonstration data set for review/evaluation purposes. The simplest path to installing the sGMS is on a fresh Ubuntu (Precise) box. Minimum system requirements and additional installation options are also available on the [Install](https://github.com/genome/gms/wiki/Install) page. 
+This tutorial is part of a Beginner's Guide series that will walk a new user through the process of installing and running a small demonstration data set for review/evaluation purposes. The simplest path to installing the sGMS is on a fresh Ubuntu (Precise) box. Discussion of minimum system requirements and additional installation options are also available on the [Install](https://github.com/genome/gms/wiki/Install) page. 
+
+##System Requirements
+Genome analysis is computationally intense and involves very large data files. Even the following demonstration analysis with down-sampled data will require considerable cpu, memory, and storage. That being said, we have been able to get the demonstration analysis to succeed on a 2013 MacBook Pro Laptop (OSX 10.9.2) within a VirtualBox virtual machine that was allocated: 3 cpus, 12 GB memory, and ~250 Gb of disk space. We recommend testing with resources greater than this if possible.
 
 ##Installing Ubuntu
 First, obtain an installation image for Ubuntu 12.04.4 LTS (PRECISE) from:
