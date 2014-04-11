@@ -42,6 +42,11 @@ The image files are large (~48 Gb) and will take some time to download. You shou
 wget -c https://xfer.genome.wustl.edu/gxfer1/project/gms/vms/GMS_VM_V1.zip
 ```
 
+Or using `curl` instead
+```
+curl -C - -O https://xfer.genome.wustl.edu/gxfer1/project/gms/vms/GMS_VM_V1.zip
+```
+
 ### Step 3. Unpack the Image 
 
 Use your favorite decompression software to unpack the virtual machine.  For example, in a Mac or Linux terminal you could use `unzip GMS_VM_V1.zip`.  On Mac or Windows you can probably simply double-click the archive file.  
