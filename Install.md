@@ -18,15 +18,15 @@ Minimum System requirements for processing the example data through all pipeline
 
 For running on full-sized data we recommend a single high-performance blade with:
 * ~80 processors
-* ~1TB ram
+* ~1 TB ram
 * High performance storage system
 
 Or, a high performance cluster.
 
 For testing or review purposes using the down-sampled demonstration data sets we recommend (at minimum):
  * Dual quad core @ 2.4GHz (64-bit)
- * 16GB ram
- * 1 2TB 7200rpm 6Gb/s storage
+ * 16 GB ram
+ * 2 TB 7200rpm 6Gb/s storage
 
 Refer to the Supplementary Materials of the GMS manuscript for detailed examples of test systems we used for benchmarking.
 
