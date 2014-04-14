@@ -8,6 +8,7 @@
 * [How do I get my own data into the GMS?](#how-do-i-get-my-own-data-into-the-gms)
 * [Are the pipelines you make available really the ones that produce the data for TGI publications and consortium projects?](#are-the-pipelines-you-make-available-really-the-ones-that-produce-the-data-for-tgi-publications-and-consortium-projects)
 * [I just want to do exome analysis. Can I do that?](#i-just-want-to-do-exome-analysis-can-i-do-that)
+* [What minimum compute resources do you recommend?](#what-minimum-compute-resources-do-you-recommend)
 * [How does the GMS compare to other genome analysis software frameworks like GATK, Picard, and Firehose?](#how-does-the-gms-compare-to-other-genome-analysis-software-frameworks-like-gatk-picard-and-firehose)
 * [How does the GMS compare to Galaxy?](#how-does-the-gms-compare-to-galaxy)
 * [How does the GMS compare to SeqWare?](#how-does-the-gms-compare-to-seqware)
@@ -54,6 +55,9 @@ Yes.  As part of our commitment to the scientific community, and as our interpre
 
 #### I just want to do exome analysis. Can I do that?
 Yes. You can process exome or wgs data alone through the `reference-alignment`, `somatic-variation`, and `clin-seq` pipelines.  Similarly you can just process rna-seq data through the `rna-seq`, `differential-expression`, and `clin-seq` pipelines. Once you have your samples and instrument data imported, you can also use `genome model clin-seq advise`.  This tool will attempt to guide you through the process of defining and running all of the pipelines suitable for the data you have.
+
+#### What minimum compute resources do you recommend?
+The <a href="https://github.com/genome/gms/wiki/Install">Install Documentation</a> has a detailed description of resource requirements. Please note that genome analysis is computationally intense and involves very large data files. Even the <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">demonstration analysis</a> with down-sampled data will require considerable cpu, memory, and storage. That being said, we have been able to get the demonstration analysis to succeed on a 2013 MacBook Pro Laptop (OSX 10.9.2) within a VirtualBox virtual machine that was allocated: 3 cpus, 12 GB memory, and ~250 Gb of disk space. We recommend testing with resources greater than this if possible.
 
 #### How does the GMS compare to other genome analysis software frameworks like GATK, Picard, and Firehose?
 
