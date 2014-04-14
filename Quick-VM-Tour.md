@@ -190,6 +190,8 @@ To get the final, merged, sorted, duplicate-marked BAM from the tumor exome alig
 genome model list --filter name='hcc1395-tumor-refalign-exome' --show id,name,last_complete_build.merged_alignment_result.bam_path
 ```
 
+If you run `genome model build view '$build_id'` or `genome model build list` and find that a build has a status of "failed", you may have had a sporadic failure due to a disk access problem or insufficient memory. You can use `genome model build abandon '$build_id'` to abandon the build.  You can then start a new build of the model using `genome model build start '$model_id'`.  Steps that completed successfully should shortcut automatically and the analysis should continue on past the failed step in the previous run attempt.
+
 For many more examples, refer to the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>.
 
 ---------
