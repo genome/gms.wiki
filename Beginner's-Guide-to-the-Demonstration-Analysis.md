@@ -80,25 +80,25 @@ genome model build start "name='hcc1395-clinseq'"
 ```
 
 ###Tracking the progress of a build
-Each time you run a 'genome model build start' command you may wish to follow the progress of the resulting build. This can be done using several linux, openlava, and genome commands. If started successfully, the build ID will have been reported upon running the 'build start' command. You can use this id to 'view' progress of the build. If you didn't take note of it you can find it by using a 'genome model build list' command or by searching/browsing in the web viewer. Let's see what builds we currently have underway. In this case I have limited the columns of output for display purposes. Run without the --show option to see a more detailed output. As you can see, there are several existing succeeded builds and two running builds.
+Each time you run a `genome model build start` command you may wish to follow the progress of the resulting build. This can be done using several linux, openlava, and genome commands. If started successfully, the build ID will have been reported upon running the `genome model build start` command. You can use this id to 'view' progress of the build. If you didn't take note of it you can find it by using a `genome model build list` command or by searching/browsing in the web viewer. Let's see what builds we currently have underway. In this case I have limited the columns of output for display purposes. Run without the `--show` option to see a more detailed output. As you can see, there are several existing succeeded builds and two running builds.
 
 ```genome model build list --show id,model_id,model_name,run_by,status```
 
 ![genome model build list example](https://raw2.github.com/wiki/genome/gms/Images/gmbl_example.png)
 
-Next, using the build ID and 'genome model build view' command we can see details of any of these builds. In this case, we are looking at the report for a 'Running' exome reference alignment build. At top are general details about the build including the 'Data Directory' where all build data will be stored. See the documentation on the [location and description of results files in GMS pipelines](https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines). The workflow section lists all steps in the pipeline and their current status. Finally, paths to error logs are shown for running steps and crashed steps (if any).
+Next, using the build ID and `genome model build view` command we can see details of any of these builds. In this case, we are looking at the report for a 'Running' exome reference alignment build. At top are general details about the build including the 'Data Directory' where all build data will be stored. See the documentation on the [location and description of results files in GMS pipelines](https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines). The workflow section lists all steps in the pipeline and their current status. Finally, paths to error logs are shown for running steps and crashed steps (if any).
 
 ```genome model build view 77bf344b12d94186b7a19191fcfe65ea```
 
 ![genome model build view example](https://raw2.github.com/wiki/genome/gms/Images/gmbv_long_example.png)
 
-Each step in the workflow represents a job that is submitted to the job queue. With the ovenlava 'bjobs' command we can see what jobs have been submitted to the queue and their status. As you can see, at the moment there are 13 jobs in the queue, all running concurrently. You can also use 'bhosts' to get a general summary of status in the queue and the linux command 'top' to see what jobs are actually running on the system. 
+Each step in the workflow represents a job that is submitted to the job queue. With the openlava `bjobs` command we can see what jobs have been submitted to the queue and their status. As you can see, at the moment there are 13 jobs in the queue, all running concurrently. You can also use `bhosts` to get a general summary of status in the queue and the linux command `top` to see what jobs are actually running on the system. 
 
 ![bjobs example](https://raw2.github.com/wiki/genome/gms/Images/bjobs_example.png)
 
 ###Trouble-shooting a failed build
 
-If a build fails it will be listed as "Failed" status when queried by 'genome model build list', 'genome model build view' or if selected in the web viewer. As described above, a 'genome model build view' for the failed build id will list failed steps in the workflow and provide paths to detailed error log files. This is normally the starting point for trouble-shooting a failed build. The nature of the error may indicate a problem with the input data or a bug in the software. Bugs can be submitted to https://github.com/genome/gms/issues.
+If a build fails it will be listed as "Failed" status when queried by `genome model build list`, `genome model build view` or if selected in the web viewer. As described above, a `genome model build view` for the failed build id will list failed steps in the workflow and provide paths to detailed error log files. This is normally the starting point for trouble-shooting a failed build. The nature of the error may indicate a problem with the input data or a bug in the software. Bugs can be submitted to https://github.com/genome/gms/issues.
 
 ###Abandoning a running build
 
