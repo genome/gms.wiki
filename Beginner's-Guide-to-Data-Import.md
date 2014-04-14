@@ -1,18 +1,8 @@
-The document describes how to import instrument data into GMS using the downsampled TST1 dataset (TST1ds) as an example.  You can follow these steps to import TST1ds yourself.  The commands have also been scripted so that you may simply run the shell script to import the TST1ds data set.
+This guide describes how to import instrument data into GMS using the downsampled TST1 dataset (TST1ds) as an example.  You can follow these steps to import TST1ds yourself.  Before continuing you must have already run the `./setup/prime-system.pl` command as documented in the installation [instructions](https://github.com/genome/gms/wiki/Install).
+
+Instead of completing the following steps by hand, you may choose to run the already scripted version of these steps here: `./downsampled-demo-data/example-import-data.sh`.  Or you may choose to follow the instructions in the rest of this guide, which describes the commands executed by `example-import-data.sh`.  Even if you choose not to execute `example-import-data.sh` as-is, it provides a complete example of importing data into GMS.
 
 In order to import an instrument data file, there must exist a record in GMS of the library which was sequenced, the sample from which the library was derived, and the individual from which the sample was collected.  So, in order to import a set of instrument data files, an individual, one or more samples, and one or more libraries must first exist or be created in GMS.
-
-In this guide, you'll walk through the steps required to setup the individual, sample, and library records.  Then you'll walk through how to import the instrument data itself.
-
-To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  A description of how to do that is outside the scope of this guide.
-
-##Before You Begin
-
-This guide assumes that you have already installed GMS by following the installation [instructions](https://github.com/genome/gms/wiki/Install) at least up through the `./setup/prime-system.pl` step.
-
-The steps in this guide have been scripted.  The script is located in the gms directory under `./setup/tst1ds/tst1ds_import.sh`.
-
-## Manually Importing Data
 
 ### Setup the Individual
 
@@ -61,7 +51,7 @@ genome library create                                                           
   --transcript-strand='unstranded'
 ```
 
-The `genome library create` command creates a record of a library in GMS.  The library links to the sample from which it was created, so it is important that the argument to `--sample` here matches the argument to `--name` given above, to indicate which sample record in GMS this library record should link to.
+The `genome library create` command creates a record of a library in GMS.  The library links to the sample from which it was created, so it is important that the argument to `--sample` here matches the argument to `--name` given to the `genome sample create` command above, to indicate which sample record in GMS this library record should link to.
 
 The `--transcript-strand` parameter is specified because the extraction-type of this library's sample is rna.  The `--transcript-strand` parameter accepts one of three values as its argument.  Possible values are 'unstranded', 'firststrand', or 'secondstrand'.  This parameter should not be used for samples with extraction type `genomic dna`.
 
@@ -73,11 +63,17 @@ If your library is a capture library, create it just as you would a library for 
 genome instrument-data import basic                                             \
     --import-source-name='GMS'                                                  \
     --instrument-data-properties='read_length=100,clusters=170049877'           \
-    --source-files="gerald_C2DBEACXX_3.bam"          \
+    --source-files="gerald_C2DBEACXX_3.bam"                                     \
     --library="Pooled_RNA_2891006726-mR1-cD1-lg1-lib1ds"
 ```
 
-The `genome instrument-data import basic` command imports sequence reads.  In this example, our data source is a bam file in the current directory and we're importing as sequence produced from the library we created in the previous step.
+The `genome instrument-data import basic` command imports sequence reads.  This step depends on already having a library created, as in the previous step, and it requires the argument to `--library` match the argument to `--name` given to `genome library create`.  This step imports reads from a bam file, which in this example, exists in a file named `gerald_C2DBEACXX_3.bam` in the current working directory.
+
+
+### Defining Models and Running Builds
+
+To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  Once data has been imported, the `genome clin-seq advise  --allow-imported --individual='TST1ds'` command can be used to guide you through the process of defining models and running builds on those models.
+
 
 ---------
 | [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
