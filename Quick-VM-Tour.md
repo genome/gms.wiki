@@ -190,7 +190,42 @@ To get the final, merged, sorted, duplicate-marked BAM from the tumor exome alig
 genome model list --filter name='hcc1395-tumor-refalign-exome' --show id,name,last_complete_build.merged_alignment_result.bam_path
 ```
 
+### Step 11. Dealing with Failed Builds 
 If you run `genome model build view '$build_id'` or `genome model build list` and find that a build has a status of "failed", you may have had a sporadic failure due to a disk access problem or insufficient memory. You can use `genome model build abandon '$build_id'` to abandon the build.  You can then start a new build of the model using `genome model build start '$model_id'`.  Steps that completed successfully should shortcut automatically and the analysis should continue on past the failed step in the previous run attempt.
+
+### Step 12. Completing the Demonstration Analysis
+Next run, the whole genome reference-alignment builds:
+```
+genome model build start "name='hcc1395-normal-refalign-wgs'"
+genome model build start "name='hcc1395-tumor-refalign-wgs'"
+```
+
+While those are building, you can run the RNA-Seq models:
+```
+genome model build start "name='hcc1395-normal-rnaseq'"
+genome model build start "name='hcc1395-tumor-rnaseq'"
+```
+
+To build the WGS somatic and exome somatic models, wait until the ref-align models above complete, and then run:
+```
+genome model build start "name='hcc1395-somatic-exome'"
+genome model build start "name='hcc1395-somatic-wgs'"
+```
+
+To build the differential expression models, wait until the rna-seq models above complete, and then run:
+```
+genome model build start "name='hcc1395-differential-expression'"
+```
+
+When all of the above complete, the MedSeq pipeline can be run:
+```
+genome model build start "name='hcc1395-clinseq'"
+```
+
+### Step 13. Exploring the Results
+For a detailed description of results you might refer to the <a href="https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines">Location and Description of Results Files</a>.
+
+### Step 14. More Advanced Examples
 
 For many more examples, refer to the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>.
 
