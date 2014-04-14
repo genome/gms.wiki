@@ -25,6 +25,10 @@ Genome analysis is computationally intense and involves very large data files. E
 * [Step 8. Perform some initial sanity checks of the system](#step-8-perform-some-initial-sanity-checks-of-the-system)
 * [Step 9. Perform some basic queries of the database](#step-9-perform-some-basic-queries-of-the-database)
 * [Step 10. Start some test builds and monitor their progress](#step-10-start-some-test-builds-and-monitor-their-progress)
+* [Step 11. Dealing with Failed Builds](#step-11-dealing-with-failed-builds) 
+* [Step 12. Completing the Demonstration Analysis](#step-12-completing-the-demonstration-analysis)
+* [Step 13. Exploring the Results](#step-13-exploring-the-results)
+* [Step 14. More Advanced Examples](#step-14-more-advanced-examples)
 
 ## Steps
 
