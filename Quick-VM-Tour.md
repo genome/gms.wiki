@@ -1,6 +1,6 @@
 ## Introduction
 
-The simplest way to get a quick sense of what the GMS is all about is to try loading a virtual machine where the GMS has already been installed and configured. When the GMS virtual machine loads you will be logged in as the user `genome` (with a password that is also `genome`).  All installation and configuration steps will be complete and demonstration data will be in place. The system can be immediately tested by running `genotype-microarray`, `reference-alignment`, `somatic-variation`, `rna-seq`, `differential-expression`, and `clin-seq pipelines` on this demonstration data.
+The simplest way to get a quick sense of what the GMS is all about is to try loading a virtual machine where the GMS has already been installed and configured. When the GMS virtual machine loads you will be logged in as the user `genome` (with a password that is also `genome`).  All installation and configuration steps will be complete and demonstration data will be in place. The system can be immediately tested by running `genotype-microarray`, `reference-alignment`, `somatic-variation`, `rna-seq`, `differential-expression`, and `clin-seq` pipelines on this demonstration data.
 
 The virtual machine is a self contained sandbox. The idea is for you to take a short tour of the GMS, execute some simple GMS commands, view some features in the GMS web-viewer, etc.  When you are done, you can remove the Virtual Machine and your system will be completely unaffected by the test.
 
