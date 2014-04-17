@@ -101,7 +101,7 @@ Logging into the GMS
 
 ### Step 7. Open the GMS web-viewer and explore demonstration models, processing-profiles, instrument-data, etc.
 
-Open the FireFox browser by clicking the orange and blue icon on the left.
+Open the FireFox browser by clicking the orange and blue icon on the left. Firefox has been pre-configured to open the GMS web-viewer, github wiki and github source code pages in three separate tabs.
 
 ![GMS Web-viewer](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_05.png)
 
