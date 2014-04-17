@@ -72,7 +72,7 @@ The `genome instrument-data import basic` command imports sequence reads.  This 
 
 ### Defining Models and Running Builds
 
-To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  Once data has been imported, the `genome clin-seq advise  --allow-imported --individual='TST1ds'` command can be used to guide you through the process of defining models and running builds on those models.
+To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  Once data has been imported, the `genome model clin-seq advise  --allow-imported --individual='TST1ds'` command can be used to guide you through the process of defining models and running builds on those models.
 
 
 ---------
