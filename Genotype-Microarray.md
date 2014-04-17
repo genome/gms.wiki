@@ -11,7 +11,7 @@
           * Create Copy Number TSV File
           * Create Gold SNP File
           * Create Gold SNP BED File
-     * [Tutorials](## Tutorials)
+     * [Tutorials](##Tutorials)
           * Defining a new Genotype Microarray model
           * Determining which Processing Profile to use
      * Known Issues
