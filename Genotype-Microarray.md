@@ -133,7 +133,7 @@ Given these, the "genome model define genotype-microarray" command is used, e.g.
 
 ````bash
 
-genome model define genotype-microarray --instrument-data 289388111 --variation-list-build 127786111 --processing-profile 2591111
+genome model define genotype-microarray --instrument-data 2893884260 --variation-list-build 127786607 --processing-profile 2591110
 
 ````
 The command produces output like the following:
