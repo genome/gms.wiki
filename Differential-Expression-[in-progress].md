@@ -12,7 +12,7 @@
 
 # Overview
 
-![differential expression](https://confluence.gsc.wustl.edu/download/attachments/8497089/nprot.2012.016-F2.jpg?version=1&modificationDate=1386615010000&api=v2)
+![differential expression](https://confluence.gsc.wustl.edu/download/attachments/8497089/nprot.2012.016-F2.jpg)
 
 The differential expression pipeline is modeled after this Nature Protocols publication: Differential gene and transcript expression analysis of RNA-seq experiments with TopHat and Cufflinks
 
