@@ -1,4 +1,5 @@
-[<img src="https://github.com/genome/gms/wiki/Images/TGI_contributors.png">]
+<img src="https://github.com/genome/gms/wiki/Images/TGI_contributors.png">
+
 ### Manuscript design and writing
 Scott M. Smith, Malachi Griffith, and Obi L. Griffith with input from David J. Dooling. 
 
