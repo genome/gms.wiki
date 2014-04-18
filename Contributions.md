@@ -39,10 +39,10 @@ Eric Clark, Lynn K. Carmichael, Jason R. Walker, Anthony M. Brummett, Edward A. 
 ### Development of the annotation system 
 Xiaoqi Shi, Li Ding, Michael D. McLellan, Gary Stiehr, Adam Dukes, Edward A. Belter, James V. Weible, Allison A. Regier, Scott M. Smith. 
 
-### The original somatic pipeline workflow was developed by 
+### Original somatic pipeline workflow 
 David E. Larson, Daniel C. Koboldt, Nathan D. Dees, Christopher C. Harris, Gabriel E. Sanderson, Robert L. Long, Feiyu Du, Brian R. Derickson, Malachi Griffith, David E. Larson, James V. Weible, Christopher A. Miller, and Scott M. Smith.
 
-###  The validation system was developed 
+###  Validation system 
 by Nathan D. Dees, Daniel C. Koboldt, David E. Larson, Thomas P. Mooney and James V. Weible. 
 
 ### Development of the GMS analysis software modules
