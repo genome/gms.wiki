@@ -30,7 +30,7 @@ Jason R. Walker, Christopher C. Harris, Ben J. Oberkfell, Scott M. Smith, Thomas
 ### Design of the variant detection API 
 Gary Stiehr, Robert L. Long, Travis E. Abbott, Anthony M. Brummett and Scott M. Smith. 
 
-### Sequence transformation APIs 
+### Development of sequence transformation APIs 
 Edward A. Belter, Kyung H. Kim, and Feiyu Du. 
 
 ### Development of the workflow system
@@ -39,7 +39,7 @@ Eric Clark, Lynn K. Carmichael, Jason R. Walker, Anthony M. Brummett, Edward A. 
 ### Development of the annotation system 
 Xiaoqi Shi, Li Ding, Michael D. McLellan, Gary Stiehr, Adam Dukes, Edward A. Belter, James V. Weible, Allison A. Regier, Scott M. Smith. 
 
-### Original somatic pipeline workflow 
+### Original somatic-pipeline workflow 
 David E. Larson, Daniel C. Koboldt, Nathan D. Dees, Christopher C. Harris, Gabriel E. Sanderson, Robert L. Long, Feiyu Du, Brian R. Derickson, Malachi Griffith, David E. Larson, James V. Weible, Christopher A. Miller, and Scott M. Smith.
 
 ###  Validation system 
@@ -48,13 +48,13 @@ by Nathan D. Dees, Daniel C. Koboldt, David E. Larson, Thomas P. Mooney and Jame
 ### Development of the GMS analysis software modules
 Thomas P. Mooney, Gabriel E. Sanderson, Nathaniel G. Nutter, ARR, Travis E. Abbott, Ian T. Ferguson, Adam C. Coffman, James V. Weible, David L. Morton, Adam Dukes, David E. Larson, Mark M. Burnett, Christopher C. Harris, Xiaoqi Shi, Robert L. Long, Joshua B. Peck, Joshua F. McMichael, Anthony M. Brummett, Ben J. Oberkfell, TCC, Christopher A. Maher, Edward A. Belter, Todd N. Wylie, Benjamin S. Abbott, Cyriac Kandoth, Nathan D. Dees, Benjamin J. Ainscough, Jason R. Walker, Xin Hong, Nathaniel G. Nutter, Daniel C. Koboldt, William S. Schierding, Christopher A. Miller, Kyung H. Kim, Ken Chen, Xian Fan, Feiyu Du, Matthew B. Callaway, James M. Eldred, Jasreet Hundal, Brian R. Derickson, Justin T. Lolofie, Eric Clark, Avinash Ramu, Malachi Griffith, Obi L. Griffith and Scott M. Smith, 
 
-### Contributions of LIMS integration 
+### LIMS integration 
 Shawn M. Leonard, Craig S. Pohl, Todd G. Hepler, Indraniel Das, Benjamin S. Abbott and Amy E. Hawkins. 
 
-### Cancer analysis processing profiles and tools
+### Cancer-analysis processing profiles and tools
 Malachi Griffith, Obi L. Griffith, David E. Larson, Li Ding, Michael D. McLellan, Jason R. Walker, Daniel C. Koboldt, Nathan D. Dees, Charles Lu, Christopher A. Miller, Christopher A. Maher, Christopher C. Harris, William S. Schierding, Xiaoqi Shi, Jasreet Hundal, Todd N. Wylie, Cyriac Kandoth, Matthew B. Callaway, Xin Hong, Ken Chen, Xian Fan, Gabriel E. Sanderson, Allison A. Regier, Feiyu Du, Scott M. Smith and Benjamin S. Abbott.
 
-### Germline analysis processing profiles
+### Germline-analysis processing profiles
 David E. Larson, Daniel C. Koboldt, Charles Lu, William S. Schierding, Travis E. Abbott, Christopher C. Harris, Robert L. Long, and Gabriel E. Sanderson. 
 
 ### Reference sequence analysis code
@@ -75,5 +75,5 @@ Scott M. Smith.
 ### Installation testing and debugging
 Scott M. Smith, Malachi Griffith, Obi L. Griffith, Avinash Ramu, Zachary L. Skidmore and Michael J. Kiwala. 
 
-### The GMS project was overseen by 
+### The entire GMS project was overseen by 
 David J. Dooling, Li Ding, Elaine R. Mardis and Richard K. Wilson.
