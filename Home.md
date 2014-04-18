@@ -18,3 +18,6 @@ For a brief demonstration of the GMS please start with the:
 
 #### Acknowledgements:
 The development of the Genome Modeling System was funded by an NHGRI Large Scale Sequencing and Analysis Center grant (U54 HG003079) to Richard K Wilson. Additional funding to make this system usable by the community was also provided by NHGRI Genome Sequencing Informatics Tools (GS-IT) Program U01 HG006517 to David J Dooling (year 1) and Li Ding (years 1-4). 
+
+#### Contributions:
+The GMS is the result of the efforts of a dedicated group of personnel over a number of years. For a fairly detailed list of contributions please see [[Contributions]]
