@@ -15,3 +15,6 @@ For a brief demonstration of the GMS please start with the:
 |----------------------------|----------------------------|----------------------------|----------------------------|
 | [<img src="https://github.com/genome/gms/wiki/Images/Gnome-system-software-installer.png">](https://github.com/genome/gms/wiki/Install) | [<img src="https://github.com/genome/gms/wiki/Images/Gnome-emblem-documents.png">](https://github.com/genome/gms/wiki/Documentation) | [<img src="https://github.com/genome/gms/wiki/Images/DNA_sequence.png">](https://github.com/genome/gms/wiki/Tutorials) | [<img src="https://github.com/genome/gms/wiki/Images/Faq-icon.png">](https://github.com/genome/gms/wiki/FAQ) |
 | Step-by-step instructions for installing the sGMS | Technical documentation about the internals of the sGMS | Tutorials for running different analyses using the sGMS | Frequently asked questions about the sGMS |
+
+#### Acknowledgements:
+The development of the Genome Modeling System was funded by an NHGRI Large Scale Sequencing and Analysis Center grant (U54 HG003079) to Richard K Wilson. Additional funding to make this system usable by the community was also provided by NHGRI Genome Sequencing Informatics Tools (GS-IT) Program U01 HG006517 to David J Dooling (year 1) and Li Ding (years 1-4). 
