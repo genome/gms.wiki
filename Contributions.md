@@ -1,4 +1,4 @@
-Manuscript design and writing
+# Manuscript design and writing
 Scott M. Smith, Malachi Griffith, and Obi L. Griffith wrote the manuscript with input from David J. Dooling. 
 Analysis of test-data for manuscript
 Scott M. Smith, Malachi Griffith, Obi L. Griffith, and Benjamin J. Ainscough.
