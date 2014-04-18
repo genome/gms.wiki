@@ -10,16 +10,16 @@ Scott M. Smith, Malachi Griffith, Obi L. Griffith, and Benjamin J. Ainscough.
 Scott M. Smith, James M. Eldred, Anthony M. Brummett, and Ben J. Oberkfell with input from David J. Dooling. 
 
 ### Scaling up of the GMS architecture
-Jason R. Walker, Gabriel E. Sanderson, Christopher C. Harris, Adam Dukes and Edward A. Belter
+Jason R. Walker, Gabriel E. Sanderson, Christopher C. Harris, Adam Dukes and Edward A. Belter.
 
 ### Design of the current state of the core-system
-Thomas P. Mooney, Nathaniel G. Nutter, Allison A. Regier and Brian R. Derickson
+Thomas P. Mooney, Nathaniel G. Nutter, Allison A. Regier and Brian R. Derickson.
 
 ### Processing profiles
-Gary Stiehr 
+Gary Stiehr.
 
 ### Build Tracking
-Christopher C. Harris 
+Christopher C. Harris. 
 
 ### Production of the HCC1395 data in the laboratory
 Nicole Maher, Christopher A. Maher and Vincent J. Magrini. 
