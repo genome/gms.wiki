@@ -1,5 +1,3 @@
-# Genotype Microarray [in progress]
-
 * [Overview](##Overview)
      * [Inputs](##Inputs)
           * Instrument Data
