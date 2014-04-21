@@ -12,7 +12,7 @@
      * [Tutorials](#tutorials)
           * [Defining a new Genotype Microarray model](#defining-a-new-genotype-microarray-model)
           * [Determining which Processing Profile to use](#determining-which-processing-profile-to-use)
-     * Known Issues
+     * [Known Issues](#known-issues)
 
 ## Overview
 
