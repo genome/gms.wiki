@@ -1,38 +1,40 @@
+# Contents
+
 * [Overview](#overview)
- * Guides
-      * Inputs
-      * WGS Model
-      * Exome Model
-      * Tumor RNASeq Model
-      * Normal RNASeq Model
-      * Differential Expression Model
-      * Cancer Annotation DB
-      * Miscellaneous Annotation DB
-      * COSMIC Annotation DB
-      * Force
-* Data Products
-* Build Processes
-     * Summarize Builds
-     * Import SNVs and Indels
-     * Get Variant Sources
-     * Create Mutation Diagrams
-     * Tophat Junctions Absolute
-     * Cufflinks Expression Absolute
-     * Chimerascan Intersect SV
-     * Dump IGV XML
-     * Generate Clonality Plots
-     * Run CopyNumber View
-     * Run Microarray CNV
-     * Run Exome CNV
-     * Summarize CNVs
-     * Summarize SVs
-     * Annotate Genes by Category
-     * DGIdb Gene Annotation
-     * Summarize Tier 1 SNV Support
-     * Make Circos Plot
-     * Converge SNV Indel Report
-* Tutorials
-* Known Issues
+ * [Guides](#guides)
+      * [Inputs](#inputs)
+      * [WGS Model](#inputs)
+      * [Exome Model](#exome model)
+      * [Tumor RNASeq Model](#tumor rnaseq model)
+      * [Normal RNASeq Model](#normal rnaseq model)
+      * [Differential Expression Model](#differential expression model)
+      * [Cancer Annotation DB](#cancer annotation db)
+      * [Miscellaneous Annotation DB](#miscellaneous annotation db)
+      * [COSMIC Annotation DB](#cosmic annotation db)
+      * [Force](#force)
+* [Data Products](#data products)
+* [Build Processes](#build processes)
+     * [Summarize Builds](#summarize builds)
+     * [Import SNVs and Indels](#import snvs and indels)
+     * [Get Variant Sources](#get variant sources)
+     * [Create Mutation Diagrams](#create mutation diagrams)
+     * [Tophat Junctions Absolute](#tophat junctions absolute)
+     * [Cufflinks Expression Absolute](#cufflinks expression absolute)
+     * [Chimerascan Intersect SV](#chimerascan intersect sv)
+     * [Dump IGV XML](#dump igv xml)
+     * [Generate Clonality Plots](#generate clonality plots)
+     * [Run CopyNumber View](#run copynumber view)
+     * [Run Microarray CNV](#run microarray cnv)
+     * [Run Exome CNV](#run exome cnv)
+     * [Summarize CNVs](#summarize cnvs)
+     * [Summarize SVs](#summarize svs)
+     * [Annotate Genes by Category](#annotate genes by category)
+     * [DGIdb Gene Annotation](#dgidb gene annotation)
+     * [Summarize Tier 1 SNV Support](#summarize tier 1 snv support)
+     * [Make Circos Plot](#make circos plot)
+     * [Converge SNV Indel Report](#converge snv indel report)
+* [Tutorials](#tutorials)
+* [Known Issues](#known issues)
 
 # Overview
 
