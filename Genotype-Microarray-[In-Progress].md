@@ -1,17 +1,17 @@
-* [Overview](##Overview)
-     * [Inputs](##Inputs)
-          * Instrument Data
-          * dbSNP Build
-     * [Data Products](## Data Products)
-     * [Build Processes](## Build Processes)
-          * Create Original Genotype Files
-          * Create Filtered Genotype TSV File
-          * Create Copy Number TSV File
-          * Create Gold SNP File
-          * Create Gold SNP BED File
-     * [Tutorials](##Tutorials)
-          * Defining a new Genotype Microarray model
-          * Determining which Processing Profile to use
+* [Overview](#overview)
+     * [Inputs](#inputs)
+          * [Instrument Data](#instrument-data)
+          * [dbSNP Build](#dbsnp-build)
+     * [Data Products](#data-products)
+     * [Build Processes](#build-processes)
+          * [Create Original](#genotype-files)
+          * [Create Filtered Genotype TSV File](#create-filtered-genotype-tsv-files)
+          * [Create Copy Number TSV File](#create-copy-number-tsv-file)
+          * [Create Gold SNP File](#create-gold-snp-file)
+          * [Create Gold SNP BED File](#create-gold-snp-bed-file)
+     * [Tutorials](#tutorials)
+          * [Defining a new Genotype Microarray model](#defining-a-new-genotype-microarray-model)
+          * [Determining which Processing Profile to use](#determining-which-processing-profile-to-use)
      * Known Issues
 
 ## Overview
