@@ -1,24 +1,26 @@
-* Overview
-* Guides
-     * Inputs
-          * Instrument Data
-          * Reference Sequence Build
-          * dbSNP Build
-          * Genotype Microarray Model
-          * Annotation Reference Build
-          * Target Region Set Name
-          * Region of Interest Set Name
-          * Coverage Options
-               * ROI Track Name
-               * Short ROI Names
-               * Merge ROI Set
-     * Data Products
-          * Example Alignments Directory
-               * Merged Alignment BAM FIle
-               * BAM File Metadata
-                    * MD5 File
-                    * Flagstat File
-               * Picard Library Duplication Metrics
+# Contents
+
+* [Overview](#overview)
+* [Guides](#guides)
+     * [Inputs](#inputs)
+          * [Instrument Data](#instrument-data)
+          * [Reference Sequence Build](#reference-sequence-build)
+          * [dbSNP Build](#dbsnp-build)
+          * [Genotype Microarray Model](#genotype-microarray-model)
+          * [Annotation Reference Build](#annotation-reference-build)
+          * [Target Region Set Name](#target-region-set-name)
+          * [Region of Interest Set Name](#region-of-interest-set-name)
+          * [Coverage Options](#coverage-options)
+               * [ROI Track Name](#roi-track-name)
+               * [Short ROI Names](#short-roi-names)
+               * [Merge ROI Set](#merge-roi-set)
+     * [Data Products](#data-products)
+          * [Example Alignments Directory](#example-alignments-directory)
+               * [Merged Alignment BAM File](#merged-alignment-bam-file)
+               * [BAM File Metadata](#bam-file-metadata)
+                    * [MD5 File](#md5-file)
+                    * [Flagstat File](#flagstat-file)
+               * [Picard Library Duplication Metrics](#picard-library-duplication-metrics)
           * Example Variant Detection Output Directory
                * SNVs and Indels
                * SVs
