@@ -1,11 +1,11 @@
-### For GMS users
+## For GMS users
 [[Location and description of HCC1395 WGS, Exome, and RNA-seq data | HCC1395-WGS-Exome-RNA-seq-Data]]<br>
 [[Important results files in GMS builds | Location-and-description-of-results-files-in-GMS-pipelines]]<br>
 [[Working with GMS virtual machines | Working-with-GMS-virtual-machines-(vagrant-virtualbox)]]<br>
 [[Expanding the GMS to multiple nodes | GMS-System-Expansion]]<br>
 [[How do I clean up an orphaned allocation? | How-do-I-clean-up-an-orphaned-allocation]]<br>
 
-### For GMS developers
+## For GMS developers
 [[How software gets installed in the sGMS | How-software-gets-installed-in-the-standalone-GMS]]<br>
 [[Succesful software configurations | Software-configurations-from-successful-runs-of-the-sGMS]]<br>
 [[Git repos and branches | git-repositories-(repos)-and-branches-relevant-to-the-standalone-GMS]]<br>
