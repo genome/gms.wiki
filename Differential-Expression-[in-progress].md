@@ -1,20 +1,20 @@
-* Overview
-* Processing Profile
-     * Current Default
-     * Updates
-* Output Files and Formats
-     * Cuffcompare
-     * Cuffmerge
-     * Cuffdiff
-* Tutorial
-     * List Input RNA-seq Model Ids
-     * Define Differential Expression Model
+* [Overview](#overview)
+* [Processing Profile](#processing-profile)
+     * [Current Default](#current-default)
+     * [Updates](#updates)
+* [Output Files and Formats](#output-files-and-formats)
+     * [Cuffcompare](#cuffcompare)
+     * [Cuffmerge](#cuffmerge)
+     * [Cuffdiff](#cuffdiff)
+* [Tutorial](#tutorial)
+     * [List Input RNA-seq Model Ids](#list-input-rna-seq-model-ids)
+     * [Define Differential Expression Model](#define-differential-expression-model)
 
 # Overview
 
-![differential expression](https://confluence.gsc.wustl.edu/download/attachments/8497089/nprot.2012.016-F2.jpg)
-
 The differential expression pipeline is modeled after this Nature Protocols publication: Differential gene and transcript expression analysis of RNA-seq experiments with TopHat and Cufflinks
+
+![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/nprot.2012.016-F2.jpg)
 
 # Processing Profile
 ## Current Default
