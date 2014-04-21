@@ -25,38 +25,6 @@ id | name | transcript_convergence_name | transcript_convergence_version | trans
 
 ## Updates
 
-````bash
-
-Descriptoin
-	
-id
-	
-name
-	
-transcript_convergence_name
-	
-transcript_convergence_version
-	
-transcript_convergence_params
-	
-transcript_convergence_biotypes
-	
-differential_expression_name
-	
-differential_expression_version
-	
-differential_expression_mask_reference_transcripts
-	
-differential_expression_params
-	
-summarize_differential_expression_name
-	
-summarize_differential_expression_version
-12/9/2013 : Bump Cufflinks version to 2.1.1	2250671a46ea4ce39f17478d458970f3	December 2013 Differential Expression Candidate 1	cuffcompare	2.1.1	{include_contained => 1,generic_gtf_input => 1,generate_tracking_files => 0,}	protein_coding	cuffdiff	2.1.1	rRNA_MT	--quiet --num-threads 4	cummerbund	1.99.2
-4/8/2104 : Add --max-bundle-frags 10M to cuffdiff params	b6691e1a027f43b88c0348e9659fdbab	April 2014 Differential Expression Candidate 1	cuffcompare	2.1.1	{include_contained => 1,generic_gtf_input => 1,generate_tracking_files => 0,}	protein_coding	cuffdiff	2.1.1	rRNA_MT	--quiet --num-threads 4 --max-bundle-frags 10000000	cummerbund	1.99.2
-
-````
-
 # Output Files and Formats
 ## Cuffcompare
 
