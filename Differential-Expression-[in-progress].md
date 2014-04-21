@@ -19,34 +19,9 @@ The differential expression pipeline is modeled after this Nature Protocols publ
 # Processing Profile
 ## Current Default
 
-````bash
-
-id
-	
-name
-	
-transcript_convergence_name
-	
-transcript_convergence_version
-	
-transcript_convergence_params
-	
-transcript_convergence_biotypes
-	
-differential_expression_name
-	
-differential_expression_version
-	
-differential_expression_mask_reference_transcripts
-	
-differential_expression_params
-	
-summarize_differential_expression_name
-	
-summarize_differential_expression_version
-2760181	cuffcompare/cuffdiff 2.0.2 protein_coding only	cuffcompare	2.0.2	{include_contained => 1,generic_gtf_input => 1,generate_tracking_files => 0,}	protein_coding	cuffdiff	2.0.2	rRNA_MT	--quiet --num-threads 4	cummerbund	1.99.2
-
-````
+id | name | transcript_convergence_name | transcript_convergence_version | transcript_convergence_biotypes | differential_expression_name | differential_expression_version | differential_expression_mask_reference_transcripts | differential_expression_params | summarize_differential_expression_name | summarize_differential_expression_version
+---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ----
+2760181 | cuffcompare/cuffdiff 2.0.2 protein_coding only | cuffcompare | 2.0.2 | {include_contained => 1,generic_gtf_input => 1,generate_tracking_files => 0,} | protein_coding | cuffdiff | 2.0.2 | rRNA_MT | --quiet --num-threads 4 | cummerbund | 1.99.2
 
 ## Updates
 
