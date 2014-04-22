@@ -107,8 +107,10 @@ Next, lets see what samples and instrument data are available for the TST1ds ind
 
 The above command will show details about the TST1ds individual, default processing profiles and model inputs, and available samples. You should see four samples available (tumor DNA, normal DNA, tumor RNA, and normal RNA). Run the clin-seq advise command again and provide all four sample ids as follows:
 
-`genome model clin-seq advise --allow-imported --individual='common_name=TST1ds' --samples='id in [d6d66474d5e741c6abdefc4fcb04662f,19730eee175e4c019897720b0dd4cc49,609ca2ebecd048d1a25ed5250fd18c93,57c596296f7e459da4b1b47c6ef16975]'` 
-#Note, sample ids are examples only
+`genome model clin-seq advise --allow-imported --individual='common_name=TST1ds' --samples='id in [??,??,??,??]'` 
+
+NOTE: Replace ?? with sample ids
+NOTE: Depending on the amount of resources available to your system or virtual machine you may not be able to start all builds recommended by clin-seq advise simultaneously. See the [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]] or [[Quick-VM-Tour | Quick-VM-Tour]] for more details.
 
 
 ---------
