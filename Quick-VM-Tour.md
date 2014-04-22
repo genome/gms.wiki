@@ -53,7 +53,11 @@ curl -C - -O https://xfer.genome.wustl.edu/gxfer1/project/gms/vms/GMS_VM_V1.tar.
 
 ### Step 3. Unpack the Image 
 
-Use your favorite decompression software to unpack the virtual machine.  For example, in a Mac or Linux terminal you could use `tar -zxvf GMS_VM_V1.tar.gz`.  On Mac you may also be able to simply double-click the archive file.  
+Use your favorite decompression software to unpack the virtual machine.  For example, in a Mac or Linux terminal you could use: 
+
+`tar -zxvf GMS_VM_V1.tar.gz`.
+
+On Mac you may also be able to simply double-click the archive file.  This will unpack to a folder of ~150GB and may take some time (~30mins) to complete.
 
 ### Step 4. Import the Image
 
