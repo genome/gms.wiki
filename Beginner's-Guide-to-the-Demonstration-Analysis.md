@@ -1,7 +1,8 @@
 ##Introduction
 For demonstration purposes, we provide a set of BAM files to illustrate running of commands and pipelines. Complete running of all pipelines may take a few hours to several days. This tutorial assumes that you are evaluating the system on "consumer hardware" with limited resources. However, we highly recommend a system with at least 8 cpus, 64gb of ram, and three hard drives with at least 2TB of space each.
 
-This tutorial also assumes that you have completed the GMS installation as detailed in the [[Beginner's Guide to Installation | Beginner's-Guide-to-Installation]].
+This tutorial also assumes that you have completed the GMS installation as detailed in the [[Beginner's Guide to Installation | Beginner's-Guide-to-Installation]]. For a brief demonstration of the GMS you may wish to instead start with the: 
+<a href="https://github.com/genome/gms/wiki/Quick-VM-Tour">Quick Tour in a Pre-configured Virtual Machine</a>.
 
 ###Setting up the GMS installation for low resources 
 
