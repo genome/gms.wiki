@@ -1,6 +1,8 @@
 ### For GMS users
 
 #### GMS Pipelines
+[[Somatic Variation | Somatic-Variation]]<br>
+[[RnaSeq | RnaSeq]]<br>
 [[Reference Alignment | Reference-Alignment]]<br>
 [[Differential Expression | Differential-Expression]]<br>
 [[Clinical Sequencing | Clinical-Sequencing]]<br>
