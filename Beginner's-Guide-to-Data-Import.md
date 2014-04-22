@@ -1,6 +1,6 @@
 This guide describes how to import instrument data into GMS using the downsampled TST1 dataset (TST1ds) as an example.  You can follow these steps to import TST1ds yourself.  Before continuing you must have already run the `./setup/prime-system.pl` command as documented in the installation [instructions](https://github.com/genome/gms/wiki/Install) or use the <a href="https://github.com/genome/gms/wiki/Quick-VM-Tour">Pre-configured Virtual Machine</a>.
 
-Instead of completing the following steps by hand, you may choose to run the already scripted version of these steps here: `~/gms/downsampled-demo-data/example-import-data.sh`.  Or you may choose to follow the instructions in the rest of this guide, which describes the commands executed by `example-import-data.sh`.  Even if you choose not to execute `example-import-data.sh` as-is, it provides a complete example of importing data into GMS.
+You may choose to run the already scripted version of these steps here: `~/gms/downsampled-demo-data/example-import-data.sh`.  Or you may choose to follow the instructions in the rest of this guide, which describes the commands executed by `example-import-data.sh`.  Even if you choose not to execute `example-import-data.sh`, it provides a complete example of commands needed to import data into GMS.
 
 To simplify this process, a new tool is in the works which will replace this series of commands with a single command which takes a spreadsheet-style file as input.
 
