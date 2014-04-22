@@ -95,7 +95,7 @@ Repeat the `genome instrument-data import basic` command for each instrument dat
 
 ### Defining Models and Running Builds
 
-To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  Once data has been imported, the `genome model clin-seq advise  --allow-imported --individual='TST1ds'` command can be used to guide you through the process of defining models and running builds on those models.
+To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  Once data has been imported, the `genome model clin-seq advise  --allow-imported --individual='common_name=TST1ds'` command can be used to guide you through the process of defining models and running builds on those models.
 
 
 ---------
