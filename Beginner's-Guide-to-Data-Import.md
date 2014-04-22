@@ -110,6 +110,7 @@ The above command will show details about the TST1ds individual, default process
 `genome model clin-seq advise --allow-imported --individual='common_name=TST1ds' --samples='id in [??,??,??,??]'` 
 
 NOTE: Replace ?? with sample ids
+
 NOTE: Depending on the amount of resources available to your system or virtual machine you may not be able to start all builds recommended by clin-seq advise simultaneously. See the [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]] or [[Quick-VM-Tour | Quick-VM-Tour]] for more details.
 
 
