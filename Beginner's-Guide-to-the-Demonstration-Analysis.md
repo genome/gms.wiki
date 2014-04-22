@@ -7,9 +7,13 @@ First, a couple of configuration changes need to be made before using the GMS on
 
 ###Setting up the GMS installation for low resources 
 
-1. Set 'WF_LOW_RESOURCES=1' in /etc/genome.conf. This parameter ensures that job requests made to open-lava have relatively low resource requirements.
-2. Set GENOME_USER_EMAIL to the GMS-user's email address in /etc/genome.conf. This is the email address where the user wishes to receive emails when open-lava jobs complete.
-2. Set MXJ value for 'default' host to a larger number (e.g., to 64) instead of '!' in /opt/openlava-2.2/etc/lsb.hosts. This value controls the maximum number of open-lava jobs that can run at one point of time.
+To run the GMS in a low resources environment, you should have used the "low_resources" and "memory" options described in the [Install instructions](https://github.com/genome/gms/wiki/Install) or [Beginner's Guide to Installation](https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-Installation) tutorial: 
+
+```bash
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb
+```
+
+If you wish you may also set GENOME_USER_EMAIL to the GMS-user's email address in /etc/genome.conf. This is the email address where the user wishes to receive emails when open-lava jobs complete.
 
 After you have made these changes, reboot or send reboot signal (if working remotely):
 
@@ -27,7 +31,7 @@ The reads from (1) ensure at least some minimum coverage across all windows of t
 To install the demo data you should have chosen the "hcc1395_1tenth_percent" option described in the [Install instructions](https://github.com/genome/gms/wiki/Install) or [Beginner's Guide to Installation](https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-Installation) tutorial:
 
 ```bash
-./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb
 ```
 
 ##Running the GMS pipelines
