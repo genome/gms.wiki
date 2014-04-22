@@ -1,14 +1,14 @@
 ### For GMS users
 
 #### GMS Pipelines
-[[Somatic Variation | Somatic-Variation]]<br>
-[[RnaSeq | RnaSeq]]<br>
-[[Reference Alignment | Reference-Alignment]]<br>
-[[Differential Expression | Differential-Expression]]<br>
-[[Clinical Sequencing | Clinical-Sequencing]]<br>
-[[Genotype Microarray | Genotype-Microarray]]<br>
 [[Location and description of HCC1395 WGS, Exome, and RNA-seq data | HCC1395-WGS-Exome-RNA-seq-Data]]<br>
 [[Important results files in GMS builds | Location-and-description-of-results-files-in-GMS-pipelines]]<br>
+[[Reference Alignment | Reference-Alignment]]<br>
+[[Somatic Variation | Somatic-Variation]]<br>
+[[RnaSeq | RnaSeq]]<br>
+[[Differential Expression | Differential-Expression]]<br>
+[[Genotype Microarray | Genotype-Microarray]]<br>
+[[Clinical Sequencing | Clinical-Sequencing]]<br>
 
 #### Miscellaneous
 [[Working with GMS virtual machines | Working-with-GMS-virtual-machines-(vagrant-virtualbox)]]<br>
