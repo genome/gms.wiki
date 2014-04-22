@@ -50,7 +50,7 @@
                     * [No, how do I create a new sample?](#no,-how-do-i-create-a-new-sample)
                * [I have all the required information, how do I actually import a BAM file?](#i-have-all-the-required-information-how-do-i-actually-import-a-bam-file)
           * [How do I align non-human reads and call variants?](#how-do-i-align-non-human-reads-and-call-variants)
-               * [How do I make a (imported) reference sequence model?](#how-do-i-make-a-imported-reference-sequence-model?)
+               * [How do I make a (imported) reference sequence model?](#how-do-i-make-a-(imported)-reference-sequence-model?)
                * [How do I align reads and call variants?](#how-do-i-align-reads-and-call-variants)
                * [How do I annotate?](#how-do-i-annotate)
           * [How do I align reads with BWA-SW instead of regular BWA (aka BWA-short)?](#how-do-i-align-reads-with-bwa-sw-instead-of-regular-bwa-aka-bwa-short)
