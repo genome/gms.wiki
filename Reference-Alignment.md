@@ -61,7 +61,7 @@
                * [How do I use a feature-list to generate coverage reports?](#how-do-i-use-a-feature-list-to-generate-coverage-reports?)
                * [How do I update the feature-list?](#how-do-i-update-the-feature-list?)
                * [What is the difference between target_region_set_name and region_of_interest_set_name?](#what-is-the-difference-between-target_region_set_name-and-region_of_interest_set_name?)
-          * [How do I list the BAM location for a model?](#how-do-i-list-the-bam-location-for-a-model?)
+          * [How do I list the BAM location for a model?](#how-do-i-list-the-bam-location-for-a-model)
      * [Known Issues](#known-issues)
 
 # Overview
