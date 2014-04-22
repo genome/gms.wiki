@@ -1,6 +1,7 @@
 ### For GMS users
 
 #### GMS Pipelines
+[[Differential Expression | Differential-Expression]]<br>
 [[Clinical Sequencing | Clinical-Sequencing]]<br>
 [[Genotype Microarray | Genotype-Microarray]]<br>
 [[Location and description of HCC1395 WGS, Exome, and RNA-seq data | HCC1395-WGS-Exome-RNA-seq-Data]]<br>
