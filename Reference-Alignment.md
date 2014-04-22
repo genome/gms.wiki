@@ -37,7 +37,6 @@
                * [Wingspan Directory](#wingspan-directory)
      * [Build Processes](#build-processes)
      * [Processing Profiles](#processing-profiles)
-          * [Process Flow](#process-flow)
           * [Description](#description)
           * [Current Default](#current-default)
           * [Updates](#updates)
@@ -50,7 +49,7 @@
                     * [No, how do I create a new sample?](#no,-how-do-i-create-a-new-sample)
                * [I have all the required information, how do I actually import a BAM file?](#i-have-all-the-required-information-how-do-i-actually-import-a-bam-file)
           * [How do I align non-human reads and call variants?](#how-do-i-align-non-human-reads-and-call-variants)
-               * [How do I make a (imported) reference sequence model?](#how-do-i-make-a-(imported)-reference-sequence-model?)
+               * [How do I make a (imported) reference sequence model?](#how-do-i-make-a-(imported)-reference-sequence-model)
                * [How do I align reads and call variants?](#how-do-i-align-reads-and-call-variants)
                * [How do I annotate?](#how-do-i-annotate)
           * [How do I align reads with BWA-SW instead of regular BWA (aka BWA-short)?](#how-do-i-align-reads-with-bwa-sw-instead-of-regular-bwa-aka-bwa-short)
@@ -359,19 +358,22 @@ Processing Profile: 2635769 "Nov 2011 Default Reference Alignment" (Current Defa
 
 ![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/Level-1%20ReferenceAlignment%20-%20NoBack2.png)
 
-Description
+### Description
 
 Read Alignment:
 
 Each lane or sub-lane of data is aligned to GRCh37-lite with bwa v0.5.9. Defaults are used in both bwa aln and bwa samse/sampe with the exception that for bwa aln four threads are utilized (-t 4) and bwa's built in quality-based read trimming (-q 5). If the median insert size of the data is available then the median + 5 standard deviations is passed as the maximum insert size to bwa sampe (-a parameter) otherwise this value is specified as 600. ReadGroup entries are added to resulting SAM files using gmt sam add-read-group-tag. This SAM file is then converted to a BAM file using Samtools vr963, name sorted (samtools sort -n), mate pairings assigned (samtools fixmate), resorted by position (samtools sort), and indexed using gmt sam index-bam.
 
-Read Duplication Marking and Merging:
+#### Read Duplication Marking and Merging:
 
 Reads from multiple lanes, but the same sequencing library are merged, if necessary, using Picard v1.46 MergeSamFiles and duplicates are then marked per library using Picard MarkDuplicates v1.4.6. Lastly, each per-library BAM with duplicates marked is merged together to generate a single BAM file for the sample. For MergeSamFiles we run with SORT_ORDER=coordinate and MERGE_SEQUENCE_DICTIONARIES=true. For both tools, ASSUME_SORTED=true and VALIDATION_STRINGENCY=SILENT are specified. All other parameters are set to defaults. Samtools flagstat is run on each BAM file generated (per-lane, per-library, and final merged).
 
 Coverage Reporting:
+
 Genotype Concordance:
+
 Variant Calling:
+
 Variant Annotation:
 
 
