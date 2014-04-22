@@ -3,8 +3,6 @@ For demonstration purposes, we provide a set of BAM files to illustrate running 
 
 This tutorial also assumes that you have completed the GMS installation as detailed in the [[Beginner's Guide to Installation | Beginner's-Guide-to-Installation]].
 
-First, a couple of configuration changes need to be made before using the GMS on 'consumer hardware'.
-
 ###Setting up the GMS installation for low resources 
 
 To run the GMS in a low resources environment, you should have used the "low_resources" and "memory" options described in the [Install instructions](https://github.com/genome/gms/wiki/Install) or [Beginner's Guide to Installation](https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-Installation) tutorial: 
