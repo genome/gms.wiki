@@ -2,7 +2,7 @@ This guide describes how to import instrument data into GMS using the downsample
 
 You may choose to run the already scripted version of these steps here: `~/gms/downsampled-demo-data/example-import-data.sh`.  Or you may choose to follow the instructions in the rest of this guide, which describes the commands executed by `example-import-data.sh`.  Even if you choose not to execute `example-import-data.sh`, it provides a complete example of commands needed to import data into GMS.
 
-To simplify this process, a new tool is in the works which will replace this series of commands with a single command which takes a spreadsheet-style file as input.
+To simplify this process, a new tool is in development which will replace this series of commands with a single command which takes a spreadsheet-style file as input.
 
 ### Download the TSTds Dataset
 `example-import-data.sh` lines [31-36](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L31-36):
