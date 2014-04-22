@@ -2,30 +2,21 @@
 
 # Contents
 
-* Process Flow
-* Description
-     * Alignment
-     * Somatic Variant Calling
-          * SNV Callers
-          * SNV Caller combination and filtering
-          * Indel Callers
-          * Indel Caller Filtering and Combination
-          * CNV
-          * SV
-     * dbSNP Annotation
-     * LOH Filtering
-          * Footnotes
-     * References
-* What is Somatic Variation?
-* Conceptual Pipeline Overview
-* Processing Profiles
-     * Updates
-     * Current Default
-          * Test Models
-               * RNA-seq and cDNA-Capture
-               * WGS
-               * Exome
-* Post Processing
+* [Process Flow](#process-flow)
+* [Description](#description)
+     * [Alignment](#alignment)
+     * [Somatic Variant Calling](#somatic-variant-calling)
+          * [SNV Callers](#snv-callers)
+          * [SNV Caller combination and filtering](#snv-caler-combination-and-filtering)
+          * [Indel Callers](#indel-callers)
+          * [Indel Caller Filtering and Combination](#indel-caller-filtering-and-combination)
+          * [CNV](#cnv)
+          * [SV](#sv)
+     * [dbSNP Annotation](#dbsnp-annotation)
+     * [LOH Filtering](#log-filtering)
+     * [References](#references)
+* [Conceptual Pipeline Overview](#conceptual-pipeline-overview)
+* [Post Processing](#post-processing)
 
 # Process Flow
 
