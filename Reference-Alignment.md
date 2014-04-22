@@ -23,46 +23,46 @@
                     * [MD5 File](#md5-file)
                     * [Flagstat File](#flagstat-file)
                * [Picard Library Duplication Metrics](#picard-library-duplication-metrics)
-          * Example Variant Detection Output Directory
-               * SNVs and Indels
-               * SVs
-               * CNVs
-               * Bookkeeping Files
-          * Example Annotator Output
-               * Annotate Adaptor Output
-               * Annotate Transcript Variants Output
-          * Example Coverage Report Directory
-               * Processed BED File
-               * Alignment Summary TSVs
-               * Wingspan Directory
-     * Build Processes
-     * Processing Profiles
-          * Process Flow
-          * Description
-          * Current Default
-          * Updates
-     * Tutorials
-          * How do I import external data for reference alignment?
-               * Do you have BAM format files for import?
-               * How do I convert from FASTQ to BAM format before import?
-               * Does a sample exist in the The Genome Institute database for the external sequence data?
-                    * Yes, I know the sample name.
-                    * No, how do I create a new sample?
-               * I have all the required information, how do I actually import a BAM file?
-          * How do I align non-human reads and call variants?
-               * How do I make a (imported) reference sequence model?
-               * How do I align reads and call variants?
-               * How do I annotate?
-          * How do I align reads with BWA-SW instead of regular BWA (aka BWA-short)?
-               * Q: Do you have an existing Reference Alignment model?
-          * How do I define a region of interest for evaluating coverage?
-               * How do I import a BED file for evaluating coverage?
-               * What format BED file should I use?
-               * How do I use a feature-list to generate coverage reports?
-               * How do I update the feature-list?
-               * What is the difference between target_region_set_name and region_of_interest_set_name?
-          * How do I list the BAM location for a model?
-     * Known Issues
+          * [Example Variant Detection Output Directory](#example-variant-detection-output-directory)
+               * [SNVs and Indels](#snvs-and-indels)
+               * [SVs](#svs)
+               * [CNVs](#cnvs)
+               * [Bookkeeping Files](#bookkeeping-files)
+          * [Example Annotator Output](#example-annotator-output)
+               * [Annotate Adaptor Output](#annotate-adaptor-output)
+               * [Annotate Transcript Variants Output](#annotate-transcript-variant-output)
+          * [Example Coverage Report Directory](#example-coverage-report-directory)
+               * [Processed BED File](#processed-bed-file)
+               * [Alignment Summary TSVs](#alignment-summary-tsvs)
+               * [Wingspan Directory](#wingspan-directory)
+     * [Build Processes](#build-processes)
+     * [Processing Profiles](#processing-profiles)
+          * [Process Flow](#process-flow)
+          * [Description](#description)
+          * [Current Default](#current-default)
+          * [Updates](#updates)
+     * [Tutorials](#tutorials)
+          * [How do I import external data for reference alignment?](#how-do-i-import-external-data-for-reference-alignment?)
+               * [Do you have BAM format files for import?](#do-you-have-bam-format-files-for-import)
+               * [How do I convert from FASTQ to BAM format before import?](#how-do-i-convert-from-fastq-to-bam-format-before-import?)
+               * [Does a sample exist in the The Genome Institute database for the external sequence data?](#does-a-sample-exist-in-the-genome-institute-database-for-the-external-sequence-data?)
+                    * [Yes, I know the sample name.](#yes-i-know-the-sample-name.)
+                    * [No, how do I create a new sample?](#no,-how-do-i-create-a-new-sample?)
+               * [I have all the required information, how do I actually import a BAM file?](#i-have-all-the-required-information,-how-do-i-actually-import-a-bam-file?)
+          * [How do I align non-human reads and call variants?](#how-do-i-align-non-human-reads-and-call-variants?)
+               * [How do I make a (imported) reference sequence model?](#how-do-i-make-a-(imported)-reference-sequence-model?)
+               * [How do I align reads and call variants?](#how-do-i-align-reads-and-call-variants?)
+               * [How do I annotate?](#how-do-i-annotate?)
+          * [How do I align reads with BWA-SW instead of regular BWA (aka BWA-short)?](#how-do-i-align-reads-with-bwa-sw-instead-of-regular-bwa-(aka-bwa-short)?)
+               * [Q: Do you have an existing Reference Alignment model?](#q:-do-you-have-an-existing-reference-alignment-model?)
+          * [How do I define a region of interest for evaluating coverage?](#how-do-i-define-a-region-of-interest-for-evaluating-coverage?)
+               * [How do I import a BED file for evaluating coverage?](#how-do-i-import-a-bed-file-for-evaluating-coverage?)
+               * [What format BED file should I use?](#what-format-bed-file-should-i-use?)
+               * [How do I use a feature-list to generate coverage reports?](#how-do-i-use-a-feature-list-to-generate-coverage-reports?)
+               * [How do I update the feature-list?](#how-do-i-update-the-feature-list?)
+               * [What is the difference between target_region_set_name and region_of_interest_set_name?](#what-is-the-difference-between-target_region_set_name-and-region_of_interest_set_name?)
+          * [How do I list the BAM location for a model?](#how-do-i-list-the-bam-location-for-a-model?)
+     * [Known Issues](#known-issues)
 
 # Overview
 
