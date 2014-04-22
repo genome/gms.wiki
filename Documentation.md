@@ -1,6 +1,7 @@
 ### For GMS users
 
 #### GMS Pipelines
+[[Reference Alignment | Reference-Alignment]]<br>
 [[Differential Expression | Differential-Expression]]<br>
 [[Clinical Sequencing | Clinical-Sequencing]]<br>
 [[Genotype Microarray | Genotype-Microarray]]<br>
