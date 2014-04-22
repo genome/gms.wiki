@@ -98,13 +98,17 @@ Repeat the `genome instrument-data import basic` command for each instrument dat
 To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  Once data has been imported, the `genome model clin-seq advise` command can be used to guide you through the process of defining models and running builds on those models.
 
 First, see example usage by typing:
+
 `genome model clin-seq advise --help`
 
 Next, lets see what samples and instrument data are available for the TST1ds individual:
+
 `genome model clin-seq advise  --allow-imported --individual='common_name=TST1ds'`
 
 The above command will show details about the TST1ds individual, default processing profiles and model inputs, and available samples. You should see four samples available (tumor DNA, normal DNA, tumor RNA, and normal RNA). Run the clin-seq advise command again and provide all four sample ids as follows:
-`genome model clin-seq advise --allow-imported --individual='common_name=TST1ds' --samples='id in [d6d66474d5e741c6abdefc4fcb04662f,19730eee175e4c019897720b0dd4cc49,609ca2ebecd048d1a25ed5250fd18c93,57c596296f7e459da4b1b47c6ef16975]'` #Note, sample ids are examples only
+
+`genome model clin-seq advise --allow-imported --individual='common_name=TST1ds' --samples='id in [d6d66474d5e741c6abdefc4fcb04662f,19730eee175e4c019897720b0dd4cc49,609ca2ebecd048d1a25ed5250fd18c93,57c596296f7e459da4b1b47c6ef16975]'` 
+#Note, sample ids are examples only
 
 
 ---------
