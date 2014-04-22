@@ -197,6 +197,8 @@ genome model list --filter name='hcc1395-tumor-refalign-exome' --show id,name,la
 ### Step 11. Dealing with Failed Builds 
 If you run `genome model build view '$build_id'` or `genome model build list` and find that a build has a status of "failed", you may have had a sporadic failure due to a disk access problem or insufficient memory. You can use `genome model build abandon '$build_id'` to abandon the build.  You can then start a new build of the model using `genome model build start '$model_id'`.  Steps that completed successfully should shortcut automatically and the analysis should continue on past the failed step in the previous run attempt.
 
+For more tips on trouble-shooting failed builds see <a href="https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis">The Beginner's Guide to the Demonstration Analysis</a>
+
 ### Step 12. Completing the Demonstration Analysis
 Next run, the whole genome reference-alignment builds:
 ```
