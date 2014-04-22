@@ -91,7 +91,7 @@ genome instrument-data import basic                                             
 
 The `genome instrument-data import basic` command imports sequence reads.  This step depends on already having a library created, as in the previous step, and it requires the argument to `--library` match the argument to `--name` given to `genome library create`.  This step imports reads from a bam file, which in this example, exists in a file named `gerald_C2DBEACXX_3.bam` in the current working directory.
 
-Repeat the `genome instrument-data import basic` command for each instrument data file in your dataset.  The TST1ds dataset has twelve instrument data bam files.  See `example-import-data.sh` lines [246-314](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L246-314) and [331-346](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L246-314) for the code to create the other nine.
+Repeat the `genome instrument-data import basic` command for each instrument data file in your dataset.  The TST1ds dataset has twelve instrument data bam files.  See `example-import-data.sh` lines [246-314](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L246-314) and [331-346](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L331-346) for the code to create the other nine.
 
 ### Defining Models and Running Builds
 
