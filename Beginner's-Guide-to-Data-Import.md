@@ -111,7 +111,7 @@ The above command will show details about the TST1ds individual, default process
 
 NOTE: Replace ?? with sample ids
 
-NOTE: Depending on the amount of resources available to your system or virtual machine you may not be able to start all builds recommended by `clin-seq advise` simultaneously. See the [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]] or [[Quick-VM-Tour | Quick-VM-Tour]] for more details.
+NOTE: Depending on the amount of resources available to your system or virtual machine you may not be able to start all builds recommended by `clin-seq advise` simultaneously. See the [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]] or [[Quick-VM-Tour | Quick-VM-Tour]] for more details. You can repeat the `clin-seq advise` command as many times as you wish and it will give you the current status of models/builds and how to progress with the next steps until a complete analysis.
 
 
 ---------
