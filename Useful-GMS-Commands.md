@@ -564,6 +564,11 @@ perl -e 'use Genome; $reference_build=Genome::Model::Build->get(106942997); $ref
 gmt analysis coverage add-readcounts --genome-build=/opt/gms/GMS1/fs/ams1102/info/model_data/2869585698/build106942997/all_sequences.fa --variant-file=example_variants.annotated.tsv --header-prefixes='normal,tumor' --bam-files='/opt/gms/KE56B14/fs/KE56B14/info/build_merged_alignments/merged-alignment-clia1.gsc.wustl.edu-gmsuser-15727-6305caabaf594e6bb28878c4ff116913/6305caabaf594e6bb28878c4ff116913.bam,/opt/gms/KE56B14/fs/KE56B14/info/build_merged_alignments/merged-alignment-clia1.gsc.wustl.edu-gmsuser-36717-86e2649d86fe4be1808e0b9a79bf2aba/86e2649d86fe4be1808e0b9a79bf2aba.bam' --output-file=example_variants.annotated.readcounts.tsv
 ```
 
+Create a mutation diagram or 'lollipop plot' for each gene mutation:
+```bash
+gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --annotation='example_variants.annotated.tsv' --annotation-format=tgi
+```
+
 #### Software results
 Software results are associated with most pipelines in the GMS.  These are independent results that are linked into particular builds that, where appropriate, can be used by subsequent builds of the same model, or even builds of different models.  This prevents unnecessary duplication of analyses.  For example, when a new aligner is used, an index of the reference genome must be built for that aligner.  This index is stored as a software result.  In the future, if an alignment is being performed with the same aligner and parameters for that aligner, the existing index will be retrieved as a software result.
 
@@ -578,10 +583,6 @@ Get all results for a particular reference sequence build and display basic resu
 perl -e 'use Genome; my @r = Genome::Model::Build::ReferenceSequence::AlignerIndex->get(reference_build_id=>106942997); foreach my $r (@r){$a_id=$r->id; $a_name=$r->aligner_name; $a_version=$r->aligner_version; $a_params=$r->aligner_params; $test_name=$r->test_name; print "$a_id\t$a_name\t$a_version\t$a_params\t$test_name\n"}';
 ```
 
-Create a mutation diagram or 'lollipop plot' for each gene mutation:
-```bash
-gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --annotation='example_variants.annotated.tsv' --annotation-format=tgi
-```
 
 ### Closing remarks
 The above examples are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with GMS commands can require experimentation.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
