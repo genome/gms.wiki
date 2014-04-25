@@ -36,36 +36,34 @@ The value of the `--name` argument is arbitrary, but it should be something repr
 
 
 #### Setup the Samples
-`example-import-data.sh` lines [105-112](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L105-112):
+`example-import-data.sh` lines [78-85](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L78-85):
 ```shell
-SAMPLE_RNA_NORMAL='H_NJ-HCC1395ds-HCC1395_BL_RNA'
+SAMPLE_TUMOR='H_NJ-HCC1395ds-HCC1395'
 genome sample create                                                            \
-  --extraction-type='rna'                                                       \
-  --source="name=$INDIVIDUAL"                                                   \
-  --name=$SAMPLE_RNA_NORMAL                                                     \
-  --common-name='normal'                                                        \
-  --extraction-label='HCC1395 BL_RNA'                                           \
-  --tissue-desc='b lymphoblast'
-
+    --extraction-type='genomic dna'                                             \
+    --source="name=$INDIVIDUAL"                                                 \
+    --name=$SAMPLE_TUMOR                                                        \
+    --common-name='tumor'                                                       \
+    --extraction-label='HCC1395'                                                \
+    --tissue-desc='epithelial'
 ```
 
 The `--source` parameter references the individual created in the previous step.  Notice how the value of the `--source` parameter here matches the `--name` parameter given to `genome individual create`.  The argument to the `--extraction-type` parameter can be either `rna` or `genomic dna`.
 
-Repeat the `genome sample create` command for each sample in your dataset.  The TST1ds dataset has four samples.  See `example-import-data.sh` lines [78-103](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L78-103).
+Repeat the `genome sample create` command for each sample in your dataset.  The TST1ds dataset has four samples.  See `example-import-data.sh` lines [87-112](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L87-112).
 
 
 
 #### Setup the Libraries
-`example-import-data.sh` lines [216-223](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L216-223):
+`example-import-data.sh` lines [135-141](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L135-141):
 ```shell
-LIBRARY_RNA_NORMAL='H_NJ-HCC1395ds-HCC1395_BL_RNA-lib1'
+LIBRARY_TUMOR_1='H_NJ-HCC1395ds-HCC1395-lig2-lib1'
 genome library create                                                           \
-  --name="$LIBRARY_RNA_NORMAL"                                                  \
-  --sample="$SAMPLE_RNA_NORMAL"                                                 \
+  --name="$LIBRARY_TUMOR_1"                                                     \
+  --sample="$SAMPLE_TUMOR"                                                      \
   --protocol='Illumina Library Construction'                                    \
-  --original-insert-size='364'                                                  \
-  --library-insert-size='483'                                                   \
-  --transcript-strand='unstranded'
+  --original-insert-size='271'                                                  \
+  --library-insert-size='390'
 ```
 
 The `genome library create` command creates a record of a library in GMS.  The library links to the sample from which it was created, so it is important that the argument to `--sample` here matches the argument to `--name` given to the `genome sample create` command above, to indicate which sample record in GMS this library record should link to.
@@ -74,24 +72,24 @@ The `--transcript-strand` parameter is specified because the extraction-type of 
 
 If your library is a capture library, create it just as you would a library for genomic dna.  When you import the instrument data, you will have the opportunity to specify a capture set during import.
 
-Repeat the `genome library create` command for each library in your dataset.  The TST1ds dataset has ten libraries in all.  See `example-import-data.sh` lines [133-212](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L133-212) for the code to create the other nine.
+Repeat the `genome library create` command for each library in your dataset.  The TST1ds dataset has ten libraries in all.  See `example-import-data.sh` lines [143-223](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L143-223) for the code to create the other nine libraries.
 
 #### Import the Instrument Data
-`example-import-data.sh` lines [316-321](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L316-321):
+`example-import-data.sh` lines [249-254](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L249-254):
 ```shell
 INSTRUMENT_DATA_DIRECTORY='.'
-LIBRARY_RNA_NORMAL='H_NJ-HCC1395ds-HCC1395_BL_RNA-lib1'
+LIBRARY_TUMOR_1='H_NJ-HCC1395ds-HCC1395-lig2-lib1'
 genome instrument-data import basic                                             \
-    --description='normal rna 1'                                                \
+    --description='tumor wgs 1'                                                 \
     --import-source-name='TST1ds'                                               \
-    --instrument-data-properties='clusters=170049877'                           \
-    --source-files="$INSTRUMENT_DATA_DIRECTORY/gerald_C2DBEACXX_3.bam"          \
-    --library="$LIBRARY_RNA_NORMAL"
+    --instrument-data-properties='clusters=188429464'                           \
+    --source-files="$INSTRUMENT_DATA_DIRECTORY/gerald_D1VCPACXX_1.bam"          \
+    --library="$LIBRARY_TUMOR_1"
 ```
 
 The `genome instrument-data import basic` command imports sequence reads.  This step depends on already having a library created, as in the previous step, and it requires the argument to `--library` match the argument to `--name` given to `genome library create`.  This step imports reads from a bam file, which in this example, exists in a file named `gerald_C2DBEACXX_3.bam` in the current working directory.
 
-Repeat the `genome instrument-data import basic` command for each instrument data file in your dataset.  The TST1ds dataset has twelve instrument data bam files.  See `example-import-data.sh` lines [246-314](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L246-314) and [331-346](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L331-346) for the code to create the other nine.
+Repeat the `genome instrument-data import basic` command for each instrument data file in your dataset.  The TST1ds dataset has twelve instrument data bam files.  See `example-import-data.sh` lines [256-345](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L256-345) for the code to create the other nine.
 
 ### Defining Models and Running Builds
 
