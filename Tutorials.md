@@ -5,6 +5,6 @@
 [[Beginner's Guide to the GMS Web Viewer | Beginner's-Guide-to-the-GMS-Web-Viewer]]  
 [[Explore Useful GMS Commands | Useful-GMS-Commands]]  
 [[Genome Model Basics | Genome-Model-Basics]]
----------
+
 | [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
 |----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
