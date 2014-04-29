@@ -9,6 +9,7 @@
 [[Differential Expression | Differential-Expression]]<br>
 [[Genotype Microarray | Genotype-Microarray]]<br>
 [[Clinical Sequencing | Clinical-Sequencing]]<br>
+[[Post processing of Somatic Variation Models | Post-processing-of-Somatic-Variation-Models]]<br>
 
 #### Miscellaneous
 [[Working with GMS virtual machines | Working-with-GMS-virtual-machines-(vagrant-virtualbox)]]<br>
