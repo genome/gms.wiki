@@ -559,6 +559,8 @@ genome model build start 2890120880
 
 ### How do I annotate?
 
+````bash
+
 Step 3: Match variants to coordinates
 
 Variant Effect Predictor (VEP) matches variants to coordinates (genome db ensembl vep)
@@ -589,6 +591,8 @@ Note about gtf format to be compatible with VEP:  The GTF file have its features
     * "exon" feature lines with have "transcript_id", "gene_id" and "exon_number" in the description field
     * "CDS" feature lines must correspond to coding exons, with "transcript_id" and "exon_number" populated in the description field, and the "frame" column populated with the read frame of the exon
     * the "source" column of the GTF should indicate the biotype of the exon/CDS - this should be "protein_coding" for protein coding transcripts
+
+````
 
 ## How do I align reads with BWA-SW instead of regular BWA (aka BWA-short)?
 
