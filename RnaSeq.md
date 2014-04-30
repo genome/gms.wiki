@@ -16,7 +16,7 @@
           * [TopHat2](#tophat2)
 * [How to analyze RNA-seq data?](#how-to-analyze-rna-seq-data)
      * [Start an RNA-seq Genome Model](#start-an-rna-seq-genome-model)
-     * [Create an RNA-seq only annotation build](#create-an-rna-seq-anly-annotation-build)
+     * [Create an RNA-seq only annotation build](#create-an-rna-seq-only-annotation-build)
 * [Output Files and Formats](#output-files-and-formats)
      * [GMS Build Data Directory](#gms-build-data-directory)
           * [Alignments](#alignments)
