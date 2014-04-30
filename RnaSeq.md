@@ -3,7 +3,7 @@
 # Contents
 
 * [Process Flow](#process-flow)
-* [Description](#Description)
+* [Description](#description)
      * [Alignment](#alignment)
      * [Quality Assurance](#quality-assurance)
      * [Abundance Estimation](#abundance-estimation)
