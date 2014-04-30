@@ -533,6 +533,8 @@ TO DO (see GMS-Reference Sequence)
 
 #### How do I align reads and call variants?
 
+````bash
+
 Step 2: Create a reference alignment and variant-calling processing profile
 
 Example to align genome reads from a cat breed to cat reference and call variants using VarScan and samtools.
@@ -552,6 +554,8 @@ genome model define reference-alignment --processing-profile 2779197 --subject-n
 4. Retrieve Model ID after running model define and start build
 
 genome model build start 2890120880
+
+````
 
 ### How do I annotate?
 
