@@ -3,63 +3,62 @@
 # Contents
 
 * [Process Flow](#process-flow)
-* Description
-     * Alignment
-     * Quality Assurance
-     * Abundance Estimation
-     * Fusion Predictions
-* What is RNA-seq?
-* Overview
-     * Conceptual
-     * Actual
-          * Pipeline
-          * TopHat2
-* Processing Profile
-     * Current Default
-     * Updates
-          * de novo Mode
-* How to analyze RNA-seq data?
-     * Start an RNA-seq Genome Model
-     * Create an RNA-seq only annotation build
-
-* Output Files and Formats
-     * GMS Build Data Directory
-          * Alignments
-          * Alignment Stats
-               * alignment_stats.txt
-          * Metrics
-          * Junctions
-               * summary
-          * BAM QC
-               * _fastqc
-                    * Icons
-                     * Images
-          * Logs
-          * De Novo (optional)
-          * Reference Guided (optional)
-          * Reference Only
-          * Expression
-          * Results
-               * digital_expression_result
-                    * underlying_results
-                         * per-instrument data result
-          * Fusions
-               * filtered_chimeras.bedpe
-               * Genome_Model_RnaSeq_DetectFusionsResult_Chimerascan_VariableReadLength_Index
-               * Genome_Model_RnaSeq_DetectFusionsResult_Chimerascan_VariableReadLength_Result
-                    * Log
-          * Reports
-     * TopHat
-     * Cufflinks
-* Resources
-* Example Experiment
-* Frequently Asked Questions
-     * Why did the RNA-seq metrics report a large amount of intronic sequence?
-     * How do I list the BAM location for a model?
-     * For strand specific library construction protocols, which settings do I use for each RNA-seq software tool?
-          * TopHat
-          * Picard
-          * Summary
+* [Description](#Description)
+     * [Alignment](#alignment)
+     * [Quality Assurance](#quality-assurance)
+     * [Abundance Estimation](#abundance-estimation)
+     * [Fusion Predictions](#fusion-prediction)
+* [What is RNA-seq?](#what-is-rna-seq)
+* [Overview](#overview)
+     * [Conceptual](#conceptual)
+     * [Actual](#actual)
+          * [Pipeline](#pipeline)
+          * [TopHat2](#tophat2)
+* [Processing Profile](#processing-profile)
+     * [Current Default](#current-default)
+     * [Updates](#updates)
+          * [de novo Mode](#de-novo-mode)
+* [How to analyze RNA-seq data?](#how-to-analyze-rna-seq-data)
+     * [Start an RNA-seq Genome Model](#start-an-rna-seq-genome-model)
+     * [Create an RNA-seq only annotation build](#create-an-rna-seq-anly-annotation-build)
+* [Output Files and Formats](#output-files-and-formats)
+     * [GMS Build Data Directory](#gms-build-data-directory)
+          * [Alignments](#alignments)
+          * [Alignment Stats](#alignment-stats)
+               * [alignment_stats.txt](#alignment_stats.txt)
+          * [Metrics](#metrics)
+          * [Junctions](#junctions)
+               * [summary](#summary)
+          * [BAM QC](#bam-qc)
+               * [_fastqc](#_fastqc)
+                    * [Icons](#icons)
+                     * [Images](#images)
+          * [Logs](#logs)
+          * [De Novo (optional)](#de-novo-optional)
+          * [Reference Guided (optional)](#reference-guided-optional)
+          * [Reference Only](#reference-only)
+          * [Expression](#expression)
+          * [Results](#results)
+               * [digital_expression_result](#digital_expression_results)
+                    * [underlying_results](#underlying_results)
+                         * [per-instrument data result](#per-instrument-data-result)
+          * [Fusions](#fusions)
+               * [filtered_chimeras.bedpe](filtered_chimeras.bedpe)
+               * [Genome_Model_RnaSeq_DetectFusionsResult_Chimerascan_VariableReadLength_Index](#genome_model_rnaseq_detectfusionsresult_chimerascan_variablereadlength_index)
+               * [Genome_Model_RnaSeq_DetectFusionsResult_Chimerascan_VariableReadLength_Result](#genome_model_rnaseq_detectfusionsresult_chimerascan_variablereadlength_result)
+                    * [Log](#log)
+          * [Reports](#reports)
+     * [TopHat](#tophat)
+     * [Cufflinks](#cufflinks)
+* [Resources](#resources)
+* [Example Experiment](#example-experiment)
+* [Frequently Asked Questions](#frequently-asked-questions)
+     * [Why did the RNA-seq metrics report a large amount of intronic sequence?](#why-did-the-rna-seq-metrics-report-a-large-amount-of-intronic-sequence)
+     * [How do I list the BAM location for a model?](#how-do-i-list-the-bam-location-for-a-model)
+     * [For strand specific library construction protocols, which settings do I use for each RNA-seq software tool?](#for-strand-specific-library-construction-protocols-which-settings-do-i-use-for-each-rna-seq-software-tool)
+          * [TopHat](#tophat)
+          * [Picard](#picard)
+          * [Summary](#summary)
 
 # Process Flow
 
