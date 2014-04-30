@@ -45,7 +45,7 @@
      * [For strand specific library construction protocols, which settings do I use for each RNA-seq software tool?](#for-strand-specific-library-construction-protocols-which-settings-do-i-use-for-each-rna-seq-software-tool)
           * [TopHat](#tophat)
           * [Picard](#picard)
-          * [Summary](#summary)
+          * [Summary2](#summary2)
 
 # Process Flow
 
@@ -459,7 +459,7 @@ Anything other than FR orientation is not covered here and discussion with the i
 
 http://picard.sourceforge.net/command-line-overview.shtml#CollectRnaSeqMetrics
 
-### Summary
+### Summary2
 
 In summary, the settings for commonly used RNA-seq library construction kits are:
 
