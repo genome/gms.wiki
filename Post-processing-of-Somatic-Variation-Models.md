@@ -1,3 +1,10 @@
+# contents
+
+* [Overview](#overview)
+     * [Options that may be useful to you:](#options that may be useful to you)
+     * [Less commonly used options:](#less-commonly-used-options)
+     * [Output](#output)
+
 Post-processing of somatic-variation models can be accomplished through the use of the following Genome Model Tool: 'gmt somatic process-somatic-variation'
 
 This tool deduplicates variant calls, filters out off-target sites, tiers the variants, adds dbSNP and GMAF information, etc. Appropriate files for manual review (XML and bed files) can also be generated.
