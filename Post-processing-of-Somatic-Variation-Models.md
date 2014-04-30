@@ -1,9 +1,11 @@
-# contents
+# Contents
 
 * [Overview](#overview)
-     * [Options that may be useful to you:](#options that may be useful to you)
+     * [Options that may be useful to you:](#options-that-may-be-useful-to-you)
      * [Less commonly used options:](#less-commonly-used-options)
      * [Output](#output)
+
+## Overview
 
 Post-processing of somatic-variation models can be accomplished through the use of the following Genome Model Tool: 'gmt somatic process-somatic-variation'
 
