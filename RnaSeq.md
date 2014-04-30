@@ -39,7 +39,6 @@
                          * [per-instrument data result](#per-instrument-data-result)
      * [TopHat](#tophat)
      * [Cufflinks](#cufflinks)
-* [Resources](#resources)
 * [Example Experiment](#example-experiment)
 * [Frequently Asked Questions](#frequently-asked-questions)
      * [Why did the RNA-seq metrics report a large amount of intronic sequence?](#why-did-the-rna-seq-metrics-report-a-large-amount-of-intronic-sequence)
