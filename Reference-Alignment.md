@@ -421,6 +421,8 @@ TO DO
 
 ### I have all the required information, how do I actually import a BAM file?
 
+````bash
+
 $ genome instrument-data import basic --source-files=$BAM_PATH --sample=H_IJ-NA12878 --import-source-name=TGI_PacBio_RS --description='PacBio TD13-0003 A01 NF1_1.5Kb_0.9nM Movie 1'
 
 'sample' may require verification...
@@ -520,6 +522,8 @@ Setting kilobytes_requested to 267648 based on `du` for allocation eea8c19297dd4
 Reallocate...done
 
 Import instrument data...done
+
+````
 
 ## How do I align non-human reads and call variants?
 
