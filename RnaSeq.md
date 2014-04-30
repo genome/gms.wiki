@@ -21,7 +21,7 @@
      * [GMS Build Data Directory](#gms-build-data-directory)
           * [Alignments](#alignments)
           * [Alignment Stats](#alignment-stats)
-               * [alignment_stats.txt](#alignment_stats-txt)
+               * [alignment_stats.txt](#alignment-stats-txt)
           * [Metrics](#metrics)
           * [Junctions](#junctions)
                * [summary](#summary)
