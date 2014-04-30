@@ -58,7 +58,6 @@
      * How do I list the BAM location for a model?
      * For strand specific library construction protocols, which settings do I use for each RNA-seq software tool?
           * TopHat
-          * HTSeq
           * Picard
           * Summary
 
@@ -437,13 +436,50 @@ F1 R2 means the first read in the pair aligns to the forward strand and the seco
 
 Anything other than FR orientation is not covered here and discussion with the individual responsible for library creation would be required.  Typically RF orientation is reserved for large-insert mate-pair libraries.  Other orientations like FF and RR seem impossible with Illumina sequence technology and suggest structural variation between the sample and reference.
 
-
-
 ## Why did the RNA-seq metrics report a large amount of intronic sequence?
+
+http://www.biostars.org/p/42890/
+
 ## How do I list the BAM location for a model?
+
+Models do not have results of their own--they are merely a container for builds. Thus we need to select a build from the model. "last_succeeded_build" (and "last_complete_build", which is synonymous) give us the most recent build that completed successfully.
+
+"whole_rmdup_bam_file" is something particular to reference alignment builds. Both reference alignment and rna-seq have a merged_alignment_result (which is itself a Genome::InstrumentData::AlignmentResult::Merged). Looking in that module we see that there is a bam_path accessor.
+
+````bash
+
+$ genome model list --filter id=abcd1234 --show id,name,last_complete_build.merged_alignment_result.bam_path
+
+````
+
 ## For strand specific library construction protocols, which settings do I use for each RNA-seq software tool?
 ### TopHat
-### HTSeq
+
+http://tophat.cbcb.umd.edu/faq.shtml#library_type
+
+Illumina specifically documents the library type in the Illumina RNA-seq Tophat Analysis (originally downloaded from http://www.illumina.com/documents/products/technotes/RNASeqAnalysisTopHat.pdf): "For the TruSeq RNA Sample Prep Kit, the appropriate library type is 'fr-unstranded'. For TruSeq stranded sample prep kits, the library type is specified as 'fr-firststrand'."
+
+This blog post is also very informative: How to tell which library type to use (fr-firststrand or fr-secondstrand)?
+
+Another suggestion is to load the aligned reads in IGV and look at the read orientation.  You can do this by hovering over a read aligned to an exon.
+
+F2 R1 means the second read in the pair aligns to the forward strand and the first read in the pair aligns to the reverse strand.  For a positive DNA strand transcript (5' to 3') this would denote a fr-firststrand setting in TopHat, ie. "the right-most end of the fragment (in transcript coordinates) is the first sequenced".  For a negative DNA strand transcript (3' to 5') this would denote a fr-secondstrand setting in TopHat.
+
+F1 R2 means the first read in the pair aligns to the forward strand and the second read in the pair aligns to the reverse strand.  See above for the complete definitions, but it's simply the inverse for F1 R2 mapping.
+
+Anything other than FR orientation is not covered here and discussion with the individual responsible for library creation would be required.  Typically RF orientation is reserved for large-insert mate-pair libraries.  Other orientations like FF and RR seem impossible with Illumina sequence technology and suggest structural variation between the sample and reference.
+
 ### Picard
+
+http://picard.sourceforge.net/command-line-overview.shtml#CollectRnaSeqMetrics
+
 ### Summary
+
+In summary, the settings for commonly used RNA-seq library construction kits are:
+
+Library Kit | 5' to 3' IGV | Tophat | HTSeq | Picard
+---- | ---- | ---- | ---- | ----
+TruSeq | Strand Specific Total RNA | F2R1 | fr-firststrand | reverse | SECOND_READ_TRANSCRIPTION_STRAND
+NuGEN | Encore | F1R2 | fr-secondstrand | yes | FIRST_READ_TRANSCRIPTION_STRAND
+NuGEN | OvationV2 | F2R1 or F1R2 | fr-unstranded | no | NONE
 
