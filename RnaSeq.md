@@ -7,7 +7,6 @@
      * [Alignment](#alignment)
      * [Quality Assurance](#quality-assurance)
      * [Abundance Estimation](#abundance-estimation)
-     * [Fusion Predictions](#fusion-prediction)
 * [What is RNA-seq?](#what-is-rna-seq)
 * [Overview](#overview)
      * [Conceptual](#conceptual)
