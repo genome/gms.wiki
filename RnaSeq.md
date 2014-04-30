@@ -39,7 +39,6 @@
                          * [per-instrument data result](#per-instrument-data-result)
      * [TopHat](#tophat)
      * [Cufflinks](#cufflinks)
-* [Example Experiment](#example-experiment)
 * [Frequently Asked Questions](#frequently-asked-questions)
      * [Why did the RNA-seq metrics report a large amount of intronic sequence?](#why-did-the-rna-seq-metrics-report-a-large-amount-of-intronic-sequence)
      * [How do I list the BAM location for a model?](#how-do-i-list-the-bam-location-for-a-model)
