@@ -35,7 +35,7 @@
           * [Reference Only](#reference-only)
           * [Expression](#expression)
           * [Results](#results)
-               * [digital_expression_result](#digital_expression_results)
+               * [digital_expression_results](#digital_expression_results)
                     * [underlying_results](#underlying_results)
                          * [per-instrument data result](#per-instrument-data-result)
           * [Fusions](#fusions)
