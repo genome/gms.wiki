@@ -113,7 +113,3 @@ Then restart the build as before with a command like:
 ```
 genome model build start "name='hcc1395-somatic-wgs'"
 ```
-
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
