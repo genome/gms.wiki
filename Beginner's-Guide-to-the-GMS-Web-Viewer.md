@@ -111,8 +111,3 @@ The GMS, including the web server, is meant to be used *within* a secure network
 The web viewer makes accessible any patient/sample details which are imported as well as BAM files containing raw sequence data. Such data might include Personal Health Information (PHI). Consult a system administrator and someone familiar with PHI concerns before re-configuring your GMS for hosting beyond localhost, or allowing login access to the host.
 
 The default apache configuration hosts the GMS web viewer app at [http://localhost](http://localhost) and serves all data in /opt/gms/ at [http://localhost/data/](http://localhost/data/). To serve the web viewer in your intranet or on the web, further configuration can be made by editing the configuration files in /etc/apache2/. Apache configuration, firewall configuration, SAN access control, and host account management are beyond the scope of this tutorial. 
-
-
---------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
