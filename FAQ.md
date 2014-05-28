@@ -123,7 +123,3 @@ Please feel free to contact the corresponding authors of the GMS paper to discus
 
 #### How was this work funded?
 The development of the Genome Modeling System was funded by an NHGRI Large Scale Sequencing and Analysis Center grant (U54 HG003079). Additional funding to make this system usable by the community was also provided by NHGRI Genome Sequencing Informatics Tools (GS-IT) Program U01 HG006517.
-
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
