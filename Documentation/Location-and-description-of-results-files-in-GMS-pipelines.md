@@ -130,7 +130,3 @@ Found throughout the results in directories named $input_genes.dgidb
 
 *comparison and summary of variant callers calling each SNV and InDel*:
 /opt/gms/PEL8970/fs/PEL8970/info/model_data/18177dd5eca44514a47f367d9804e17a/build8fad89994c77498b81caab3164976deb/TST1/variant_source_callers/
-
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
