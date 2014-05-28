@@ -30,6 +30,3 @@ Various downsampled versions of these BAMs are available here:
 | 1/100th | BAMs that were evenly downsampled to 1/100th original size | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/bams/hcc1395_1percent/) |
 | 1/1000th | BAMs that were downsampled to 1/1000th and then supplemented with extra coverage for some regions | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/bams/hcc1395_1tenth_percent/) |
 
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
