@@ -15,7 +15,3 @@ The first successful test with the complete data set was performed on the CLIA1 
 - workflow: https://github.com/genome/tgi-workflow/commit/28c525acf886850fd5e5e9e9325a933a5145d9cb
 - rails: https://github.com/genome/tgi-webviews/commit/859257bb65113b1ab4fe94714ccb7d2dbf7b3315
 - openlava: https://github.com/openlava/openlava/commit/d5c1328d1265abe32aa97bad9f7383cd299540e2
-
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
