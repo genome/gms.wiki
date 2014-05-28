@@ -238,7 +238,3 @@ For a detailed description of results you might refer to the <a href="https://gi
 ### Step 14. More Advanced Examples
 
 For many more examples, refer to the <a href="https://github.com/genome/gms/wiki/Useful-GMS-Commands">Reference Manual for useful Genome Commands</a>.
-
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
