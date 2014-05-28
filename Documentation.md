@@ -22,7 +22,3 @@
 [[Git repos and branches | git-repositories-(repos)-and-branches-relevant-to-the-standalone-GMS]]<br>
 [[Where are resource requests (cpus, mem, tmp space) defined for major compute steps? | Where-resource-requests-are-defined]]<br>
 [[How is the APT repo that the sGMS installs from created ? | How-to-create-APT-tar-balls-for-the-GMS-from-inside-The-Genome-Institute]]<br>
-
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
