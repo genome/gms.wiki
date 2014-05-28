@@ -51,8 +51,3 @@ genome sys user init ##FIXME: not pushed
 When other GMS installations give your installation permissions, they will add a user with that name 
 and give permissions to that user.  When you attach their systems, you will do so as that user, and
 their data will, conversely, be owned by the matching user on your system. 
-
-
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
