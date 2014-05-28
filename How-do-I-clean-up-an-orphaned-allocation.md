@@ -1,4 +1,3 @@
-
 Occasionally a system crash or other outage during a build will result in an 'orphaned' disk allocation. For example as in the following warning and error message:
 ```
 2014-04-01 22:06:58+0000 precise6: WARNING: Instance output directory (/opt/gms/0HDDD95/fs/0HDDD95/info/model_data/77ae30e13e154ddb918b8903fb02ff8d/build82d5d5f86c754e2f9109f925aac29d5b/variants/sv/squaredancer-0.1-d41d8cd98f00b204e9800998ecf8427e/tigra-validation-v1-d41d8cd98f00b204e9800998ecf8427e) already exists!
@@ -31,8 +30,3 @@ An alternative to the above method is to use the following tool:
 ```
 genome model admin fix-orhpaned-allocations-for-dv2-results --help
 ```
-
-
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
