@@ -13,7 +13,3 @@ The following repositories are needed for the standalone GMS (sGMS) of The Genom
 - openlava (http://github.com/openlava/openlava.git) - This project is entirely external to TGI and we get it directly from github.  We are currently cloning the branch '2.0-release'
 
 All of these git repos are obtained during installation of the sGMS.  See make target 'done-host/git-checkouts' in the gms Makefile for details (https://github.com/genome/gms/blob/ubuntu-12.04/Makefile).
-
----------
-| [[Home]] | [[Install]] | [[Documentation]] | [[Tutorials]] | [[FAQ]] |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
