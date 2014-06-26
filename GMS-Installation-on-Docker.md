@@ -8,21 +8,21 @@ The GMS can be installed on a Docker image, the steps to install GMS on a docker
   ```
 
 3. Login to the Docker image,
-```bash
-sudo docker run --privileged -i -t gatoravi/sgms_jdoe /bin/bash
-```
+  ```bash
+  sudo docker run --privileged -i -t gatoravi/sgms_jdoe /bin/bash
+  ```
 
 4. Switch user to 'jdoe' (a temporary user created by us) on the Docker image(pw is genomes1),
-```bash
-sudo -i -u jdoe
-```
+  ```bash
+  sudo -i -u jdoe
+  ```
 
 5. Clone the GMS repo
-```bash
-git clone https://github.com/genome/gms -b docker-test
-```
+  ```bash
+  git clone https://github.com/genome/gms -b docker-test
+  ```
 
 6. Install the GMS
-```bash
-cd gms; make dockerinit; make
-```
+  ```bash
+  cd gms; make dockerinit; make
+  ```
