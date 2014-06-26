@@ -1,6 +1,6 @@
 The GMS can be installed on a Docker image, the steps to install GMS on a docker-image are described below,
  
-1. Install Docker. Refer [here](http://docs.docker.io/en/latest/installation/ubuntulinux/) for details about the installation. Docker works best on Linux on a recent kernel. Installing on a Mac is a bit of a hack.
+1.  Install Docker. Refer [here](http://docs.docker.io/en/latest/installation/ubuntulinux/) for details about the installation. Docker works best on Linux on a recent kernel. Installing on a Mac is a bit of a hack.
 
 2. Pull the Docker image to install the GMS from the Docker-cloud.
 ```bash
