@@ -117,7 +117,7 @@ This can be handled by a standard Unix administrator.  Make the data you intend 
 The `gms` repository is just the installer.  Most pipeline code is in `genome/gms-core`, with thousands of modules and over a million lines of source.  The low level workflow infrastructure is in `genome/tgi-workflow`.  The component layer and ORM are in `genome/UR`.  The web interface is in `genome/genome_rails_prod`.  Other applications are packaged under `genome`, or `genome-vendor`
 
 #### Has the GMS been tested on hardware outside WashU?
-Yes, we have tested the installation of the GMS on Docker images and on OpenStack, this is still work in progress, documentation about these can be found [here.](https://github.com/genome/gms/wiki/GMS-Installation-on-Docker)
+Yes, we have tested the installation of the GMS on different platforms such as Docker images and on OpenStack which are portable, this is still work in progress, documentation about these can be found [here.](https://github.com/genome/gms/wiki/GMS-Installation-on-Docker)
 
 #### I found something that I think could be done better.  What should I do?
 Fork us on github, and send us a pull request.  We would love your input.
