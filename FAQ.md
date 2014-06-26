@@ -27,7 +27,7 @@
 * [Why don't you use Hadoop/HDFS?](#why-dont-you-use-hadoophdfs)
 * [What is the best way to share data between GMS systems?](#what-is-the-best-way-to-share-data-between-gms-systems)
 * [How is the code organized at a high level?](#how-is-the-code-organized-at-a-high-level)
-* [Has the GMS been tested on hardware outside WashU ?](#has-the-gms-been-tested-on-hardware-outside-WashU )
+* [Has the GMS been tested on hardware outside WashU?](#has-the-gms-been-tested-on-hardware-outside-WashU )
 * [I found something that I think could be done better. What should I do?](#i-found-something-that-i-think-could-be-done-better--what-should-i-do)
 * [I would like to collaborate with the Genome Institute on a cancer genome analysis](#i-would-like-to-collaborate-with-the-genome-institute-on-a-cancer-genome-analysis)
 * [How was this work funded?](#how-was-this-work-funded)
