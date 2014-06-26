@@ -10,7 +10,7 @@ sudo docker pull gatoravi/sgms_jdoe
 ```bash
 sudo docker run --privileged -i -t gatoravi/sgms_jdoe /bin/bash
 ```
-4. Switch user to jdoe(a temporary user created by us) on the Docker image(pw is genomes1),
+4. Switch user to 'jdoe' (a temporary user created by us) on the Docker image(pw is genomes1),
 ```bash
 sudo -i -u jdoe
 ```
