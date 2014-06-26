@@ -27,6 +27,7 @@
 * [Why don't you use Hadoop/HDFS?](#why-dont-you-use-hadoophdfs)
 * [What is the best way to share data between GMS systems?](#what-is-the-best-way-to-share-data-between-gms-systems)
 * [How is the code organized at a high level?](#how-is-the-code-organized-at-a-high-level)
+* [Has the GMS been tested on hardware outside WashU ?](#gms-on-external-platforms)
 * [I found something that I think could be done better. What should I do?](#i-found-something-that-i-think-could-be-done-better--what-should-i-do)
 * [I would like to collaborate with the Genome Institute on a cancer genome analysis](#i-would-like-to-collaborate-with-the-genome-institute-on-a-cancer-genome-analysis)
 * [How was this work funded?](#how-was-this-work-funded)
@@ -114,6 +115,9 @@ This can be handled by a standard Unix administrator.  Make the data you intend 
 
 #### How is the code organized at a high level?
 The `gms` repository is just the installer.  Most pipeline code is in `genome/gms-core`, with thousands of modules and over a million lines of source.  The low level workflow infrastructure is in `genome/tgi-workflow`.  The component layer and ORM are in `genome/UR`.  The web interface is in `genome/genome_rails_prod`.  Other applications are packaged under `genome`, or `genome-vendor`
+
+#### Has the GMS been tested on hardware outside WashU ?
+Yes, we have tested the installation of the GMS on Docker images and on OpenStack, this is still work in progress, documentation about these can be found here []
 
 #### I found something that I think could be done better.  What should I do?
 Fork us on github, and send us a pull request.  We would love your input.
