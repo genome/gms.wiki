@@ -26,4 +26,4 @@ The GMS can be installed on a Docker image, the steps to install GMS on a docker
   ```bash
   cd gms; make dockerinit; make
   ```
-  Note - You might have to run a `sudo apt-get update` if you get a warning that your repos are out of date.
+  Note - You might have to run a `sudo apt-get update` during the install if you get a warning that your repos are out of date.
