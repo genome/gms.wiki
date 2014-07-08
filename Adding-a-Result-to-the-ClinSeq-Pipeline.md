@@ -10,7 +10,7 @@ In the ClinSeq Pipeline, _resolve_workflow_for_build() is defined in the the Gen
 * a new input link to connect the appropriate ClinSeq input to the operation
 * a new output link to connect the result of the operation to the output of the model
 
-This code diff shows how the _resolve_workflow_for_build() method was modified to incorporate the results of the Genome::Model::ClinSeq::Command::DumpIgvXml Command Class into the ClinSeq pipeline.  This code diff shows three calls to a code reference named $add_link, which is used to link the Command Class into the pipeline's workflow. Below the diff, a diagram shows a conceptual representation of how the Command Class is related to the inputs and outputs of the ClinSeq pipeline after the calls to the $add_link code reference.
+This code diff shows how the _resolve_workflow_for_build() method was modified to incorporate the results of the Genome::Model::ClinSeq::Command::DumpIgvXml Command Class into the ClinSeq pipeline.  This code diff shows three calls to a code reference named $add_link, which is used to link the Command Class into the pipeline's workflow.
 
 __Adding a New Output Result to the ClinSeq Model__
 ```diff
