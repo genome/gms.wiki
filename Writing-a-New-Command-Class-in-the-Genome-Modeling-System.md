@@ -1,10 +1,10 @@
 The Genome Modeling System (GMS) uses Command Classes as a common abstraction for performing basic manipulations on biological information stored on the file system.  Any class in the GMS which extends the Command::V2 class is a Command Class.  Command Classes may be designed to perform any arbitrary task, however they usually do not read from or write to the GMS database.
 
-Command Classes may either be invoked by an end-user from the command line, or they may be invoked programmatically from a pipeline running an automated workflow.  When a developer creates a new Command Class to implement a new bioinformatics tool, that new tool is automatically accessible from the command line and usable from within GMS workflows.  While this guide covers how to create new Command Classes, it does not cover how to invoke a Command Class from a pipeline.  For more information about how pipelines call commands, please see the "Adding a Result to the ClinSeq Pipeline" guide.
+Command Classes may either be invoked by an end-user from the command line, or they may be invoked programmatically from a pipeline running an automated workflow.  When a developer creates a new Command Class to implement a new bioinformatics tool, that new tool is automatically accessible from the command line and usable from within GMS workflows.  While this guide covers how to create new Command Classes, it does not cover how to invoke a Command Class from a pipeline.  For more information about how pipelines call commands, please see the "[[Adding a Result to the ClinSeq Pipeline | Adding-a-Result-to-the-ClinSeq-Pipeline]]" guide.
 
 To write a new Command Class, you must create a new Perl module file in the GMS source tree.  In the new file, you a must define a new class whose name corresponds to the name of the file and inherits from the Command::V2 class.  Finally, a subroutine named "execute" must be defined.  Optionally, you may choose to write an automated test when creating a new Command Class.  Writing tests is a best practice when developing any software, so it is recommend that every new Command Class has a test as well.
 
-These instructions assume you already have cloned the gms-core Git repo and are comfortable working with Git and Perl.
+These instructions assume you already have cloned the [gms-core](http://github.com/genome/gms-core) |  Git repo and are comfortable working with Git and Perl.
 
 ## Creating a New Perl Module File
 
