@@ -6,7 +6,6 @@
 [[Images/aws_tutorial/5.png]]
 [[Images/aws_tutorial/6.png]]
 [[Images/aws_tutorial/7.png]]
-[[Images/aws_tutorial/8.png]]
 [[Images/aws_tutorial/9.png]]
 [[Images/aws_tutorial/10.png]]
 [[Images/aws_tutorial/11.png]]
