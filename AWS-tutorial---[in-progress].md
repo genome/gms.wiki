@@ -1,4 +1,4 @@
-[[Images/aws_tutorial/0.png|frame|height=500px|width=800px]]
+[[Images/aws_tutorial/0.png|frame]]
 [[Images/aws_tutorial/1.png]]
 [[Images/aws_tutorial/2.png]]
 [[Images/aws_tutorial/3.png]]
