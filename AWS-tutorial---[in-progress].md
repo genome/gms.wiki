@@ -1,5 +1,12 @@
+This tutorial will walk you through the install of the Genome Modelling System(GMS) on a Community Amazon Machine Image(AMI) of Ubuntu 12.04.
+
+First, open up the AWS website.
 [[Images/aws_tutorial/0.png]]
+
+Login to the AWS console by clicking on the yellow button that says "Sign in to the AWS console"
 [[Images/aws_tutorial/1.png]]
+
+
 [[Images/aws_tutorial/2.png]]
 [[Images/aws_tutorial/3.png]]
 [[Images/aws_tutorial/4.png]]
