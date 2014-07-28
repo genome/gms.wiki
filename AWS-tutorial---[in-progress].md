@@ -79,7 +79,7 @@ Make this mount persistant by replacing the existing /dev/xvdb entry in '/etc/fs
 ```
 [[Images/aws_tutorial/23.png]]
 
-Update debian repos: 
+Update debian repos by running,
 ```
 sudo apt-get update
 ```
