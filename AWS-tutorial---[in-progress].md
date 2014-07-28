@@ -18,7 +18,7 @@ This brings you to a screen where you can choose the AMI you like. Click the "Co
 This brings you to the Community AMI screen.
 [[Images/aws_tutorial/5.png]]
 
-Find the following AMI in the 'Community AMIs': ubuntu/images/hvm-ssd/ubuntu-precise-12.04-amd64-server-20140606 aka "ami-3daad70d" and hit search.
+Find the following AMI in the 'Community AMIs': "ubuntu/images/hvm-ssd/ubuntu-precise-12.04-amd64-server-20140606" aka "ami-3daad70d" and hit search.
 [[Images/aws_tutorial/6.png]]
 
 This should pull up the right AMI, click the AMI.
