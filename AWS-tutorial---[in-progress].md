@@ -71,7 +71,7 @@ Run `df -h` to see the disk usage, by default the ~80 GB we requested is allocat
 
 setup opt where all data will go: 
 ```
-sudo umount /mnt; cd /; sudo mkdir opt; sudo mount /dev/xvdb /opt;
+sudo umount /mnt; cd /; sudo mount /dev/xvdb /opt;
 ```
 Make this mount persistant by replacing the existing /dev/xvdb entry in '/etc/fstab' with: 
 ```
