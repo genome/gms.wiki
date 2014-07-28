@@ -97,7 +97,7 @@ sudo apt-get install git ssh make
 ```
 [[Images/aws_tutorial/27.png]]
 
-Hit 'Y'
+Hit 'Y' to continue.
 [[Images/aws_tutorial/28.png]]
 
 Wait for it to install.
