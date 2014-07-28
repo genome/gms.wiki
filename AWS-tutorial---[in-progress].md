@@ -23,7 +23,7 @@ Find the following AMI in the 'Community AMIs': ubuntu/images/hvm-ssd/ubuntu-pre
 
 This should pull up the right AMI, click the AMI.
 [[Images/aws_tutorial/7.png]]
-
+[[Images/aws_tutorial/8.png]]
 [[Images/aws_tutorial/9.png]]
 [[Images/aws_tutorial/10.png]]
 [[Images/aws_tutorial/11.png]]
