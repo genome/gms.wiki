@@ -1,5 +1,5 @@
 [[Images/aws_tutorial/0.png|frame|height=700px]]
-[[Images/aws_tutorial/1.png]]
+[test](https://raw2.github.com/wiki/genome/gms/Images/aws_tutorial/1.png)
 [[Images/aws_tutorial/2.png]]
 [[Images/aws_tutorial/3.png]]
 [[Images/aws_tutorial/4.png]]
