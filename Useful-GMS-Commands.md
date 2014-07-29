@@ -507,9 +507,14 @@ genome model rna-seq list --filter name='hcc1395-normal-rnaseq' --show last_succ
 
 Use a generic lister to get resulting alignment BAMs for any model with alignments:
 ```bash
-#obtain result bam files (aligned data) via a merged_alignment_result (software result) object
+#obtain result bam files (aligned data) via a merged_alignment_result (software result) object and starting with a reference-alignment model
 genome model list --filter name='hcc1395-normal-refalign-wgs' --show id,name,last_complete_build.merged_alignment_result.bam_path
+#obtain result bam files (aligned data) via a merged_alignment_result (software result) object and starting with an rna-seq model
 genome model list --filter name='hcc1395-normal-rnaseq' --show id,name,last_complete_build.merged_alignment_result.bam_path
+#obtain result bam files (aligned data) via a merged_alignment_result (software result) object and starting with a somatic-variation model
+genome model list --filter name='hcc1395-somatic-wgs' --show id,name,tumor_model.last_complete_build.merged_alignment_result.bam_path
+#obtain result bam files (aligned data) via a merged_alignment_result (software result) object and starting with a clin-seq model
+genome model list --filter name='hcc1395-clinseq' --show id,name,wgs_model.tumor_model.last_complete_build.merged_alignment_result.bam_path
 ```
 
 Show the top-level path to all results for the last succeeded build of each model type.  Again note that we must access data directories via a specific build ... in this case the last succeeded build:
