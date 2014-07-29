@@ -485,23 +485,29 @@ genome model clin-seq advise --individual "common_name = 'TST1'" --samples='id i
 
 Find the input BAMs used for a reference-alignment model and then the resulting, merged, de-duplicated alignment BAM produced by BWA.  Note how we must access the alignment result via the 'last succeeded build' of the model:
 ```bash
+#obtain input bam files (unaligned data) via an instrument-data object
 genome model instrument-data list --model='hcc1395-normal-refalign-wgs' --show id,full_name,sample_name,bam_path
+#obtain result bam files (aligned data) via a reference-alignment object
 genome model reference-alignment list --filter name='hcc1395-normal-refalign-wgs' --show last_succeeded_build.whole_rmdup_bam_file
 ```
 
 Find the normal and tumor BAMs used as input to a somatic-variation model:
 ```bash
+#obtain normal and tumor bam files (aligned data) via a somatic-variation object
 genome model somatic-variation list --filter name='hcc1395-somatic-wgs' --show last_succeeded_build.normal_bam,last_succeeded_build.tumor_bam
 ```
 
 Find the input BAMs used for an RNA-seq alignment model and then the resulting alignment BAM produced by tophat:
 ```bash
+#obtain input bam files (unaligned data) via an instrument-data object
 genome model instrument-data list --model='hcc1395-normal-rnaseq' --show id,full_name,sample_name,bam_path
+#obtain result bam files (aligned data) via an rna-seq model
 genome model rna-seq list --filter name='hcc1395-normal-rnaseq' --show last_succeeded_build.alignment_result.bam_file
 ```
 
 Use a generic lister to get resulting alignment BAMs for any model with alignments:
 ```bash
+#obtain result bam files (aligned data) via a merged_alignment_result (software result) object
 genome model list --filter name='hcc1395-normal-refalign-wgs' --show id,name,last_complete_build.merged_alignment_result.bam_path
 genome model list --filter name='hcc1395-normal-rnaseq' --show id,name,last_complete_build.merged_alignment_result.bam_path
 ```
