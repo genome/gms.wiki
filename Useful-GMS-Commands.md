@@ -489,6 +489,11 @@ genome model instrument-data list --model='hcc1395-normal-refalign-wgs' --show i
 genome model reference-alignment list --filter name='hcc1395-normal-refalign-wgs' --show last_succeeded_build.whole_rmdup_bam_file
 ```
 
+Find the normal and tumor BAMs used as input to a somatic-variation model:
+```bash
+genome model somatic-variation list --filter name='hcc1395-somatic-wgs' --show last_succeeded_build.normal_bam,last_succeeded_build.tumor_bam
+```
+
 Find the input BAMs used for an RNA-seq alignment model and then the resulting alignment BAM produced by tophat:
 ```bash
 genome model instrument-data list --model='hcc1395-normal-rnaseq' --show id,full_name,sample_name,bam_path
