@@ -92,7 +92,7 @@ Congratulations, you have now successfully installed the GMS !
 
 To get this far you need an EC2 instance with 5 Gb for the OS and an additional 10Gb for the sGMS install (in this example the entire sGMS lives on a separate mount). 
 
-Information on complete sanity-checks and database priming can be found [here.](https://github.com/genome/gms/wiki/Install). 
+Information on complete sanity-checks and database priming can be found [here.](https://github.com/genome/gms/wiki/Install) 
 
 'cd' into the source directory 
 ```
