@@ -18,11 +18,11 @@ This brings you to a screen where you can choose the AMI you like. Click the "Co
 This brings you to the Community AMI screen.
 [[Images/aws_tutorial/5.png]]
 
-Find the following AMI in the 'Community AMIs': "ubuntu/images/hvm-ssd/ubuntu-precise-12.04-amd64-server-20140606" aka "ami-3daad70d" and hit search.
-[[Images/aws_tutorial/6.png]]
+Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V1" or "ami-e9ee95d9" and hit search.
+[[Images/aws_tutorial/a6.png]]
 
 This should pull up the right AMI, click the AMI.
-[[Images/aws_tutorial/7.png]]
+[[Images/aws_tutorial/a7.png]]
 
 The next step is to choose an instance type that meets our resource needs. For the installation of the GMS choose EC2 instance type: m3.2xlarge (8 cpus, 30 Gb ram, 80 Gb ssd storage)
 
@@ -39,7 +39,7 @@ Create a new security group.
 [[Images/aws_tutorial/12.png]]
 
 Review the details of the instance to be launched.
-[[Images/aws_tutorial/13.png]]
+[[Images/aws_tutorial/a13.png]]
 
 If it is your first time creating this instance create a new 'key pair' in the AWS console. Save the 'private key file' somewhere handy with some name: e.g. sgms-key.pem. If you've created this instance before you can use an existing key for authentication and hit launch instance.
 [[Images/aws_tutorial/15.png]]
@@ -50,7 +50,7 @@ This pulls up the status of the launching instance.
 Once the instance has been successfully launched the instance state changes to 'running'. The public IP address of the instance is also shown on this screen.
 [[Images/aws_tutorial/17.png]]
 
-Now we are all set to login to the instance using the terminal. To login you will need the security key and the ip address. Login looks something like
+Now we are all set to login to the instance using the terminal with the SSH key file(You must have also received the password for the user account via email). To login you will need the security key and the ip address. Login looks something like
 ```
 ssh -i sgms-key.pem  ubuntu@54.18.75.65
 ```
@@ -59,55 +59,6 @@ If you see an error and fail to login, most likely you forgot the `ubuntu@` part
 
 You are now logged in to the AMI instance.
 [[Images/aws_tutorial/20.png]]
-
-Set a password for the ubuntu user by: 
-```
-sudo passwd ubuntu
-```
-[[Images/aws_tutorial/21.png]]
-
-Run `df -h` to see the disk usage, by default the ~80 GB we requested is allocated on /dev/xvdb
-[[Images/aws_tutorial/22.png]]
-
-setup opt where all data will go: 
-```
-sudo umount /mnt; cd /; sudo mount /dev/xvdb /opt;
-```
-Make this mount persistant by replacing the existing /dev/xvdb entry in '/etc/fstab' with: 
-```
-/dev/xvdb /opt  auto  defaults,nobootwait,comment=cloudconfig 0 2
-```
-[[Images/aws_tutorial/23.png]]
-
-Update debian repos by running,
-```
-sudo apt-get update
-```
-[[Images/aws_tutorial/24.png]]
-
-Wait for update to complete.
-[[Images/aws_tutorial/25.png]]
-
-
-[[Images/aws_tutorial/26.png]]
-
-Install git, ssh, make: 
-```
-sudo apt-get install git ssh make
-```
-[[Images/aws_tutorial/27.png]]
-
-Hit 'Y' to continue.
-[[Images/aws_tutorial/28.png]]
-
-Wait for it to install.
-[[Images/aws_tutorial/30.png]]
-
-Set ownership of the working space: 
-```
-sudo chown -R ubuntu:ubuntu /opt
-```
-[[Images/aws_tutorial/31.png]]
 
 Move to local storage mount: 
 ```
@@ -128,7 +79,7 @@ make
 ```
 [[Images/aws_tutorial/34.png]]
 
-Enter the password that you just set for this user.
+Enter the password that you received for this user.
 [[Images/aws_tutorial/35.png]]
 
 Wait for the install to complete, it takes ~1 hour with good network speeds(~10 Mbps).
@@ -136,6 +87,8 @@ Wait for the install to complete, it takes ~1 hour with good network speeds(~10 
 
 Logout and log back in once the install is complete. 
 [[Images/aws_tutorial/37.png]]
+
+Congratulations, you have now successfully installed the GMS !
 
 To get this far you need an EC2 instance with 5 Gb for the OS and an additional 10Gb for the sGMS install (in this example the entire sGMS lives on a separate mount). Complete sanity checks and database priming at: https://github.com/genome/gms/wiki/Install . 
 
