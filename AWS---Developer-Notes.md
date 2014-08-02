@@ -18,12 +18,12 @@ cd /opt; mkdir src; cd src
 sudo chown -R ubuntu:ubuntu /opt
 ```
 
-To run these only when an instance is created we make this into a bash script say sgms_preinstall.sh. This script needs to be made an executable(by running `chmod +x`). We then copy this script over to `/var/lib/cloud/scripts/per-instance/sgms_preinstall.sh` Note the location here `per-instance`, there are other folders in the same location such as `per-boot` etc which can be used for other purposes. Hopefully this gives an example of how CloudInit can be used to make configuration of the system easier prior to installation.
+To run these only when an instance is created we make this into a bash script say sgms_preinstall.sh. This script needs to be made an executable(by running `chmod +x`). We then copy this script over to `/var/lib/cloud/scripts/per-instance/sgms_preinstall.sh` Note the location here `per-instance`, there are other folders in the same location such as `per-boot` etc which can be used for other purposes. Hopefully this gives an example of how CloudInit can be used to automate the configuration of the system prior to installation.
 
 [[Images/aws_tutorial/b4.png]]
 [[Images/aws_tutorial/b6.png]]
 
-Finally, save a new AMI by right clicking the instance and clicking on "Save Image". 
+Finally, save the instance as a new AMI by right clicking the instance and clicking on "Save Image". 
 [[Images/aws_tutorial/b8.png]]
 [[Images/aws_tutorial/b11.png]]
 
