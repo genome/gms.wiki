@@ -38,7 +38,7 @@ Create necessary tags for the instance, this helps track usage metrics later.
 Create a new security group.
 [[Images/aws_tutorial/12.png]]
 
-Review the details of the instance to be launched.
+Review the details of the instance to be launched and hit 'Launch' once you are ready.
 [[Images/aws_tutorial/a13.png]]
 
 If it is your first time creating this instance create a new 'key pair' in the AWS console. Save the 'private key file' somewhere handy with some name: e.g. sgms-key.pem. If you've created this instance before you can use an existing key for authentication and hit launch instance.
