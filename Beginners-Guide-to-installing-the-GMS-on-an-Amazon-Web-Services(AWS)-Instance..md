@@ -47,8 +47,8 @@ If it is your first time creating this instance create a new 'key pair' in the A
 This pulls up the status of the launching instance.
 [[Images/aws_tutorial/16.png]]
 
-Once the instance has been successfully launched the instance state changes to 'running'. The public IP address of the instance is also shown on this screen.
-[[Images/aws_tutorial/17.png]]
+Once the instance has been successfully launched the 'Instance State' changes to 'running'. The public IP address of the instance is also shown on this screen.
+[[Images/aws_tutorial/a17.png]]
 
 Now we are all set to login to the instance using the terminal with the SSH key file(You must have also received the password for the user account via email). To login you will need the security key and the ip address. Login looks something like
 ```
@@ -99,7 +99,7 @@ cd /opt/src/gms
 [[Images/aws_tutorial/38.png]]
 
 
-Now prime the system with basic database entries, reference sequences, test data, etc.  To do this you will need at least XXGb of storage on the EC2 instance.
+Now prime the system with basic database entries, reference sequences, test data, etc.  To do this you will need at least 80 GB of storage on the EC2 instance.
 
 ```
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=rsync --low_resources --memory=32gb
