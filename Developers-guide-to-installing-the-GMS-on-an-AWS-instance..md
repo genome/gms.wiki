@@ -78,6 +78,7 @@ Make this mount persistant by replacing the existing /dev/xvdb entry in '/etc/fs
 /dev/xvdb /opt  auto  defaults,nobootwait,comment=cloudconfig 0 2
 ```
 [[Images/aws_tutorial/23.png]]
+[[Images/aws_tutorial/25.png]]
 
 Update debian repos by running,
 ```
@@ -86,7 +87,6 @@ sudo apt-get update
 [[Images/aws_tutorial/24.png]]
 
 Wait for update to complete.
-[[Images/aws_tutorial/25.png]]
 
 
 [[Images/aws_tutorial/26.png]]
