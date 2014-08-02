@@ -41,7 +41,7 @@ Click "Next" to create a new security group. The default settings will be suffic
 Review the details of the instance to be launched and hit 'Launch' once you are ready.
 [[Images/aws_tutorial/a13.png]]
 
-If it is your first time creating this instance create a new 'key pair' in the AWS console. Save the 'private key file' somewhere handy with some name: e.g. sgms-key.pem. If you've created this instance before you can use an existing key for authentication and hit launch instance.
+If it is your first time creating this instance then select 'create a new key pair' in the AWS console and give it a name (e.g., sgms-key). Save this 'private key file' somewhere handy/safe with an appropriate file name: e.g. sgms-key.pem. If you've created this instance before you can use an existing key for authentication and hit launch instance.
 [[Images/aws_tutorial/15.png]]
 
 This pulls up the status of the launching instance.
