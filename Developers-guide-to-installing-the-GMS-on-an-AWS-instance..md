@@ -54,6 +54,7 @@ Now we are all set to login to the instance using the terminal. To login you wil
 ```
 ssh -i sgms-key.pem  ubuntu@54.18.75.65
 ```
+[[Images/aws_tutorial/18.png]]
 If you see an error and fail to login, most likely you forgot the `ubuntu@` part of the login command or failed to change the permission on your key file.
 [[Images/aws_tutorial/19.png]]
 
@@ -67,7 +68,7 @@ sudo passwd ubuntu
 [[Images/aws_tutorial/21.png]]
 
 Run `df -h` to see the disk usage, by default the ~80 GB we requested is allocated on /dev/xvdb
-[[Images/aws_tutorial/22.png]]
+[[Images/aws_tutorial/23.png]]
 
 setup opt where all data will go: 
 ```
@@ -77,14 +78,13 @@ Make this mount persistant by replacing the existing /dev/xvdb entry in '/etc/fs
 ```
 /dev/xvdb /opt  auto  defaults,nobootwait,comment=cloudconfig 0 2
 ```
-[[Images/aws_tutorial/23.png]]
-[[Images/aws_tutorial/25.png]]
+[[Images/aws_tutorial/24.png]]
 
 Update debian repos by running,
 ```
 sudo apt-get update
 ```
-[[Images/aws_tutorial/24.png]]
+[[Images/aws_tutorial/25.png]]
 
 Wait for update to complete.
 
