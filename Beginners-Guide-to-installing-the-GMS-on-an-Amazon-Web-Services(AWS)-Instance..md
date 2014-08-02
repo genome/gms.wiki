@@ -110,4 +110,4 @@ Run the priming script.
 ```
 [[Images/aws_tutorial/39.png]]
 
-Now the system is fully ready to perform your analysis !
+Now the system is fully ready to start your analysis !
