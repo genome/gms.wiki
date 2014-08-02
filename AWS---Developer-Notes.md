@@ -8,7 +8,7 @@ Scroll down to the method 'handle' and change the value "/mnt" in the defmnts va
 [[Images/aws_tutorial/b2.png]]
 
 Before saving an image of this instance, make sure you unmount /mnt and also replace the last line in the "/etc/fstab" file with `/dev/xvdb /opt  auto  defaults,nobootwait,comment=cloudconfig 0 2` to make sure that "mnt" is not mounted on the next instance.
-[[Images/aws_tutorial/25.png]]
+[[Images/aws_tutorial/24.png]]
 
 Cloud-Init provides a convenient way to run scripts each time an instance is made, each time an instance is booted etc. More details can be found on their website [here](http://cloudinit.readthedocs.org/en/latest/)
 
