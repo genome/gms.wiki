@@ -90,7 +90,9 @@ Logout and log back in once the install is complete.
 
 Congratulations, you have now successfully installed the GMS !
 
-To get this far you need an EC2 instance with 5 Gb for the OS and an additional 10Gb for the sGMS install (in this example the entire sGMS lives on a separate mount). Complete sanity checks and database priming at: https://github.com/genome/gms/wiki/Install . 
+To get this far you need an EC2 instance with 5 Gb for the OS and an additional 10Gb for the sGMS install (in this example the entire sGMS lives on a separate mount). 
+
+Information on complete sanity-checks and database priming can be found [here.](https://github.com/genome/gms/wiki/Install). 
 
 'cd' into the source directory 
 ```
@@ -99,7 +101,7 @@ cd /opt/src/gms
 [[Images/aws_tutorial/38.png]]
 
 
-Now prime the system with basic database entries, reference sequences, test data, etc.  To do this you will need at least 80 GB of storage on the EC2 instance.
+Now before we can launch builds and start our analysis we need to prime the system with basic database entries, reference sequences, test data, etc.  To do this you will need at least 80 GB of storage on the EC2 instance.
 
 ```
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=rsync --low_resources --memory=32gb
