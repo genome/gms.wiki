@@ -44,7 +44,7 @@ Review the details of the instance to be launched and hit 'Launch' once you are 
 If it is your first time creating this instance then select 'create a new key pair' in the AWS console and give it a name (e.g., sgms-key). Save this 'private key file' somewhere handy/safe with an appropriate file name: e.g. sgms-key.pem. Once you have created the key pair, or if you've created this instance before, you can select 'choose an existing key pair' for authentication and hit launch instance.
 [[Images/aws_tutorial/15.png]]
 
-This pulls up the status of the launching instance.
+This will show some warnings and launch the instance. Click the 'View Instances' button to see the status of your instance(s).
 [[Images/aws_tutorial/16.png]]
 
 Once the instance has been successfully launched the 'Instance State' changes to 'running'. The public IP address of the instance is also shown on this screen.
