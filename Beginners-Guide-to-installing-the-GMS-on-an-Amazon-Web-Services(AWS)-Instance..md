@@ -35,7 +35,7 @@ Click "Next" to Add Storage. The default options for storage work fine.
 Click "Next" to Create Tags for the instance, this helps track usage metrics later. For example, you might create key-value pairs like: "instance_type"="m3.2xlarge" and "ami_name"="SGMS_INSTALL_V1".
 [[Images/aws_tutorial/11.png]]
 
-Create a new security group.
+Click "Next" to create a new security group. The default settings will be sufficient for demonstration purposes. However, if you plan to import your own data it is STRONGLY recommended that consult with a security professional to set up your instance with appropriate security.
 [[Images/aws_tutorial/12.png]]
 
 Review the details of the instance to be launched and hit 'Launch' once you are ready.
