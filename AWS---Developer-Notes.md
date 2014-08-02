@@ -1,4 +1,4 @@
-## How to make the changes needed for the SGMS install persistent in a community base AMI ?
+## How to make the changes needed for the SGMS install persistent starting from a community AMI ?
 
 One of the important things that needs to be done before the SGMS can be installed is to configure /opt . This is the directory where a lot of the data/code from the installation goes, thus we need to make sure that we have sufficient storage here. To do this, we need to mount the allocated drives(for example: 'xvdb' to /opt). This has to be persistent so that every instance of the AMI has this pre-configured. We decided to do this using the cloudconfig mount settings, to change the cloudconfig settings, we edited the 'cc_mounts.py' file - 
 `sudo vim /usr/lib/python2.7/dist-packages/cloudinit/CloudConfig/cc_mounts.py`
