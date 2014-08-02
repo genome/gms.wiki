@@ -105,3 +105,5 @@ Now prime the system with basic database entries, reference sequences, test data
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=rsync --low_resources --memory=32gb
 ```
 [[Images/aws_tutorial/39.png]]
+
+Now the system is fully ready to perform your analysis !
