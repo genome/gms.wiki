@@ -24,7 +24,7 @@ Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V1" or "ami-e9ee95
 This should pull up the right AMI, click the AMI.
 [[Images/aws_tutorial/a7.png]]
 
-The next step is to choose an instance type that meets our resource needs. For the installation of the GMS choose EC2 instance type: m3.2xlarge (8 cpus, 30 Gb ram, 80 Gb ssd storage)
+The next step is to choose an instance type that meets our resource needs. For the installation of the GMS choose EC2 instance type: m3.2xlarge (8 cpus, 30 Gb ram, 80 Gb sad storage.)
 
 Configure the instance details, the default options are fine.
 [[Images/aws_tutorial/9.png]]
