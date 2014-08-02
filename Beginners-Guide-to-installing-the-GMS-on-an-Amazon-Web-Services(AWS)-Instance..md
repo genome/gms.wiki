@@ -94,6 +94,9 @@ To get this far you need an EC2 instance with 5 Gb for the OS and an additional 
 
 Information on complete sanity-checks and database priming can be found [here.](https://github.com/genome/gms/wiki/Install) 
 
+Now before we can launch builds and start our analysis we need to prime the system with basic database entries, reference sequences, test data, etc.  To do this you will need at least 80 GB of storage on the EC2 instance.
+To do this,
+
 'cd' into the source directory 
 ```
 cd /opt/src/gms
@@ -101,8 +104,7 @@ cd /opt/src/gms
 [[Images/aws_tutorial/38.png]]
 
 
-Now before we can launch builds and start our analysis we need to prime the system with basic database entries, reference sequences, test data, etc.  To do this you will need at least 80 GB of storage on the EC2 instance.
-
+Run the priming script.
 ```
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=rsync --low_resources --memory=32gb
 ```
