@@ -32,7 +32,7 @@ Click "Next" to Configure the Instance Details. The default options are fine.
 Click "Next" to Add Storage. The default options for storage work fine.
 [[Images/aws_tutorial/10.png]]
 
-Click "Next" to Create necessary Tags for the instance, this helps track usage metrics later.
+Click "Next" to Create Tags for the instance, this helps track usage metrics later. For example, you might create key-value pairs like: "instance_type"="m3.2xlarge" and "ami_name"="SGMS_INSTALL_V1".
 [[Images/aws_tutorial/11.png]]
 
 Create a new security group.
