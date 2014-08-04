@@ -50,12 +50,12 @@ This will show some warnings and launch the instance. Click the 'View Instances'
 Once the instance has been successfully launched the 'Instance State' changes to 'running'. The public IP address of the instance is also shown on this screen.
 [[Images/aws_tutorial/a17.png]]
 
-Now we are all set to login to the instance using the terminal with the SSH key file (You must have also received the password for the user account via email). To login you will need the security key and the ip address. Login looks something like the following. You may also need to alter the permissions of the key file.
+Now we are all set to login to the instance using a terminal application. To login you will need the security key and the ip address. Login looks something like the following. You may also need to alter the permissions of the key file.
 ```
 chmod 600 sgms-key.pem
 ssh -i sgms-key.pem  ubuntu@54.18.75.65
 ```
-If you see an error and fail to login, most likely you forgot the `ubuntu@` part of the login command or failed to change the permission on your key file.
+If you see an error and fail to login, most likely you forgot the `ubuntu@` part of the login command or failed to change the permissions on your key file.
 [[Images/aws_tutorial/19.png]]
 
 You are now logged in to the AMI instance.
@@ -80,7 +80,7 @@ make
 ```
 [[Images/aws_tutorial/34.png]]
 
-Enter the password that you received for this user.
+Enter the password for the 'ubuntu' user. By default we have set this password to 'sgms'. If you wish to change this password you can use `passwd ubuntu` and follow the prompts.
 [[Images/aws_tutorial/35.png]]
 
 Wait for the install to complete, it takes ~1 hour with good network speeds(~10 Mbps).
