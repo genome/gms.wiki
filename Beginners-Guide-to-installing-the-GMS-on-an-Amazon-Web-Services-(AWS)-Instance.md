@@ -1,4 +1,4 @@
-This tutorial will walk you through the install of the Genome Modelling System(GMS) on a Community Amazon Machine Image(AMI) of Ubuntu 12.04.
+This tutorial will walk you through an installation of the Genome Modeling System(GMS) on a Community Amazon Machine Image(AMI) of Ubuntu 12.04.
 
 Open up the Amazon [AWS Console](http://aws.amazon.com/console/) website.
 [[Images/aws_tutorial/0.png]]
@@ -18,7 +18,7 @@ This brings you to a screen where you can choose the AMI you like. Click the "Co
 This brings you to the Community AMI screen.
 [[Images/aws_tutorial/5.png]]
 
-Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V1" or "ami-e9ee95d9" and hit search.
+Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V1" or "ami-e9ee95d9" and hit search. Note that due to a bug in AWS, to find this Community AMI you may need to set your region to "US West (Oregon)" aka "us-west-2".
 [[Images/aws_tutorial/a6.png]]
 
 This should pull up the right AMI, click the AMI.
