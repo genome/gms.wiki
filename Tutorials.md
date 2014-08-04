@@ -1,5 +1,5 @@
 ###Walkthroughs
-[[Quick Tour in a Pre-configured Virtual Machine | Quick-VM-Tour]]
+[[Quick Tour in a Pre-configured Virtual Machine | Quick-VM-Tour]]  
 [[Beginner's Guide to Installation | Beginner's-Guide-to-Installation]]  
 [[Beginner's Guide to Installing the GMS on an Amazon AWS Instance | Beginners-Guide-to-Installing-the-GMS-on-an-Amazon-Web-Services-(AWS)-Instance]]<br>
 [[Beginner's Guide to Data Import | Beginner's-Guide-to-Data-Import]]  
