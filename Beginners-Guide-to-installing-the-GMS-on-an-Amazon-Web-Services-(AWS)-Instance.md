@@ -86,7 +86,10 @@ Enter the password for the 'ubuntu' user. By default we have set this password t
 Wait for the install to complete, it takes ~1 hour with good network speeds(~10 Mbps).
 [[Images/aws_tutorial/36.png]]
 
-Logout and log back in once the install is complete. 
+Logout and log back in once the install is complete. This can be done by issuing a `sudo reboot` at command-line or by selecting 'action->reboot' from the AWS Management Console. In a couple minutes you should be able to log back in as above (remembering to use your own IP address).
+```
+ssh -i sgms-key.pem  ubuntu@54.18.75.65
+```
 [[Images/aws_tutorial/37.png]]
 
 Congratulations, you have now successfully installed the GMS !
