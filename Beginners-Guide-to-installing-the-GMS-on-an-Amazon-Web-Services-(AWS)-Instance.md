@@ -114,4 +114,4 @@ Run the priming script.
 ```
 [[Images/aws_tutorial/39.png]]
 
-Now the system is fully ready to start your analysis !
+Now the system is fully ready to start your analysis! You may proceed to [Beginner's Guide to the Demonstration Analysis](https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis)
