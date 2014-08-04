@@ -17,7 +17,8 @@
 [[How do I clean up an orphaned allocation? | How-do-I-clean-up-an-orphaned-allocation]]<br>
 
 ### For GMS developers
-[[Developers guide to installing the GMS on an AWS instance | Developers-guide-to-installing-the-GMS-on-an-AWS-instance]]<br>
+[[Developer's guide to installing the GMS on an AWS instance | Developers-guide-to-installing-the-GMS-on-an-AWS-instance]]<br>
+[[AWS Developer Notes | AWS---Developer-Notes]]
 [[General documentation for GMS developers in the 'genome' group | https://github.com/genome/docs/wiki]]<br>
 [[How software gets installed in the sGMS | How-software-gets-installed-in-the-standalone-GMS]]<br>
 [[Succesful software configurations | Software-configurations-from-successful-runs-of-the-sGMS]]<br>
