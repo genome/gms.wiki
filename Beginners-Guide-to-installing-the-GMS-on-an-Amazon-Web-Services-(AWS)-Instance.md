@@ -80,7 +80,7 @@ make
 ```
 [[Images/aws_tutorial/34.png]]
 
-Enter the password for the 'ubuntu' user. By default we have set this password to 'sgms'. If you wish to change this password you can use the `passwd` command and follow the prompts.
+Enter the password for the 'ubuntu' user. By default we have set this password to 'sgms'. If you wish to change this password you can use the `passwd` command and follow the prompts. CHANGING YOUR PASSWORD IS STRONGLY RECOMMENDED.
 [[Images/aws_tutorial/35.png]]
 
 Wait for the install to complete, it takes ~1 hour with good network speeds(~10 Mbps).
