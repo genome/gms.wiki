@@ -63,7 +63,7 @@ You are now logged in to the AMI instance.
 
 Move to local storage mount: 
 ```
-cd /opt; mkdir src; cd src
+cd /opt/src
 ```
 [[Images/aws_tutorial/32.png]]
 
