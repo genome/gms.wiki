@@ -61,6 +61,11 @@ If you see an error and fail to login, most likely you forgot the `ubuntu@` part
 You are now logged in to the AMI instance.
 [[Images/aws_tutorial/20.png]]
 
+First update the apt-sources as this AMI might have outdated apt-sources:
+``` 
+sudo apt-get update
+```
+
 Move to local storage mount: 
 ```
 cd /opt/src
