@@ -65,6 +65,7 @@ First update the apt-sources as this AMI might have outdated apt-sources:
 ``` 
 sudo apt-get update
 ```
+[[Images/aws_tutorial/c1.png]]
 
 Move to local storage mount: 
 ```
