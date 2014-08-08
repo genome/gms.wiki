@@ -19,6 +19,7 @@
 ### For GMS developers
 [[Developer's guide to installing the GMS on an AWS instance | Developers-guide-to-installing-the-GMS-on-an-AWS-instance]]<br>
 [[AWS Developer Notes | AWS---Developer-Notes]]<br>
+[[Developer's guide to installing the GMS on an OpenStack instance | Developers-guide-to-installing-the-GMS-on-an-OpenStack-instance]]<br>
 [[General documentation for GMS developers in the 'genome' group | https://github.com/genome/docs/wiki]]<br>
 [[How software gets installed in the sGMS | How-software-gets-installed-in-the-standalone-GMS]]<br>
 [[Succesful software configurations | Software-configurations-from-successful-runs-of-the-sGMS]]<br>
