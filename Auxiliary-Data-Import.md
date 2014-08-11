@@ -39,4 +39,15 @@ $ genome model define imported-reference-sequence
 
 ## Importing a New Version of dbSNP
 
+```sh
+$ genome model imported-variation-list import-dbsnp-build
+  --vcf-file-url ftp://ftp.ncbi.nih.gov/snp/organisms/human_9606_b141_GRCh37p13/VCF/00-All.vcf.gz
+  --version 141
+  --reference-sequence-build 106942997
+  --flat-file-pattern ds_flat_chX.flat.gz
+  --contig-names-translation-file /reference/scaffold_names
+  --from-names-column 2
+  --to-names-column 3
+```
+
 ## Importing a New Version of Ensembl
