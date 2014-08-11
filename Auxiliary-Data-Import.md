@@ -8,8 +8,8 @@ A new human reference genome can be imported by defining a new imported-referenc
 Below is an example of downloading and importing GRCh37-lite.  The `URI` shell variable is used in this example is used for the sake of brevity.  The processing-profile-id and species-name refer to processing profile and taxon that were imported into GMS during system priming.
 
 ```sh
-$ URI='ftp://ftp.ncbi.nih.gov/genbank/genomes/Eukaryotes/vertebrates_mammals/'\
-'Homo_sapiens/GRCh37/special_requests/GRCh37-lite.fa.gz'
+$ URI='ftp://ftp.ncbi.nih.gov/genbank/genomes/Eukaryotes/'\
+'vertebrates_mammals/Homo_sapiens/GRCh37/special_requests/GRCh37-lite.fa.gz'
 $ wget $URI
 $ gunzip GRCh37-list.fa.gz
 $ genome model define imported-reference-sequence             \
