@@ -1,23 +1,20 @@
+These instructions provide examples of importing certain auxiliary annotation data used the GMS, such as reference genomes, feature sets, and transcript annotations.
+
+These instructions assume that you have followed the installation instructions up to and including the [prime-system.pl](https://github.com/genome/gms/wiki/Install#usage) command.  If do not require the demonstration dataset, it is possible to prime the system without downloading the demonstration data by using the `--data=none` option to `prime-system.pl`.
+
 ## Importing a New Human Reference Genome
+A new human reference genome can be imported by defining a new imported-reference-sequence model.  Defining the model also starts a build of that model.
+
+Below is an example of downloading and importing GRCh37-lite.  The `URI` shell variable is used in this example is used for the sake of brevity.  The processing-profile-id and species-name refer to processing profile and taxon that were imported into GMS during system priming.
 
 ```sh
-$ URI='ftp://ftp.ncbi.nih.gov/genbank/genomes/Eukaryotes/vertebrates_mammals/Homo_sapiens/GRCh37/special_requests/GRCh37-lite.fa.gz'
-
-$ genome taxon create                                         \
-  --domain=Eukaryota                                          \
-  --name=human                                                \
-  --ncbi-taxon-id=9606                                        \
-  --species-latin-name='Homo sapiens'
-
-$ genome processing-profile create imported-reference-sequence --name=chromosome-fastas
-
+$ URI='ftp://ftp.ncbi.nih.gov/genbank/genomes/Eukaryotes/vertebrates_mammals/'\
+'Homo_sapiens/GRCh37/special_requests/GRCh37-lite.fa.gz'
 $ wget $URI
-
 $ gunzip GRCh37-list.fa.gz
-
 $ genome model define imported-reference-sequence             \
   --fasta-file=$PWD/GRCh37-lite.fa                            \
-  --processing-profile-id=2dc430f34746455b87b3dd179b3a193e    \
+  --processing-profile-id=1990904                             \
   --species-name=human                                        \
   --version=37-lite-test                                      \
   --prefix=GRC                                                \
