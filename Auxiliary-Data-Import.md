@@ -23,14 +23,22 @@ $ genome model define imported-reference-sequence             \
   --sequence-uri=$URI
 ```
 
-## Creating a Modified Reference from a Previously Imported Reference Genome
+## Creating a Modified Reference based on an Existing Reference Genome
 
+An existing reference genome may be used as the basis for a new reference genome which is the combination both the existing reference and new fasta file.  In order to create the modified reference, the build id of the existing reference and the path to the new fasta file are required.
+
+The existing reference genomes may be listed to show the existing reference genomes along with their build IDs:
 ```sh
-$ genome model define imported-reference-sequence
-  --append-to=106942997
-  --fasta-file=/ERCC/ERCC92.fa
-  --use-default-sequence-uri
-  --species-name=human
+$ genome model build list --filter="model.type_name='imported reference sequence'" 
+```
+
+Once the build ID of the existing reference and the path to the new fasta are both known, a new model can be defined.  Defining this model automatically starts a build of this model, so there is no need to separately start a build.
+```sh
+$ genome model define imported-reference-sequence  \
+  --append-to=106942997                            \
+  --fasta-file=/ERCC/ERCC92.fa                     \
+  --use-default-sequence-uri                       \
+  --species-name=human                             \
   --version=37_ERCC
 ```
 
