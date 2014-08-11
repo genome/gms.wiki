@@ -28,6 +28,15 @@ $ genome model define imported-reference-sequence             \
 
 ## Creating a Modified Reference from a Previously Imported Reference Genome
 
+```sh
+$ genome model define imported-reference-sequence
+  --append-to=106942997
+  --fasta-file=/ERCC/ERCC92.fa
+  --use-default-sequence-uri
+  --species-name=human
+  --version=37_ERCC
+```
+
 ## Importing a New Version of dbSNP
 
 ## Importing a New Version of Ensembl
