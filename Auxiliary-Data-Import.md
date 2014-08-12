@@ -54,10 +54,9 @@ A list of variants may be imported into the GMS from outside sources using `geno
 Notice the use of `http://` at the beginning of the vcf file url.  The ftp protocol is not supported.
 
 ```sh
-$ genome model imported-variation-list import-dbsnp-build
-  --vcf-file-url http://ftp.ncbi.nih.gov/snp/organisms/human_9606_b141_GRCh37p13/VCF/00-All.vcf.gz
-  --version 141
-  --reference-sequence-build 106942997
+$ genome model imported-variation-list import-dbsnp-build \
+  --version 141 --reference-sequence-build 106942997      \
+  --vcf-file-url 'http://ftp.ncbi.nih.gov/snp/organisms/human_9606_b141_GRCh37p13/VCF/00-All.vcf.gz'
 ```
 
 Other variants in vcf or bed format may be imported with the `import-variants` sub-command. 
