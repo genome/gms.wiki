@@ -35,10 +35,13 @@ $ genome model build list --filter="model.type_name='imported reference sequence
 ```
 
 Once the build ID of the existing reference and the path to the new fasta are both known, a new model can be defined.  Defining this model automatically starts a build of this model, so there is no need to separately start a build.
+
+The following command is an example of appending the sequences given in a file named `ERCC92.fa` to the GRCh37-lite reference.
+
 ```sh
 $ genome model define imported-reference-sequence  \
   --append-to=106942997                            \
-  --fasta-file=/ERCC/ERCC92.fa                     \
+  --fasta-file=/home/ubuntu/ERCC92.fa              \
   --use-default-sequence-uri                       \
   --species-name=human                             \
   --version=37_ERCC
