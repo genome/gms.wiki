@@ -5,7 +5,9 @@ These instructions assume that you have followed the installation instructions u
 ## Importing a New Human Reference Genome
 A new human reference genome can be imported by defining a new imported-reference-sequence model.  Defining the model also starts a build of that model.
 
-Below is an example of downloading and importing GRCh37-lite.  The `URI` shell variable is used in this example is used for the sake of brevity.  The processing-profile-id and species-name refer to processing profile and taxon that were imported into GMS during system priming.
+Below is an example of downloading and importing GRCh37-lite.  The `URI` shell variable is used in this example is used for the sake of brevity.  The processing-profile-id and species-name refer to processing profile and taxon that were imported into GMS during system priming.  
+
+The GRCh37-lite reference is imported into GMS during `prime-system.pl` and assigned the build ID `106942997`.
 
 ```sh
 $ URI='ftp://ftp.ncbi.nih.gov/genbank/genomes/Eukaryotes/'\
@@ -16,7 +18,7 @@ $ genome model define imported-reference-sequence             \
   --fasta-file=$PWD/GRCh37-lite.fa                            \
   --processing-profile-id=1990904                             \
   --species-name=human                                        \
-  --version=37-lite-test                                      \
+  --version=37-lite                                           \
   --prefix=GRC                                                \
   --assembly-name=GRCh37-lite                                 \
   --build-name=GRCh37-lite-build37                            \
@@ -42,7 +44,9 @@ $ genome model define imported-reference-sequence  \
   --version=37_ERCC
 ```
 
-## Importing a New Version of dbSNP
+## Importing a Variation List
+
+A list of variants may be imported into the GMS from outside sources.  Supported sources include dbSNP 
 
 ```sh
 $ genome model imported-variation-list import-dbsnp-build
