@@ -49,17 +49,17 @@ $ genome model define imported-reference-sequence  \
 
 ## Importing a Variation List
 
-A list of variants may be imported into the GMS from outside sources.  Supported sources include dbSNP 
+A list of variants may be imported into the GMS from outside sources using `genome model imported-variation-list`.  You may import variants directly from dbSNP with the `import-dbsnp-build` sub-command.  To import a variation list, the build id for a reference sequence using the same coordinates as the variation list must be supplied.
+
+Notice the use of `http://` at the beginning of the vcf file url.  The ftp protocol is not supported.
 
 ```sh
 $ genome model imported-variation-list import-dbsnp-build
-  --vcf-file-url ftp://ftp.ncbi.nih.gov/snp/organisms/human_9606_b141_GRCh37p13/VCF/00-All.vcf.gz
+  --vcf-file-url http://ftp.ncbi.nih.gov/snp/organisms/human_9606_b141_GRCh37p13/VCF/00-All.vcf.gz
   --version 141
   --reference-sequence-build 106942997
-  --flat-file-pattern ds_flat_chX.flat.gz
-  --contig-names-translation-file /reference/scaffold_names
-  --from-names-column 2
-  --to-names-column 3
 ```
+
+Other variants in vcf or bed format may be imported with the `import-variants` sub-command. 
 
 ## Importing a New Version of Ensembl
