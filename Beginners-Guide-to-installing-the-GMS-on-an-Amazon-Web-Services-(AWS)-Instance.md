@@ -24,7 +24,7 @@ Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V1" or "ami-e9ee95
 This should pull up the right AMI, click the AMI.
 [[Images/aws_tutorial/a7.png]]
 
-The next step is to choose an instance type that meets our resource needs. For the installation of the GMS choose EC2 instance type: m3.2xlarge (8 cpus, 30 Gb ram, 80 Gb ssd storage.)
+The next step is to choose an instance type that meets our resource needs. For the installation of the GMS choose EC2 instance type: i2.2xlarge (8 cpus, 61 Gb ram, 2x800 Gb ssd storage.)
 
 Click "Next" to Configure the Instance Details. The default options are fine.
 [[Images/aws_tutorial/9.png]]
@@ -32,7 +32,7 @@ Click "Next" to Configure the Instance Details. The default options are fine.
 Click "Next" to Add Storage. The default options for storage work fine.
 [[Images/aws_tutorial/10.png]]
 
-Click "Next" to Create Tags for the instance, this helps track usage metrics later. For example, you might create key-value pairs like: "instance_type"="m3.2xlarge" and "ami_name"="SGMS_INSTALL_V1".
+Click "Next" to Create Tags for the instance, this helps track usage metrics later. For example, you might create key-value pairs like: "instance_type"="i2.2xlarge" and "ami_name"="SGMS_INSTALL_V1".
 [[Images/aws_tutorial/11.png]]
 
 Click "Next" to create a new security group. The default settings will be sufficient for demonstration purposes. However, if you plan to import your own data it is STRONGLY RECOMMENDED that you CONSULT WITH A SECURITY PROFESSIONAL to set up your instance with appropriate security.
