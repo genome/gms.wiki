@@ -65,4 +65,15 @@ A copy of dbSNP vesion 141 for the GRCh37-lite reference is imported into GMS du
 #### import-variants
 Other variants in vcf or bed format may be imported with the `import-variants` sub-command. 
 
+```sh
+$ genome model imported-variation-list import-variants  \
+  --format vcf                                          \
+  --input-path clinvar_20140807.sorted.vcf              \
+  --source dbsnp-clinvar                                \
+  --version 20140807                                    \
+  --description 'dbsnp clinvar 20140807'                \
+  --reference-sequence-build 106942997                  \
+  --variant-type snv
+```
+
 ## Importing a New Version of Ensembl
