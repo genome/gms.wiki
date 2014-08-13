@@ -18,7 +18,7 @@ This brings you to a screen where you can choose the AMI you like. Click the "Co
 This brings you to the Community AMI screen.
 [[Images/aws_tutorial/5.png]]
 
-Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V1" or "ami-e9ee95d9" and hit search. Note that due to a bug in AWS, to find this Community AMI you may need to set your region to "US West (Oregon)" aka "us-west-2".
+Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V3" or "ami-a90b4e99" and hit search. Note that due to a bug in AWS, to find this Community AMI you may need to set your region to "US West (Oregon)" aka "us-west-2".
 [[Images/aws_tutorial/a6.png]]
 
 This should pull up the right AMI, click the AMI.
@@ -61,25 +61,21 @@ If you see an error and fail to login, most likely you forgot the `ubuntu@` part
 You are now logged in to the AMI instance.
 [[Images/aws_tutorial/20.png]]
 
-First update the apt-sources as this AMI might have outdated apt-sources:
-``` 
-sudo apt-get update
-```
-[[Images/aws_tutorial/c1.png]]
-
-Move to local storage mount: 
-```
-cd /opt/src
-```
-[[Images/aws_tutorial/32.png]]
-
-Get sGMS installation repo from github: 
+Get sGMS installation repo from github and change directory into the repo: 
 ```
 git clone https://github.com/genome/gms.git
+cd gms
 ```
 [[Images/aws_tutorial/33.png]]
 
-Run make to start the install of the GMS: 
+Run the AWS pre-install script: 
+```
+bash setup/aws/preinstall.sh
+```
+[[Images/aws_tutorial/a34.png]]
+[[Images/aws_tutorial/b34.png]]
+
+Change directory to `/opt/src/gms' and run make to start the install of the GMS: 
 ```
 cd /opt/src/gms
 make
