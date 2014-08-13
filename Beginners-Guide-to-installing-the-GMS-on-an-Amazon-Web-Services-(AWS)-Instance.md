@@ -25,6 +25,7 @@ This should pull up the right AMI, click the AMI.
 [[Images/aws_tutorial/a7.png]]
 
 The next step is to choose an instance type that meets our resource needs. For the installation of the GMS choose EC2 instance type: i2.2xlarge (8 cpus, 61 Gb ram, 2x800 Gb ssd storage.)
+[[Images/aws_tutorial/8.png]]
 
 Click "Next" to Configure the Instance Details. The default options are fine.
 [[Images/aws_tutorial/9.png]]
