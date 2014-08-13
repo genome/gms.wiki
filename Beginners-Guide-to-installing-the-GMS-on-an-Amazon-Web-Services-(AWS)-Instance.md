@@ -55,7 +55,7 @@ Now we are all set to login to the instance using a terminal application. To log
 chmod 600 sgms-key.pem
 ssh -i sgms-key.pem  ubuntu@54.18.75.65
 ```
-If you see an error and fail to login, most likely you forgot the `ubuntu@` part of the login command or failed to change the permissions on your key file.
+If you see an error and fail to login, most likely you forgot the `ubuntu@` part of the login command, or you failed to change the permissions on your `key file`, or you didn't use the correct `public IP address`.
 [[Images/aws_tutorial/19.png]]
 
 You are now logged in to the AMI instance.
