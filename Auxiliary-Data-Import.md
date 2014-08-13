@@ -68,7 +68,7 @@ Other variants in vcf or bed format may be imported with the `import-variants` s
 ```sh
 $ genome model imported-variation-list import-variants  \
   --format vcf                                          \
-  --input-path clinvar_20140807.sorted.vcf              \
+  --input-path $PWD/clinvar_20140807.sorted.vcf         \
   --source dbsnp-clinvar                                \
   --version 20140807                                    \
   --description 'dbsnp clinvar 20140807'                \
@@ -77,3 +77,19 @@ $ genome model imported-variation-list import-variants  \
 ```
 
 ## Importing a New Version of Ensembl
+Ensembl transcript annotations can be imported for rna-seq analysis or for annotating variants.  Depending on the type of analysis you need to have performed, the import procedure is different.
+
+#### Rna-seq analysis
+
+```sh
+$ genome model define imported-annotation                         \
+  --reference-sequence-build=0bfc1bd5fcfc474c9db737a520ae109d     \
+  --species-name=human                                            \
+  --version=74_37ercc                                             \
+  --build-name=NCBI-human.ensembl/74_37ercc                       \
+  --processing-profile=2725293                                    \
+  --gtf-file=all_sequences.gtf                                    \
+  --annotation-import-version=2
+```
+
+#### Annotating variants
