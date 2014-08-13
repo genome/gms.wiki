@@ -73,7 +73,6 @@ Run the AWS pre-install script:
 ```
 bash setup/aws/preinstall.sh
 ```
-[[Images/aws_tutorial/a34.png]]
 [[Images/aws_tutorial/b34.png]]
 
 Once the pre-install is complete, change directory to `/opt/src/gms` and run make to start the install of the GMS: 
