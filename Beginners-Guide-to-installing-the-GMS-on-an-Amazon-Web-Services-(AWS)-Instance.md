@@ -76,7 +76,7 @@ bash setup/aws/preinstall.sh
 [[Images/aws_tutorial/a34.png]]
 [[Images/aws_tutorial/b34.png]]
 
-Once the pre-install is complete, change directory to `/opt/src/gms' and run make to start the install of the GMS: 
+Once the pre-install is complete, change directory to `/opt/src/gms` and run make to start the install of the GMS: 
 ```
 cd /opt/src/gms
 make
@@ -89,7 +89,7 @@ Enter the password for the 'ubuntu' user. By default we have set this password t
 Wait for the install to complete, it takes ~1 hour with good network speeds(~10 Mbps).
 [[Images/aws_tutorial/36.png]]
 
-Logout and log back in once the install is complete. This can be done by issuing a `sudo reboot` at command-line or by selecting 'action->reboot' from the AWS Management Console. In a couple minutes you should be able to log back in as above (remembering to use your own IP address).
+Logout and log back in once the install is complete. This can be done by issuing an `exit` or `logout` command in the terminal and then logging in again (remembering to use your own IP address).
 ```
 ssh -i sgms-key.pem  ubuntu@54.18.75.65
 ```
