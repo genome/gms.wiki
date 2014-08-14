@@ -7,6 +7,7 @@ The main [[Install | Install]] page covers this option.  We tested the GMS of a 
 ### Using virtual machine technology
 * To try a quick demo within a pre-configured virtual machine, refer to the [[Quick VM Tour | Quick-VM-Tour]]
 * To install on your Mac or Linux system using Vagrant, refer to the [[Install | Install]] page.  You may also want to refer to the [[Working with GMS virtual machines (vagrant-virtualbox) | Working-with-GMS-virtual-machines-(vagrant-virtualbox)]] page.
+* To install using Docker, refer to the [[GMS Installation on Docker | GMS-Installation-on-Docker]] page
 
 ### On the cloud
 
