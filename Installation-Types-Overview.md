@@ -10,4 +10,5 @@ The main [[Install | Install]] page covers this option.  We tested the GMS of a 
 * To install using Docker, refer to the [[GMS Installation on Docker | GMS-Installation-on-Docker]] page
 
 ### On the cloud
-
+* To install on the Amazon cloud, refer to the [[Beginners Guide to installing the GMS on an Amazon Web Services (AWS) Instance | Beginners-Guide-to-installing-the-GMS-on-an-Amazon-Web-Services-(AWS)-Instance]].  Once you get going you may also want to refer to [[Developers guide to installing the GMS on an AWS instance | Developers-guide-to-installing-the-GMS-on-an-AWS-instance]], and [[AWS Developer Notes | AWS---Developer-Notes]].
+* Finally, to install on the OpenStack platform, refer to the [[Developers guide to installing the GMS on an OpenStack instance | Developers-guide-to-installing-the-GMS-on-an-OpenStack-instance]].
