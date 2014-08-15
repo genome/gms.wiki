@@ -12,7 +12,7 @@ For a brief demonstration of the GMS please start with the:
 #### Introduction to this documentation
 The GMS is a complicated system with many components.  Running GMS pipelines will allow you to perform data QC, alignment of raw data to a reference genome, summarize coverage achieved, somatic variation detection of multiple types (each with multiple callers), perform transcriptome assembly and expression estimation, differential expression, integrated analysis of orthogonal data types, and interpret the clinical relevance of 'omic' events in a patients tumor.  Performing these analyses involves installation, automation, and integration of dozens of open source bioinformatics tools.  These tools are incredibly heterogenous in their implementation and level of engineering.  The GMS is the glue that holds all of these pieces together.  This project attempts to make it as easy as possible to install and configure all necessary tools and services.  Some basic bioinformatics experience and familiarity with genomics concepts of the part of the user are assumed.  However, the GMS wiki attempts to document everything you will need to know to get started.  
 
-There are several alternate installation strategies that depend on the computer hardware at your disposal.  These are documented in the [Installation Types Overview | Installation-Types-Overview]
+There are several alternate installation strategies that depend on the computer hardware at your disposal.  These are documented in the [Installation-Types-Overview | Installation Types Overview]
 
 #### Quick navigation:
 
