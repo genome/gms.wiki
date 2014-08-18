@@ -6,7 +6,7 @@ Open up the Amazon [AWS Console](http://aws.amazon.com/console/) website.
 Login to the AWS console by clicking on the yellow button that says "Sign in to the AWS console."
 [[Images/aws_tutorial/1.png]]
 
-Click "EC2 - Virtual Servers in the Cloud."
+Click "EC2 - Virtual Servers in the Cloud."  In the right hand corner of the AWS console, you may also want to select the "AWS region" that makes sense based on your geographical location (or cost perhaps).
 [[Images/aws_tutorial/2.png]]
 
 Click the blue "Launch Instance" button.
@@ -18,7 +18,7 @@ This brings you to a screen where you can choose the AMI you like. Click the "Co
 This brings you to the Community AMI screen.
 [[Images/aws_tutorial/5.png]]
 
-Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V3" or "ami-a90b4e99" and hit search. Note that due to a bug in AWS, to find this Community AMI you may need to set your region to "US West (Oregon)" aka "us-west-2".
+Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V3" and hit search.
 [[Images/aws_tutorial/a6.png]]
 
 This should pull up the right AMI, click the AMI.
