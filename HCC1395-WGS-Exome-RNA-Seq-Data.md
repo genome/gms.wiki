@@ -38,3 +38,9 @@ After installation of the GMS you should prime the system with one of these data
 
 To select one of the datasets above set `--data` to one of: `hcc1395, hcc1395_1percent, hcc1395_1tenth_percent, hcc1395_exome_only`
 
+Note: If you just want to use this data and need to create a complete version of the data in FASTQ format, you can do this quite easily using <a href="http://picard.sourceforge.net/command-line-overview.shtml#SamToFastq">Picard SamToFastq</a>
+
+For example:
+```
+java -Xmx2g -jar picard-tools-1.118/SamToFastq.jar INPUT=gerald_D1VCPACXX_6.bam FASTQ=gerald_D1VCPACXX_6_R1.fastq SECOND_END_FASTQ=gerald_D1VCPACXX_6_R2.fastq 
+```
