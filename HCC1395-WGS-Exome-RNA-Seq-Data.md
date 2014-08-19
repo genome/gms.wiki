@@ -31,3 +31,10 @@ Various downsampled versions of these BAMs are available here:
 | 1/1000th | BAMs that were downsampled to 1/1000th and then supplemented with extra coverage for some regions | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/bams/hcc1395_1tenth_percent/) |
 | Exome only | 2 complete Exome BAMs | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/bams/hcc1395_exome_only/) |
 
+After installation of the GMS you should prime the system with one of these data sets using a command like the following (from where you cloned the GMS repository):
+```
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb
+```
+
+To select one of the datasets above set `--data` to one of: `hcc1395, hcc1395_1percent, hcc1395_1tenth_percent, hcc1395_exome_only`
+
