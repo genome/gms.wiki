@@ -26,7 +26,8 @@ Various downsampled versions of these BAMs are available here:
 
 | Data set  | Description | Link |
 | ------------- | ------------- | ------------- |
-| Full sized | 12 Complete WGS, Exome, RNA-seq BAM | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/bams/hcc1395/) |
+| Full sized | 12 Complete WGS, Exome, RNA-seq BAMs | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/bams/hcc1395/) |
 | 1/100th | BAMs that were evenly downsampled to 1/100th original size | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/bams/hcc1395_1percent/) |
 | 1/1000th | BAMs that were downsampled to 1/1000th and then supplemented with extra coverage for some regions | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/bams/hcc1395_1tenth_percent/) |
+| Exome only | 2 complete Exome BAMs | [download](https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/bams/hcc1395_exome_only/) |
 
