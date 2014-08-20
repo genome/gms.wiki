@@ -44,3 +44,8 @@ For example:
 ```
 java -Xmx2g -jar picard-tools-1.118/SamToFastq.jar INPUT=gerald_D1VCPACXX_6.bam FASTQ=gerald_D1VCPACXX_6_R1.fastq SECOND_END_FASTQ=gerald_D1VCPACXX_6_R2.fastq 
 ```
+
+Incidentally it is way more space efficient to store your raw data in BAM format as we do rather than FASTQ.  Most tools (even aligners) now take a BAM as input.  To convert FASTQ to a BAM of unaligned reads.  You can use <a href="http://picard.sourceforge.net/command-line-overview.shtml#FastqToSam">Picard FastqToSam</a>
+```
+java -Xmx2g -jar picard-tools-1.118/SamToFastq.jar FASTQ=gerald_D1VCPACXX_6_R1.fastq FASTQ2=gerald_D1VCPACXX_6_R2.fastq OUTPUT=gerald_D1VCPACXX_6.bam
+```
