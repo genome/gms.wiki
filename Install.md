@@ -69,8 +69,7 @@ make            # install the gms
 ```
 
 Once the virtual machine is created successfully if you want to reboot the host system, you should
-log out of the VM and use 'vagrant suspend' to shutdown the VM, then 'vagrant resume' to reboot it.
-
+log out of the VM and use 'vagrant suspend' to shutdown the VM, then 'vagrant resume' to reboot it.  Note that instead of logging in with `vagrant ssh` you could have used `ssh -p 2200 vagrant@127.0.0.1` and entered `vagrant when prompted for a password`.
 
 Installation on Windows, on Mac OS X without Xcode, or any other system that supports virtual machines:
 -------------
