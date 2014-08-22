@@ -3,25 +3,31 @@ These instructions provide examples of importing certain auxiliary annotation da
 These instructions assume that you have followed the installation instructions up to and including the [prime-system.pl](https://github.com/genome/gms/wiki/Install#usage) command.  If do not require the demonstration dataset, it is possible to prime the system without downloading the demonstration data by using the `--data=none` option to `prime-system.pl`.
 
 ## Importing a New Human Reference Genome
-A new human reference genome can be imported by defining a new imported-reference-sequence model.  Defining the model also starts a build of that model.
+A new human reference genome can be imported by defining a new imported-reference-sequence model using the `genome model define imported-reference-sequence` command.  Several parameters must be specified when defining this model:
+* the file system path of the reference fasta file
+* the processing profile ID (typically 1990904)
+* the name of the reference's species (eg, human)
+* the reference version
+* a prefix which classifies the source of the reference
+* a name for the assembly of the reference (typically includes the prefix and version)
+* a build name which acts as a local name for the reference
+* a URL which identifies the original source of the reference
 
-Below is an example of downloading and importing GRCh37-lite.  The `URI` shell variable is used in this example is used for the sake of brevity.  The processing-profile-id and species-name refer to processing profile and taxon that were imported into GMS during system priming.  
-
-The GRCh37-lite reference is imported into GMS during `prime-system.pl` and assigned the build ID `106942997`.
+To import the soft-masked primary assembly from Ensembl, first download the compressed reference fasta from Ensembl's ftp server.  After downloading the compressed reference fasta, calculate the check sum and compare the result to the checksum result in Ensembl's CHECKSUMS file (optional, but recommended).  Decompress the downloaded file using the `gunzip` utility.  Then run the `genome model define imported-reference-sequence`.  Defining the imported reference sequence model automatically starts a build of this model to import the reference.
 
 ```sh
-$ URI='ftp://ftp.ncbi.nih.gov/genbank/genomes/Eukaryotes/'\
-'vertebrates_mammals/Homo_sapiens/GRCh37/special_requests/GRCh37-lite.fa.gz'
+$ URI='ftp://ftp.ensembl.org/pub/release-76/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna_sm.primary_assembly.fa.gz'
 $ wget $URI
-$ gunzip GRCh37-list.fa.gz
-$ genome model define imported-reference-sequence             \
-  --fasta-file=$PWD/GRCh37-lite.fa                            \
-  --processing-profile-id=1990904                             \
-  --species-name=human                                        \
-  --version=37-lite                                           \
-  --prefix=GRC                                                \
-  --assembly-name=GRCh37-lite                                 \
-  --build-name=GRCh37-lite-build37                            \
+$ sum Homo_sapiens.GRCh38.dna_sm.primary_assembly.fa.gz
+$ gunzip Homo_sapiens.GRCh38.dna_sm.primary_assembly.fa.gz
+$ genome model define imported-reference-sequence                    \
+  --fasta-file=$PWD/Homo_sapiens.GRCh38.dna_sm.primary_assembly.fa   \
+  --processing-profile-id=1990904                                    \
+  --species-name=human                                               \
+  --version=38                                                       \
+  --prefix=GRC                                                       \
+  --assembly-name=GRCh38-ensembl-primary                             \
+  --build-name=GRCh38-ensembl-primary                                \
   --sequence-uri=$URI
 ```
 
