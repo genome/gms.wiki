@@ -110,7 +110,7 @@ export GENOME_DB_ENSEMBL_USER='mse'
 export GENOME_DB_ENSEMBL_PORT='3306'
 ```
 
-After modifying the `/etc/genome.conf` file, be sure to log out and log back in for the new configuration to take effect in your environment.
+After modifying the `/etc/genome.conf` file, be sure to log out and log back in so that the new configuration may take effect in your environment.
 
 #### Download Ensembl and Import into MySQL
 ```sh
