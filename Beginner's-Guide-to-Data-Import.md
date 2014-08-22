@@ -91,6 +91,10 @@ The `genome instrument-data import basic` command imports sequence reads.  This 
 
 Repeat the `genome instrument-data import basic` command for each instrument data file in your dataset.  The TST1ds dataset has twelve instrument data bam files.  See `example-import-data.sh` lines [256-345](https://github.com/genome/gms/blob/ubuntu-12.04/downsampled-demo-data/example-import-data.sh#L256-345) for the code to create the other nine.
 
+##### Working With Instrument Data in FASTQ Format
+
+When adapting this import procedure to import your instrument data, you may need to convert the data you have from FASTQ format to BAM format.  The FastqToSam tool, which is part of Picard, is designed for this purpose.  For more information on how to use FastqToSam, refer to the Picard command-line tools documentation for [FastqToSam](http://picard.sourceforge.net/command-line-overview.shtml#FastqToSam).
+
 ### Defining Models and Running Builds
 
 To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  Once data has been imported, the `genome model clin-seq advise` command can be used to guide you through the process of defining models and running builds on those models.
