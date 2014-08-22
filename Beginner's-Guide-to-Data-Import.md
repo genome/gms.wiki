@@ -97,7 +97,9 @@ When adapting this import procedure to import your instrument data, you may need
 
 A command to convert your FASTQ data to BAM format using Picard will look something like this:
 ```
-java -Xmx2g -jar picard-tools-1.118/SamToFastq.jar FASTQ=D1VCPACXX_lane6_Read1.fastq FASTQ2=D1VCPACXX_lane6_Read2.fastq OUTPUT=D1VCPACXX_lane6.bam
+java -Xmx2g -jar picard-tools-1.118/SamToFastq.jar                             \ 
+FASTQ=D1VCPACXX_lane6_Read1.fastq FASTQ2=D1VCPACXX_lane6_Read2.fastq           \ 
+OUTPUT=D1VCPACXX_lane6.bam
 ```
 
 ### Defining Models and Running Builds
