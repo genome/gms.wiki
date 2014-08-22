@@ -161,3 +161,5 @@ $ genome model define imported-annotation
 ```
 
 Defining the imported annotation model also starts a build of that model.  Once the build completes successfully, you can use the imported annotation build as an input to other models, such as a reference alignment model.
+
+If you had to modify the `/etc/genome.conf` file earlier, don't forget to log out and log back into the GMS before defining the imported annotation model, otherwise GMS may not be able to connect to your MySQL database.
