@@ -149,3 +149,5 @@ $ genome model define imported-annotation
     --species-name=human
     --annotation-import-version 2
 ```
+
+Defining the imported annotation model also starts a build of that model.  Once the build completes successfully, you can use the imported annotation build as an input to other models, such as a reference alignment model.
