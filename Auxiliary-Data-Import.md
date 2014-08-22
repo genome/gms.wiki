@@ -83,19 +83,69 @@ $ genome model imported-variation-list import-variants  \
 ```
 
 ## Importing a New Version of Ensembl
-Ensembl transcript annotations can be imported for rna-seq analysis or for annotating variants.  Depending on the type of analysis you need to have performed, the import procedure is different.
+Ensembl is distributed as a set of files which can be easily imported into MySQL.  The GMS requires Ensembl annotation to be loaded into a MySQL database before it can be imported into the GMS.  MySQL is not setup by default when installing the GMS, so MySQL must be setup before importing Ensembl annotation for the first time.
 
-#### Rna-seq analysis
+The following example is based on Ensembl release 76 for human. 
+
+#### Setup MySQL
+Install MySQL using `apt-get`.  You will be prompted to provide a "root" password for MySQL.
 
 ```sh
-$ genome model define imported-annotation                         \
-  --reference-sequence-build=0bfc1bd5fcfc474c9db737a520ae109d     \
-  --species-name=human                                            \
-  --version=74_37ercc                                             \
-  --build-name=NCBI-human.ensembl/74_37ercc                       \
-  --processing-profile=2725293                                    \
-  --gtf-file=all_sequences.gtf                                    \
-  --annotation-import-version=2
+$ sudo apt-get install -y mysql-client mysql-server
 ```
 
-#### Annotating variants
+Use the `mysql_setpermission` script to create a new user and database.
+
+```sh
+$ mysql_setpermission --user=root --password
+```
+
+The `mysql_setpermission` command is interactive.  First, choose menu prompt (2) to create a new database named `homo_sapiens_core_76_38`, a user named `mse`, which is accessible from host `localhost`.  Be sure to confirm your choices by answering `yes` when prompted for confirmation.  Now a database and user exist with basic permissions.  Next, choose menu prompt (6) to give the `mse` full permissions on `homo_sapiens_core_76_38` from host `localhost`.  Again, be sure to confirm you choices when prompted.  You may then exit the `mysql_setpermission` by choosing 0 from the main menu.
+
+#### Download Ensembl and Import into MySQL
+```sh
+$ cd
+$ wget -r ftp://ftp.ensembl.org/pub/current_mysql/homo_sapiens_core_76_38/
+$ cd cd ftp.ensembl.org/pub/current_mysql/homo_sapiens_core_77_38/
+$ gunzip *.gz
+$ mysql -u mse homo_sapiens_core_76_38 < homo_sapiens_core_76_38.sql
+$ mysqlimport -u mse --fields_escaped_by=\\ homo_sapiens_core_76_38 -L *.txt
+```
+
+#### Disable Tiering
+
+Support for tiering is being deprecated in the GMS, but for now your reference genome will need a "tiering directory".  Create the follow empty directory structure:
+
+```sh
+$ mkdir -p $HOME/dummy-tiering-directory/rmsk
+$ mkdir -p $HOME/dummy-tiering-directory/cpg_islands
+$ mkdir -p $HOME/dummy-tiering-directory/conserved_regions
+$ mkdir -p $HOME/dummy-tiering-directory/regulatory_regions
+```
+ 
+Modify the else block in `get_or_create_ucsc_tiering_directory` subroutine definition in `/opt/gms/$GENOME_SYS_ID/sw/genome/lib/perl/Genome/Model/Build/ReferenceSequence.pm` to point the new tiering directory.  Be sure to use the actual location of the tiering directory that you just created instead of `/home/ubuntu/` which may not be correct on your system.
+
+```diff
+@@ -156,7 +156,7 @@ sub get_or_create_ucsc_tiering_directory {
+     }
+     else {
+         $self->status_message("UCSC Tiering Directory not currently available for this species: ".$self->species_name);
+-        return;
++        return '/home/ubuntu/dummy-tiering-directory';
+     }
+ }
+```
+
+#### Define the Imported Annotation Model
+Use the following command to define and build the Imported Annotation model which will import the Ensembl Annotation from MySQL into the GMS.  Replace `$REFERENCE_BUILD_ID` with the build id of your GRCh38 reference genome.
+
+```sh
+$ genome model define imported-annotation
+    --processing-profile=2070042
+    --model-name='NCBI-human.ensembl'
+    --reference-sequence-build=$REFERENCE_BUILD_ID
+    --version=76_38
+    --build-name=NCBI-human.ensembl/76_38
+    --species-name=human
+    --annotation-import-version 2
+```
