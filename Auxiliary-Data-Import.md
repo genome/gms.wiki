@@ -102,6 +102,16 @@ $ mysql_setpermission --user=root --password
 
 The `mysql_setpermission` command is interactive.  First, choose menu prompt (2) to create a new database named `homo_sapiens_core_76_38`, a user named `mse`, which is accessible from host `localhost`.  Be sure to confirm your choices by answering `yes` when prompted for confirmation.  Now a database and user exist with basic permissions.  Next, choose menu prompt (6) to give the `mse` full permissions on `homo_sapiens_core_76_38` from host `localhost`.  Again, be sure to confirm you choices when prompted.  You may then exit the `mysql_setpermission` by choosing 0 from the main menu.
 
+The final step to setting up MySQL for Ensembl annotation importing is to let the GMS know where the MySQL server is.  To do that you need to modify the `/etc/genome.conf` file.  Using an editor such as vim, open `/etc/genome.conf` and set the the following variables to their proper values according to how you configured MySQL:
+
+```sh
+export GENOME_DB_ENSEMBL_HOST='localhost'
+export GENOME_DB_ENSEMBL_USER='mse'
+export GENOME_DB_ENSEMBL_PORT='3306'
+```
+
+After modifying the `/etc/genome.conf` file, be sure to log out and log back in for the new configuration to take effect in your environment.
+
 #### Download Ensembl and Import into MySQL
 ```sh
 $ cd
