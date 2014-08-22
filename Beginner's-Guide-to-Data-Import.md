@@ -95,6 +95,11 @@ Repeat the `genome instrument-data import basic` command for each instrument dat
 
 When adapting this import procedure to import your instrument data, you may need to convert the data you have from FASTQ format to BAM format.  The FastqToSam tool, which is part of Picard, is designed for this purpose.  For more information on how to use FastqToSam, refer to the Picard command-line tools documentation for [FastqToSam](http://picard.sourceforge.net/command-line-overview.shtml#FastqToSam).
 
+A command to convert your FASTQ data to BAM format using Picard will look something like this:
+```
+java -Xmx2g -jar picard-tools-1.118/SamToFastq.jar FASTQ=D1VCPACXX_lane6_Read1.fastq FASTQ2=D1VCPACXX_lane6_Read2.fastq OUTPUT=D1VCPACXX_lane6.bam
+```
+
 ### Defining Models and Running Builds
 
 To make use of the instrument data, genome models must be defined which use the instrument data, and builds must be executed for those models.  Once data has been imported, the `genome model clin-seq advise` command can be used to guide you through the process of defining models and running builds on those models.
