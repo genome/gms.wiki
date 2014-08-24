@@ -28,8 +28,16 @@ Note that when you modify the security group of a running instance you will have
 Once the instance reboots.  Find the 'Public DNS' or 'Public IP' for your instance.  These can be found in the description section for the instance after selecting 'Instances' and clicking on the row for the instance you are sharing.
 <screen shot 5> 
 
-Enter either the 'Public DNS' or 'Public IP' in a browser window.  You will land on the home page for the GMS Web Viewer running on your GMS instance.  You can share this link with your collaborators and they should be able to see everything you see.
+Enter either the 'Public DNS' or 'Public IP' in a browser window.  You will land on the home page for the GMS Web Viewer running on your GMS instance.  You can share this link with your collaborators and they should be able to see everything you see.  For example: <a href="http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com/">http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com/</a>
 <screen shot 6>
+
+In the top right hand corner of this view is the unique GMS system ID created when you installed the GMS.  To view a particular processing profile, you can select that tab and select it.  For example, the default exome somatic-variation processing profile.
+<screen shot 7>
+
+To view results, in this case for the example HCC1395 analysis follow these steps.  Go back to the GMS home page by clicking on you GMS ID or 'Genome Modeling System' at the top of the page.  Then select the 'Builds' tab.  Then enter 'hcc1395' in the 'Filter results' box.  You may also want to increase the number of records shown per page.  You can also click on any column header to sort the table by those values.  For example, in the following screenshot I have sorted by 'Model'.
+<screen shot 8>
+
+
 
 
 Note that all of the above security settings can be configured when you first create the EC2 instance.  You can create a 'Key Pair' with sharing in mind and name it in a descriptive way for the project.  You can also create a custom 'Security Group' and configure it for the sharing strategy you would like.
