@@ -4,8 +4,9 @@
 [[Beginner's Guide to Installing the GMS on an Amazon AWS Instance | Beginners-Guide-to-Installing-the-GMS-on-an-Amazon-Web-Services-(AWS)-Instance]]<br>
 [[Beginner's Guide to Data Import | Beginner's-Guide-to-Data-Import]]  
 [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]]  
-[[Beginner's Guide to the GMS Web Viewer | Beginner's-Guide-to-the-GMS-Web-Viewer]]  
-[[Explore Useful GMS Commands | Useful-GMS-Commands]]  
+[[Beginner's Guide to the GMS Web Viewer | Beginner's-Guide-to-the-GMS-Web-Viewer]] 
+[[Explore Useful GMS Commands | Useful-GMS-Commands]] 
+[[Sharing-GMS-results-using-an-Amazon-AWS-Instance | Sharing-GMS-results-using-an-Amazon-AWS-Instance]]
 
 ###Presentations
 [[Genome Model Basics | Genome-Model-Basics]]
