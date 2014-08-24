@@ -76,6 +76,8 @@ genome model build view model.name=hcc1395-clinseq
 
 To further explore results and GMS commands in this demonstration instance, please refer to additional tutorials such as:
 - [[Beginner's-Guide-to-the-Demonstration-Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]]
+- [[Useful-GMS-Commands | Useful-GMS-Commands]]
+- [[Location-and-description-of-results-files-in-GMS-pipelines | Location-and-description-of-results-files-in-GMS-pipelines]]
 
 ### Setting up sharing during the creation of a new GMS instance
 Note that all of the above security settings can be configured when you first create the EC2 instance.  You can create a 'Key Pair' with sharing in mind and name it in a descriptive way for the project.  You can also create a custom 'Security Group' and configure it for the sharing strategy you would like.
