@@ -112,7 +112,7 @@ cd /opt/src/gms
 
 Run the priming script.
 ```
-./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=rsync --low_resources --memory=32gb
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=32gb
 ```
 [[Images/aws_tutorial/39.png]]
 
