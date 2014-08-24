@@ -79,7 +79,15 @@ To further explore results and GMS commands in this demonstration instance, plea
 - [[Useful-GMS-Commands | Useful-GMS-Commands]]
 - [[Location-and-description-of-results-files-in-GMS-pipelines | Location-and-description-of-results-files-in-GMS-pipelines]]
 
-### Setting up sharing during the creation of a new GMS instance
-Note that all of the above security settings can be configured when you first create the EC2 instance.  You can create a 'Key Pair' with sharing in mind and name it in a descriptive way for the project.  You can also create a custom 'Security Group' and configure it for the sharing strategy you would like.
+### Setting up sharing during the initial creation of a new GMS instance
+Note that all of the above security settings can be easily configured when you first create the EC2 instance.  You can create a 'Key Pair' with sharing in mind and name it in a descriptive way for the project.  You can also create a custom 'Security Group' and configure it for the sharing strategy you would like.
+
+### Exposing additional services (beyond Web and SSH)
+The Amazon EC2 console allows considerable flexibility in the configuration of firewall rules for incoming and outbound network traffic.  You may wish to further customize the rules for SSH and HTTP or add additional rules for additional services.  For example, you might expose the postgres service and allow users to query the an SQL database directly.  For more details on advanced configuration of EC2 security groups you can refer to the <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-network-security.html">Amazon EC2 Security Groups Tutorial</a>
 
 ### Notes on security and privacy
+There are serious security implications for several of the actions described above.  If you store sensitive data regarding human subjects (including but not limited to raw genome sequence data) on an instance and that instance is not secure you may have create a privacy concern.  Before hosting human data in this fashion you should consult the policies of your institute.  
+
+In general (and despite the example above) you should be very careful about sharing the key pair files for an instance.  You should also limit the incoming services you allow.  Since it is possible to highly configure the security of an Amazon EC2 instance it should in theory be possible to securely share data with targeted collaborators.
+
+Issues of human genome sequencing, privacy, informed consent, return of results to patients, etc. are in a rapidly evolving state.  Amazon has documentation relating to these areas that are available upon request or via their website.  These areas are of great interest to us. For background reading in the area you might refer to documentation on: <a href="http://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act">HIPAA</a>, <a href="http://en.wikipedia.org/wiki/Genetic_Information_Nondiscrimination_Act">GINA</a>, <a href="http://en.wikipedia.org/wiki/Clinical_Laboratory_Improvement_Amendments">CLIA</a>, the <a href="http://www.ashg.org/pages/policy_statements.shtml">ASHG Policy and Position Statement Archive</a>, the <a href="http://www.nchpeg.org/index.php?option=com_content&view=article&id=97&showall=1">NCHPEG</a>, <a href="http://www.genome.gov/10002077">the NHGRI genetic discrimination overview</a>, and so on.
