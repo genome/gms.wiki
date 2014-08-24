@@ -14,7 +14,7 @@ When you install the GMS, a custom Genome Web Viewer is automatically installed 
 In order for outside users to log into the instance you will have to explicitly allow this in the 'Security Group' settings for the instance you wish to share.  To do this, follow these steps.
 
 First log into the AWS EC2 console and view your running instances:
-<screen shot 1> 
+[[Images/aws_sharing/1.png]]
 
 Next, find the instance you wish to share and determine what Security Group is being applied to it.  You will need to edit this security group to make sure incoming web access is permitted.  You can get to these settings by either clicking the name of the security group in the description section of the instance you wish to share or you can note the name and follow the 'Security Groups' link under 'Network and Security' in list of options in the left sidebar of the console.  If you do that you will see something like this:
 <screen shot 2>
