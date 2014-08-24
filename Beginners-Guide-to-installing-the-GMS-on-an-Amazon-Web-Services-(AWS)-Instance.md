@@ -24,7 +24,7 @@ Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V3" and hit search
 This should pull up the right AMI, click the AMI.
 [[Images/aws_tutorial/a7.png]]
 
-The next step is to choose an instance type that meets our resource needs. For the installation of the GMS choose EC2 instance type: i2.2xlarge (8 cpus, 61 Gb ram, 2x800 Gb ssd storage.)
+The next step is to choose an instance type that meets our resource needs. For the installation of the GMS choose EC2 instance type: i2.2xlarge (8 cpus, 61 Gb ram, 2x800 Gb ssd storage).  Other instance type that work well with this demo include: 'c3.8xlarge', 'r3.8xlarge', 'i2.4xlarge', 'i2.8xlarge', and 'hs1.8xlarge'.  Some of these instance types may require you to submit a ticket to Amazon to be 'unlocked'. 
 [[Images/aws_tutorial/8.png]]
 
 Click "Next" to Configure the Instance Details. The default options are fine.
@@ -75,7 +75,7 @@ bash setup/aws/preinstall.sh
 ```
 [[Images/aws_tutorial/b34.png]]
 
-Once the pre-install is complete, change directory to `/opt/src/gms` and run make to start the install of the GMS: 
+Note that this pre-install step performs basic provisioning of storage and it assumes that there are two volumes present.  This is the case for the EC2 instance type listed above and several others that will work with this demonstration.  However, if you have more or less of these volumes available in the instance you should customize `setup/aws/preinstall.sh` to match the instance type.  Once the pre-install is complete, change directory to `/opt/src/gms` and run make to start the install of the GMS: 
 ```
 cd /opt/src/gms
 make
