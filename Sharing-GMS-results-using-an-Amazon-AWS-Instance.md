@@ -53,7 +53,26 @@ A detailed description of result files in this build and the other build types c
 <a href="https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines">Location and description of results files in GMS pipelines</a>
 
 ### Allowing SSH access to the GMS instance so that users can log in with a terminal session
+In order to allow users to log into your GMS instance and use command line GMS commands to perform analyses or explore existing results, you will need to do two things.  
 
+First, any user that wishes to log in will need the SSH 'key pair' specified when you originally created the instance.  You will have save this '.pem' file somewhere and you will need to share it with others.  It is up to you to decide how to safely share these keys with collaborators. For demonstration purposes only, we will allow you to download an example key pair here and log into the running instance described above.  When you create key pairs you may decide to create a new key pair for each project, set of collaborators, etc.  The key pair associated with any running instance can be found by going to the instances section of the EC2 console, selecting the desired instance, and viewing the 'Key pair name' in the description pane of the console.  To view all of your existing key pairs you can follow the 'Key Pairs' link under 'Network & Security' in the navigation bar at the left of the console.  This will generate a view like the following:
+[[Images/aws_sharing/11.png]]
+
+Second, as we did with the security groups above for HTTP (Web) access you will need to modify the 'Security Group' associated with the instance to ensure that incoming SSH access is permitted.  To do this, view select the security group for your instance under 'Security Groups' in the EC2 console, select the 'Inbound' tab, select 'Edit', then 'Add Rule', and select 'SSH' from the drop down menu.
+[[Images/aws_sharing/12.png]]
+
+As previously, if you update the security group applied to a running instance you will need to reboot the instance before it is applied.  Once the security settings are applied any user with the '.pem' key pair file and the public domain name (or public IP) will be able to log in.  For example, to log into the example instance we have left running you can do the following in a terminal session.
+```
+#Download the key pair file using wget, modify permissions of this file and log in as 'ubuntu'
+wget https://raw.githubusercontent.com/genome/gms/ubuntu-12.04/setup/aws/sgms-public-key1.pem
+chmod 600 sgms-public-key1.pem
+ssh -i sgms-public-key1.pem ubuntu@54.201.216.53
+
+#Now perform a few simple queries to test the GMS 
+genome model list
+genome model build list --show id,model_id,model_name,status
+genome model build view model.name=hcc1395-clinseq
+```
 
 ### Setting up sharing during the creation of a new GMS instance
 Note that all of the above security settings can be configured when you first create the EC2 instance.  You can create a 'Key Pair' with sharing in mind and name it in a descriptive way for the project.  You can also create a custom 'Security Group' and configure it for the sharing strategy you would like.
