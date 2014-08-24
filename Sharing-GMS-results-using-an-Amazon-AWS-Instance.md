@@ -1,4 +1,4 @@
-##Introduction
+### Introduction
 
 Suppose you want to share the results of an entire whole genome, exome and/or transcriptome analysis.  This might be released publicly along with a manuscript to allow readers to scrutinize the entire analysis process and explore the results in more detail than is typically possible in a printed article.  Or you might want to release the results to specific collaborators prior to publication or share the results for some other purpose.
 
@@ -37,11 +37,27 @@ In the top right hand corner of this view is the unique GMS system ID created wh
 To view results, in this case for the example HCC1395 analysis follow these steps.  Go back to the GMS home page by clicking on you GMS ID or 'Genome Modeling System' at the top of the page.  Then select the 'Builds' tab.  Then enter 'hcc1395' in the 'Filter results' box.  You may also want to increase the number of records shown per page.  You can also click on any column header to sort the table by those values.  For example, in the following screenshot I have sorted by 'Model'.
 <screen shot 8>
 
+To see some results, try clicking on the build ID for the model 'hcc1395-clinseq'. This page will show you a detailed summary of this build, its inputs, workflow stages, etc.  To browse results follow the 'data' link and enter the 'TST1' directory.  
+<screen shot 9>
+
+All of the clin-seq (aka 'med-seq') results are available here.  Note that in this example we used the downsampled data instead of the complete data set.  So the results will be conceptually identical to those described in the GMS manuscript but will not match exactly.  We could have easily shared results from the complete analysis but it would cost more to maintain the Amazon instance persistently.  
+
+Individual results can now be browsed and shared by URL.  For example the circos plot for HCC1395 is here:
+http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com/opt/gms/5GC0L02/fs/5GC0L02/info/model_data/18177dd5eca44514a47f367d9804e17a/build23c23b49c80048f4a386bb0285279995/TST1/circos/circos.png
+
+<screen shot 10>
+
+A complete report of annotated SNVs and Indels with supporting read counts can be found here:
+http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com/opt/gms/5GC0L02/fs/5GC0L02/info/model_data/18177dd5eca44514a47f367d9804e17a/build23c23b49c80048f4a386bb0285279995/TST1/snv_indel_report/TST1_final_filtered_coding_clean.xls
+
+A detailed description of result files in this build and the other build types can be found here:
+<a href="https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines">Location and description of results files in GMS pipelines</a>
+
+### Allowing SSH access to the GMS instance so that users can log in with a terminal session
 
 
-
+### Setting up sharing during the creation of a new GMS instance
 Note that all of the above security settings can be configured when you first create the EC2 instance.  You can create a 'Key Pair' with sharing in mind and name it in a descriptive way for the project.  You can also create a custom 'Security Group' and configure it for the sharing strategy you would like.
 
-### Note on security and privacy
-
+### Notes on security and privacy
 
