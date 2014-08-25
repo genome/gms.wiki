@@ -4,10 +4,21 @@
 genome processing-profile list
 genome processing-profile list reference-alignment
 ```
+
+```
+genome processing-profile describe 2635769
+```
+
+
 ```
 genome processing-profile create reference-alignment --based-on=2635769 --name refalign-test --read-aligner-params="-t 10 -q 5::"
 genome processing-profile list reference-alignment
 ```
+
+```
+genome processing-profile describe refalign-test
+```
+
 ```
 genome model reference-alignment list
 ```
