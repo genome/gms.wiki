@@ -1,5 +1,15 @@
+```
 genome processing-profile list
+```
+```
 genome processing-profile create reference-alignment --based-on=2635769 --name refalign-test --read-aligner-params="-t 10 -q 5::"
+```
+```
 genome model list
+```
+```
 genome model copy 2891377997 name=refalign-hcc1395-faster processing_profile=name=refalign-test
+```
+```
 genome model build start refalign-hcc1395-faster
+```
