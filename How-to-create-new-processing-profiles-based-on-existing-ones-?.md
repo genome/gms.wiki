@@ -1,4 +1,3 @@
-[IN PROGRESS]
 ## How to create a reference-alignment processing profile with modified read aligner parameters.
 ```
 genome processing-profile list
