@@ -22,12 +22,15 @@ genome model build start refalign-hcc1395-faster
 
 ##Create a WGS somatic-variation processing profile that drops the SV detection step
 
-```genome processing-profile list  somatic-variation
+```
+genome processing-profile list  somatic-variation
 ```
 
-```genome processing-profile describe 2762562
 ```
-```genome processing-profile create somatic-variation --based-on='2762562' --name 'wgs_somatic_variation_no_sv' --sv-detection-strategy ''
+genome processing-profile describe 2762562
+```
+```
+genome processing-profile create somatic-variation --based-on='2762562' --name 'wgs_somatic_variation_no_sv' --sv-detection-strategy ''
 ```
 ```
 genome model somatic-variation list
