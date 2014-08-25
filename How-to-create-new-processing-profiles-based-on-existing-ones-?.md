@@ -116,12 +116,12 @@ genome processing-profile describe 2762841
 ```
 genome processing-profile create rna-seq  --based-on='2762841' --name 'rnaseq_faster' --read-aligner-params '-p 8 --bowtie-version=2.0.0-beta7' --expression-params '-p 8'
 ```
-[[Images/processing_profile_tutorial/21.jpg]]
+[[Images/processing_profile_tutorial/20.jpg]]
 
 ```
 genome model rna-seq list
 ```
-[[Images/processing_profile_tutorial/22.jpg]]
+[[Images/processing_profile_tutorial/21.jpg]]
 
 ```
 genome model copy hcc1395-normal-rnaseq-ds  name=hcc1395-normal-rnaseq-ds-faster processing_profile=name=rnaseq_faster
