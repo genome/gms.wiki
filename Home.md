@@ -18,7 +18,7 @@ There are several alternate installation strategies that depend on the computer 
 
 | [[Install]] | [[Docs]] | [[Tutorials]] | [[FAQ]]|
 |----------------------------|----------------------------|----------------------------|----------------------------|
-| [<img src="https://github.com/genome/gms/wiki/Images/Gnome-system-software-installer.png">](https://github.com/genome/gms/wiki/Install) | [<img src="https://github.com/genome/gms/wiki/Images/Gnome-emblem-documents.png">](https://github.com/genome/gms/wiki/Docs) | [<img src="https://github.com/genome/gms/wiki/Images/DNA_sequence.png">](https://github.com/genome/gms/wiki/Tutorials) | [<img src="https://github.com/genome/gms/wiki/Images/Faq-icon.png">](https://github.com/genome/gms/wiki/FAQ) |
+| [<img src="https://github.com/genome/gms/wiki/Images/Gnome-system-software-installer-small.png">](https://github.com/genome/gms/wiki/Install) | [<img src="https://github.com/genome/gms/wiki/Images/Gnome-emblem-documents.png">](https://github.com/genome/gms/wiki/Docs) | [<img src="https://github.com/genome/gms/wiki/Images/DNA_sequence.png">](https://github.com/genome/gms/wiki/Tutorials) | [<img src="https://github.com/genome/gms/wiki/Images/Faq-icon.png">](https://github.com/genome/gms/wiki/FAQ) |
 | Step-by-step instructions for installing the sGMS | Technical documentation about the internals of the sGMS | Tutorials for running different analyses using the sGMS | Frequently asked questions about the sGMS |
 
 #### Acknowledgements:
