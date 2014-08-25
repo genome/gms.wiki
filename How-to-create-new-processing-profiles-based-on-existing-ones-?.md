@@ -1,4 +1,5 @@
-##Reference-Alignment
+[How to modify a Reference Alignment processing-profile ?](#ref-align)
+##<a name="ref-align"></a>Reference-Alignment
 ###How to create a reference-alignment processing profile with modified read aligner parameters ?
 ```
 genome processing-profile list
