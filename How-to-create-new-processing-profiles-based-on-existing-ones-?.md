@@ -44,6 +44,9 @@ genome processing-profile describe 2762562
 genome processing-profile create somatic-variation --based-on='2762562' --name 'wgs_somatic_variation_no_sv' --sv-detection-strategy ''
 ```
 ```
+genome processing-profile list  somatic-variation
+```
+```
 genome model somatic-variation list
 ```
 ```
@@ -75,4 +78,3 @@ genome model rna-seq list
 ```
 genome model build start hcc1395-normal-rnaseq-ds-faster
 ```
-
