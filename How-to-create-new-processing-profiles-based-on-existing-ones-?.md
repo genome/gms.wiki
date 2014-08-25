@@ -1,4 +1,5 @@
-## How to create a reference-alignment processing profile with modified read aligner parameters.
+##Reference-Alignment
+###How to create a reference-alignment processing profile with modified read aligner parameters ?
 ```
 genome processing-profile list
 genome processing-profile list reference-alignment
@@ -41,7 +42,8 @@ genome model build start refalign-hcc1395-faster
 [[Images/processing_profile_tutorial/10.jpg]]
 
 
-##Create a WGS somatic-variation processing profile that drops the SV detection step
+##Somatic Variation
+###How to create a WGS somatic-variation processing profile that drops the SV detection step ?
 
 ```
 genome processing-profile list  somatic-variation
@@ -80,7 +82,8 @@ genome model build start hcc1395-somatic-wgs-no-sv
 ```
 [[Images/processing_profile_tutorial/18.jpg]]
 
-##Create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation
+##RNA-Seq
+###How to create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation ?
 ```
 genome processing-profile list rna-seq
 ```
