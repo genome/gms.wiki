@@ -46,7 +46,7 @@ genome model build start refalign-hcc1395-faster
 [[Images/processing_profile_tutorial/10.jpg]]
 
 
-##<a name="somatic-variation">Somatic Variation
+##<a name="somatic-variation"></a>Somatic Variation
 ###How to create a WGS somatic-variation processing profile that drops the SV detection step ?
 
 ```
@@ -86,7 +86,7 @@ genome model build start hcc1395-somatic-wgs-no-sv
 ```
 [[Images/processing_profile_tutorial/18.jpg]]
 
-##<a name="rna-seq">RNA-Seq
+##<a name="rna-seq"></a>RNA-Seq
 ###How to create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation ?
 ```
 genome processing-profile list rna-seq
