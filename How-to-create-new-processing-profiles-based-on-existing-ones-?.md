@@ -16,3 +16,5 @@ genome model copy 2891377997 name=refalign-hcc1395-faster processing_profile=nam
 ```
 genome model build start refalign-hcc1395-faster
 ```
+
+##Create a WGS somatic-variation processing profile that drops the SV detection step
