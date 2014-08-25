@@ -58,7 +58,7 @@ genome model build start refalign-hcc1395-faster
 ```
 [[Images/processing_profile_tutorial/10.jpg]]
 
-Once the build is complete you can check the results in the data-directory of the build ! 
+Once the build is complete you can check the results in the data-directory of the build ! Similar steps are listed below with screenshots for updating the processing profiles of Somatic Variation models and RNASeq models. As always if you have any questions shoot us an email or even better, open a new issue on our GitHub page !
 
 
 ##<a name="somatic-variation"></a>Somatic Variation
