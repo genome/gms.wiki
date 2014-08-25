@@ -2,7 +2,7 @@
 ## How to create a reference-alignment processing profile with modified read aligner parameters.
 ```
 
-genome processing-profile list
+genome processing-profile list reference-alignment
 ```
 ```
 genome processing-profile create reference-alignment --based-on=2635769 --name refalign-test --read-aligner-params="-t 10 -q 5::"
