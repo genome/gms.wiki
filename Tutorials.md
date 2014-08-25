@@ -6,7 +6,8 @@
 [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]]  
 [[Beginner's Guide to the GMS Web Viewer | Beginner's-Guide-to-the-GMS-Web-Viewer]]<br>
 [[Explore Useful GMS Commands | Useful-GMS-Commands]]<br>
-[[Sharing-GMS-results-using-an-Amazon-AWS-Instance | Sharing-GMS-results-using-an-Amazon-AWS-Instance]]
+[[Sharing GMS results using an Amazon AWS Instance | Sharing-GMS-results-using-an-Amazon-AWS-Instance]]
+[[How to create new processing profiles based on existing ones ? | How-to-create-new-processing-profiles-based-on-existing-ones-?]]
 
 ###Presentations
 [[Genome Model Basics | Genome-Model-Basics]]
