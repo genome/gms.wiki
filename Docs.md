@@ -14,6 +14,7 @@
 [[Post processing of Somatic Variation Models | Post-processing-of-Somatic-Variation-Models]]<br>
 
 #### Miscellaneous
+[[The GMS compared to conceptually related resources | The-GMS-compared-to-conceptually-related-resources]]
 [[Importing auxillary data such as references, annotations, etc. | Auxiliary-Data-Import]]<br>
 [[Working with GMS virtual machines | Working-with-GMS-virtual-machines-(vagrant-virtualbox)]]<br>
 [[Expanding the GMS to multiple nodes | GMS-System-Expansion]]<br>
