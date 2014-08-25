@@ -106,7 +106,7 @@ genome model build start hcc1395-somatic-wgs-no-sv
 ```
 genome processing-profile list rna-seq
 ```
-[[Images/processing_profile_tutorial/19.jpg]]
+[[Images/processing_profile_tutorial/18.jpg]]
 
 ```
 genome processing-profile describe 2762841
