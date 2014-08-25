@@ -18,3 +18,5 @@ genome model build start refalign-hcc1395-faster
 ```
 
 ##Create a WGS somatic-variation processing profile that drops the SV detection step
+
+##Create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation
