@@ -127,8 +127,8 @@ genome model rna-seq list
 genome model copy hcc1395-normal-rnaseq-ds  name=hcc1395-normal-rnaseq-ds-faster processing_profile=name=rnaseq_faster
 genome model rna-seq list
 ```
-[[Images/processing_profile_tutorial/23.jpg]]
 [[Images/processing_profile_tutorial/24.jpg]]
+[[Images/processing_profile_tutorial/23.jpg]]
 
 ```
 genome model build start hcc1395-normal-rnaseq-ds-faster
