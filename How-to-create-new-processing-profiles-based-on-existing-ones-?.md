@@ -1,9 +1,13 @@
+The GMS has entities called "processing-profiles" which specify the parameters required for running an analysis, think number of threads for alignments, mismatch penalties, base quality cutoffs etc. Processing profiles help to maintain reproducible analysis results. This tutorial runs through the steps needed to create a new processing-profile by modifying existing processing-profiles. It is divided into multiple sections depending on the model-type.
+
 * [How to modify a Reference Alignment processing-profile ?](#ref-align)
 * [How to modify a Somatic Variation processing-profile ?](#somatic-variation)
 * [How to modify an RNASeq processing-profile ?](#rna-seq)
 
 ##<a name="ref-align"></a>Reference-Alignment
 ###How to create a reference-alignment processing profile with modified read aligner parameters ?
+
+First list all the processing-profiles for ref-align models.
 ```
 genome processing-profile list
 genome processing-profile list reference-alignment
@@ -11,12 +15,13 @@ genome processing-profile list reference-alignment
 [[Images/processing_profile_tutorial/1.jpg]]
 [[Images/processing_profile_tutorial/2.jpg]]
 
+Lets try and look at the details of one of the ref-align processing-profiles. You can see the different parameter values using this command.
 ```
 genome processing-profile describe 2635769
 ```
 [[Images/processing_profile_tutorial/3.jpg]]
 
-
+Lets now create a new processing-profile that is based on an existing processing-profile but has different parameters. Here, I've changed the aligner-params to use 10 threads instead of 4 threads from before. Once we've created the processing profile, list the available processing profile to check if the newly added one is in the list.
 ```
 genome processing-profile create reference-alignment --based-on=2635769 --name refalign-test --read-aligner-params="-t 10 -q 5::"
 genome processing-profile list reference-alignment
@@ -24,14 +29,21 @@ genome processing-profile list reference-alignment
 [[Images/processing_profile_tutorial/4.jpg]]
 [[Images/processing_profile_tutorial/5.jpg]]
 
+Just for a sanity check describe the new processing profile and see if it shows the desired changes.
 ```
 genome processing-profile describe refalign-test
 ```
 [[Images/processing_profile_tutorial/6.jpg]]
+
+Now that it looks like we have a new processing profile, lets try to use it. Lets try and create a new model that uses this processing-profile. Instead of creating a model from scratch lets try and create it from an existing model and just change the processing profile. This will copy the rest of the properties from the existing model, such as instrument-data, subject info etc and just update the processing-profile. Genome analysis doesn't have to be hard always, does it?
+ 
+Lets first list all the available reference-alignment models,
 ```
 genome model reference-alignment list
 ```
 [[Images/processing_profile_tutorial/7.jpg]]
+
+Now lets copy an existing model to use the new processing-profile. Once we are done, lets list the models again to see the new model in the list.
 ```
 genome model copy 2891377997 name=refalign-hcc1395-faster processing_profile=name=refalign-test
 genome model reference-alignment list
@@ -40,10 +52,13 @@ genome model reference-alignment list
 [[Images/processing_profile_tutorial/8.jpg]]
 [[Images/processing_profile_tutorial/9.jpg]]
 
+Now its time to see that model in action and start aligning some reads. To do this we need to launch a build of this model like this,
 ```
 genome model build start refalign-hcc1395-faster
 ```
 [[Images/processing_profile_tutorial/10.jpg]]
+
+Once the build is complete you can check the results in the data-directory of the build ! 
 
 
 ##<a name="somatic-variation"></a>Somatic Variation
