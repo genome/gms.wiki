@@ -111,7 +111,7 @@ genome processing-profile list rna-seq
 ```
 genome processing-profile describe 2762841
 ```
-[[Images/processing_profile_tutorial/20.jpg]]
+[[Images/processing_profile_tutorial/19.jpg]]
 
 ```
 genome processing-profile create rna-seq  --based-on='2762841' --name 'rnaseq_faster' --read-aligner-params '-p 8 --bowtie-version=2.0.0-beta7' --expression-params '-p 8'
