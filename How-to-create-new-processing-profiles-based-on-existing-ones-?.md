@@ -44,3 +44,24 @@ genome model build start hcc1395-somatic-wgs-no-sv
 ```
 
 ##Create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation
+```
+genome processing-profile list rna-seq
+```
+
+```
+genome processing-profile describe 2762841
+```
+```
+genome processing-profile create rna-seq  --based-on='2762841' --name 'rnaseq_faster' --read-aligner-params '-p 8 --bowtie-version=2.0.0-beta7' --expression-params '-p 8'
+```
+```
+genome model rna-seq list
+```
+```
+genome model copy hcc1395-normal-rnaseq-ds  name=hcc1395-normal-rnaseq-ds-faster processing_profile=name=rnaseq_faster
+genome model rna-seq list
+```
+```
+genome model build start hcc1395-normal-rnaseq-ds-faster
+```
+
