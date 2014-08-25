@@ -67,39 +67,39 @@ Once the build is complete you can check the results in the data-directory of th
 ```
 genome processing-profile list  somatic-variation
 ```
-[[Images/processing_profile_tutorial/11.jpg]]
+[[Images/processing_profile_tutorial/10.jpg]]
 
 ```
 genome processing-profile describe 2762562
 ```
-[[Images/processing_profile_tutorial/12.jpg]]
+[[Images/processing_profile_tutorial/11.jpg]]
 
 ```
 genome processing-profile create somatic-variation --based-on='2762562' --name 'wgs_somatic_variation_no_sv' --sv-detection-strategy ''
 ```
-[[Images/processing_profile_tutorial/13.jpg]]
+[[Images/processing_profile_tutorial/12.jpg]]
 
 ```
 genome processing-profile list  somatic-variation
 ```
-[[Images/processing_profile_tutorial/14.jpg]]
+[[Images/processing_profile_tutorial/13.jpg]]
 
 ```
 genome model somatic-variation list
 ```
-[[Images/processing_profile_tutorial/15.jpg]]
+[[Images/processing_profile_tutorial/14.jpg]]
 
 ```
 genome model copy c0b6c1929cad485e94dab67f5131f4c5  name=hcc1395-somatic-wgs-no-sv processing_profile=name=wgs_somatic_variation_no_sv
 genome model somatic-variation list
 ```
+[[Images/processing_profile_tutorial/15.jpg]]
 [[Images/processing_profile_tutorial/16.jpg]]
-[[Images/processing_profile_tutorial/17.jpg]]
 
 ```
 genome model build start hcc1395-somatic-wgs-no-sv
 ```
-[[Images/processing_profile_tutorial/18.jpg]]
+[[Images/processing_profile_tutorial/17.jpg]]
 
 ##<a name="rna-seq"></a>RNA-Seq
 ###How to create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation ?
