@@ -29,7 +29,7 @@ genome processing-profile list reference-alignment
 [[Images/processing_profile_tutorial/4.jpg]]
 [[Images/processing_profile_tutorial/5.jpg]]
 
-Just for a sanity check describe the new processing profile and see if it shows the desired changes.
+Just for a sanity check lets describe the new processing profile and see if it shows the desired changes.
 ```
 genome processing-profile describe refalign-test
 ```
