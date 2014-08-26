@@ -163,4 +163,4 @@ To check the status of a build use
 genome model build view $build_id
 ```
 
-`$build_id` is the ID of the build. For more useful gms commands refer to [this page.](https://github.com/genome/gms/wiki/Useful-GMS-Commands) Good luck with your analysis.
+where `$build_id` is the ID of the build. For more useful gms commands refer to [this page.](https://github.com/genome/gms/wiki/Useful-GMS-Commands) Good luck with your analysis.
