@@ -2,7 +2,7 @@ The GMS has entities called "processing-profiles" which specify the parameters r
 
 * [How to modify a Reference Alignment processing-profile](#ref-align)
 * [How to modify a Somatic Variation processing-profile](#somatic-variation)
-* [How to modify an RNASeq processing-profile](#rna-seq)
+* [How to modify an RNA-seq processing-profile](#rna-seq)
 
 ##<a name="ref-align"></a>Reference-Alignment
 ###How to create a reference-alignment processing profile with modified read aligner parameters
