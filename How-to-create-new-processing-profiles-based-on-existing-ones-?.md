@@ -65,32 +65,39 @@ Similar steps are listed below with screenshots for updating the processing prof
 
 ##<a name="somatic-variation"></a>Somatic Variation
 ###How to create a WGS somatic-variation processing profile that drops the SV detection step ?
+Somatic Variation models are used to compare normal and tumor samples and call variants specific to the tumor. This is one of the standard workhorse pipelines of the cancer analysis groups here at TGI.
 
+Lets list all the somatic-variation processing-profiles
 ```
 genome processing-profile list  somatic-variation
 ```
 [[Images/processing_profile_tutorial/10.jpg]]
 
+Lets have a look at the WGS somatic-variation processing profile in detail.
 ```
 genome processing-profile describe 2762562
 ```
 [[Images/processing_profile_tutorial/11.jpg]]
 
+Lets create a new somatic-variation processing profile based on the existing one, lets remove the SV detection step from this one.
 ```
 genome processing-profile create somatic-variation --based-on='2762562' --name 'wgs_somatic_variation_no_sv' --sv-detection-strategy ''
 ```
 [[Images/processing_profile_tutorial/12.jpg]]
 
+Confirm that the new processing-profile was created by listing it.
 ```
 genome processing-profile list  somatic-variation
 ```
 [[Images/processing_profile_tutorial/13.jpg]]
 
+Now lets set up a somatic-variation model to use the new processing profile, lets list all the existing somatic-variation models.
 ```
 genome model somatic-variation list
 ```
 [[Images/processing_profile_tutorial/14.jpg]]
 
+Lets create a new somatic variation model based on an existing model, everything is the same as the existing model except for the processing profile. For the processing profile lets specify the new one that we just created. Once we are done lets list the model that we just created.
 ```
 genome model copy c0b6c1929cad485e94dab67f5131f4c5  name=hcc1395-somatic-wgs-no-sv processing_profile=name=wgs_somatic_variation_no_sv
 genome model somatic-variation list
@@ -98,6 +105,7 @@ genome model somatic-variation list
 [[Images/processing_profile_tutorial/15.jpg]]
 [[Images/processing_profile_tutorial/16.jpg]]
 
+To actually see the model in action run a build of the newly created model. Once the build is done, the results will be in the data-directory of the build.
 ```
 genome model build start hcc1395-somatic-wgs-no-sv
 ```
@@ -105,6 +113,8 @@ genome model build start hcc1395-somatic-wgs-no-sv
 
 ##<a name="rna-seq"></a>RNA-Seq
 ###How to create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation ?
+RNASeq models are used to analyze RNA samples. These models calculate an estimate of transcript expression, detect gene fusions amidst other analysis steps.
+
 ```
 genome processing-profile list rna-seq
 ```
