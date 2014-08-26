@@ -14,6 +14,7 @@
 [[Post processing of Somatic Variation Models | Post-processing-of-Somatic-Variation-Models]]<br>
 
 #### Miscellaneous
+[[Storage required for various test analyses | Storage-required-for-various-test-analyses]]<br>
 [[The GMS compared to conceptually related resources | The-GMS-compared-to-conceptually-related-resources]]<br>
 [[Importing auxillary data such as references, annotations, etc. | Auxiliary-Data-Import]]<br>
 [[Working with GMS virtual machines | Working-with-GMS-virtual-machines-(vagrant-virtualbox)]]<br>
