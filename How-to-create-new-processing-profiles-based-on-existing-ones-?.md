@@ -6,6 +6,7 @@ The GMS has entities called "processing-profiles" which specify the parameters r
 
 ##<a name="ref-align"></a>Reference-Alignment
 ###How to create a reference-alignment processing profile with modified read aligner parameters ?
+The reference-alignment model is typically used to align reads of a sample to a reference genome and call germ line mutations, calculate coverage reports etc. In this example lets try to create a modified processing-profile for a reference alignment model.
 
 First list all the processing-profiles for ref-align models.
 ```
@@ -113,7 +114,7 @@ genome model build start hcc1395-somatic-wgs-no-sv
 
 ##<a name="rna-seq"></a>RNA-Seq
 ###How to create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation ?
-RNASeq models are used to analyze RNA samples. These models calculate an estimate of transcript expression, find splice junctions, detect gene fusions amidst other analysis steps. In this example lets look at how to modify an existing RNASeq processing-profile.
+RNASeq models are used to analyze RNA samples. These models calculate an estimate of transcript expression, find splice junctions, detect gene fusions amidst other analysis steps. In this example lets look at how to create an modified RNASeq processing-profile.
 
 
 Lets first list all existing processing-profiles.
