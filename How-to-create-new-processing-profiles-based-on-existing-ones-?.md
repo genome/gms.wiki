@@ -1,12 +1,12 @@
-The GMS has entities called "processing-profiles" which specify the parameters required for running an analysis, think number of threads for alignments, mismatch penalties, base quality cutoffs etc. Processing profiles help to maintain reproducible analysis results. This tutorial runs through the steps needed to create a new processing-profile by modifying existing processing-profiles. It is divided into multiple sections depending on the model-type.
+The GMS has entities called "processing-profiles" which specify the parameters required for running an analysis.  For example, the number of threads for alignments, mismatch penalties, base quality cutoffs etc. Processing profiles help to maintain reproducible analysis results. This tutorial runs through the steps needed to create a new processing-profile by modifying existing processing-profiles. It is divided into multiple sections depending on the model-type (i.e. different pipelines).
 
-* [How to modify a Reference Alignment processing-profile ?](#ref-align)
-* [How to modify a Somatic Variation processing-profile ?](#somatic-variation)
-* [How to modify an RNASeq processing-profile ?](#rna-seq)
+* [How to modify a Reference Alignment processing-profile](#ref-align)
+* [How to modify a Somatic Variation processing-profile](#somatic-variation)
+* [How to modify an RNASeq processing-profile](#rna-seq)
 
 ##<a name="ref-align"></a>Reference-Alignment
-###How to create a reference-alignment processing profile with modified read aligner parameters ?
-The reference-alignment model is typically used to align reads of a sample to a reference genome and call germ line mutations, calculate coverage reports etc. In this example lets try to create a modified processing-profile for a reference alignment model.
+###How to create a reference-alignment processing profile with modified read aligner parameters
+The reference-alignment model is typically used to align reads of a sample to a reference genome and call germ line mutations, calculate coverage reports, etc. In this example lets try to create a modified processing-profile for a reference alignment model.
 
 First list all the processing-profiles for ref-align models.
 ```
@@ -22,7 +22,7 @@ genome processing-profile describe 2635769
 ```
 [[Images/processing_profile_tutorial/3.jpg]]
 
-Lets now create a new processing-profile that is based on an existing processing-profile but has different parameters. Here, I've changed the aligner-params to use 10 threads instead of 4 threads from before. Once we've created the processing profile, list the available processing profile to check if the newly added one is in the list.
+Lets now create a new processing-profile that is based on an existing processing-profile but has different parameters. Here, I've changed the read-aligner-params to use 10 threads instead of 4 threads from before. Once we've created the processing profile, list the available processing profile to check if the newly added one is in the list.
 ```
 genome processing-profile create reference-alignment --based-on=2635769 --name refalign-test --read-aligner-params="-t 10 -q 5::"
 genome processing-profile list reference-alignment
@@ -30,13 +30,13 @@ genome processing-profile list reference-alignment
 [[Images/processing_profile_tutorial/4.jpg]]
 [[Images/processing_profile_tutorial/5.jpg]]
 
-Just for a sanity check lets describe the new processing profile and see if it shows the desired changes.
+As a sanity check lets describe the new processing profile and see if it shows the desired changes.
 ```
 genome processing-profile describe refalign-test
 ```
 [[Images/processing_profile_tutorial/6.jpg]]
 
-Now that it looks like we have a new processing profile, lets try to use it. Lets try and create a new model that uses this processing-profile. Instead of creating a model from scratch lets try and create it from an existing model and just change the processing profile. This will copy the rest of the properties from the existing model, such as instrument-data, subject info etc and just update the processing-profile. Genome analysis doesn't always  have to be hard does it?
+Now that it looks like we have a new processing profile, lets create a new model that uses it. Instead of creating a model from scratch lets try and create one from an existing model and just change the processing profile. This will copy the rest of the properties from the existing model, such as instrument-data, subject info, etc. and just update the processing-profile. Genome analysis doesn't always have to be hard does it?
  
 Lets first list all the available reference-alignment models,
 ```
@@ -61,12 +61,12 @@ genome model build start refalign-hcc1395-faster
 
 Once the build is complete you can check the results in the data-directory of the build ! 
 
-Similar steps are listed below with screenshots for updating the processing profiles of Somatic Variation models and RNASeq models. As always if you have any questions shoot us an email or even better, open a new issue on our GitHub page !
+Similar steps are listed below with screenshots for updating the processing profiles of Somatic Variation models and RNA-seq models. As always if you have any questions, shoot us an email or even better, open a new issue on the <a href="https://github.com/genome/gms">GMS GitHub page</a>!
 
 
 ##<a name="somatic-variation"></a>Somatic Variation
-###How to create a WGS somatic-variation processing profile that drops the SV detection step ?
-Somatic Variation models are usually used to compare normal and tumor samples and call variants specific to the tumor. This is one of the standard workhorse pipelines of the cancer analysis groups here at TGI. In this example lets look at how we can create a modified processing profile for a somatic variation model based on an existing processing profile. Scroll down when ready !
+###How to create a WGS somatic-variation processing profile that drops the SV detection step
+Somatic Variation models are usually used to compare normal and tumor samples and call variants specific to the tumor. This is one of the standard workhorse pipelines of the cancer analysis groups at the Genome Institute. In this example lets look at how we can create a modified processing profile for a somatic variation model based on an existing processing profile. Scroll down when ready !
 
 Lets first list all the available somatic-variation processing-profiles
 ```
@@ -113,8 +113,8 @@ genome model build start hcc1395-somatic-wgs-no-sv
 [[Images/processing_profile_tutorial/17.jpg]]
 
 ##<a name="rna-seq"></a>RNA-Seq
-###How to create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation ?
-RNASeq models are used to analyze RNA samples. These models calculate an estimate of transcript expression, find splice junctions, detect gene fusions amidst other analysis steps. In this example lets look at how to create an modified RNASeq processing-profile.
+###How to create an rna-seq processing profile that uses additional CPUs for alignment and expression estimation
+RNA-seq models are used to analyze RNA samples. These models calculate an estimate of transcript expression, find splice junctions, detect gene fusions amidst other analysis steps. In this example lets look at how to create an modified RNA-seq processing-profile.
 
 
 Lets first list all existing processing-profiles.
@@ -138,14 +138,14 @@ genome processing-profile create rna-seq  --based-on='2762841' --name 'rnaseq_fa
 [[Images/processing_profile_tutorial/20.jpg]]
 
 
-Now we need to create a model to use this new processing-profile. Lets first list all existing RNAseq models,
+Now we need to create a model to use this new processing-profile. Lets first list all existing RNA-seq models,
 ```
 genome model rna-seq list
 ```
 [[Images/processing_profile_tutorial/21.jpg]]
 
 
-Lets create a new RNASeq model based on the existing one but using the new processing profile. List the models again to verify that the new model was added.
+Lets create a new RNA-seq model based on the existing one but using the new processing profile. List the models again to verify that the new model was added.
 ```
 genome model copy hcc1395-normal-rnaseq-ds  name=hcc1395-normal-rnaseq-ds-faster processing_profile=name=rnaseq_faster
 genome model rna-seq list
