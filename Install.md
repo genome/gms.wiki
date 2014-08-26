@@ -201,7 +201,12 @@ genome model build start "name='hcc1395-tumor-snparray'"
 
 When you start a build, an entry is added to the database and a unique build id will be printed to the screen.  Once this happens, the actual data processing is scheduled to happen in the background, allowing you to continue working at your terminal prompt.  Using the `$build_id` that is printed to the screen you can monitor progress of the analysis status of any build as follows:
 ```bash
-genome model build view $build_id
+genome model build view '$build_id'
+```
+
+Or using the model name to retrieve the same status update as follows:
+```bash
+genome model build view model.name='hcc1395-tumor-snparray'
 ```
 
 To build the WGS tumor, WGS normal, exome tumor, and exome normal data, wait until the above finish, then run:
