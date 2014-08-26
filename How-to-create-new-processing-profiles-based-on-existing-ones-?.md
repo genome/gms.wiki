@@ -164,6 +164,6 @@ To check the status of a build use
 genome model build view $build_id
 ```
 
-where `$build_id` is the ID of the build. For more useful gms commands refer to [this page.](https://github.com/genome/gms/wiki/Useful-GMS-Commands) If you've setup the GMS correctly you will receive an email when your build succeeds with the necessary logs(usually specified with `$GENOME_USER_EMAIL`.)
+where `$build_id` is the ID of the build. For more useful gms commands refer to [this page.](https://github.com/genome/gms/wiki/Useful-GMS-Commands) If you've setup the GMS correctly you will receive an email when your build succeeds with the necessary logs(the email address to receive the reports is usually specified with `$GENOME_USER_EMAIL`.)
 
 Good luck with your analysis !
