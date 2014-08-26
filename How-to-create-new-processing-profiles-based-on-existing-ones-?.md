@@ -66,7 +66,7 @@ Similar steps are listed below with screenshots for updating the processing prof
 
 ##<a name="somatic-variation"></a>Somatic Variation
 ###How to create a WGS somatic-variation processing profile that drops the SV detection step ?
-Somatic Variation models are usually used to compare normal and tumor samples and call variants specific to the tumor. This is one of the standard workhorse pipelines of the cancer analysis groups here at TGI.
+Somatic Variation models are usually used to compare normal and tumor samples and call variants specific to the tumor. This is one of the standard workhorse pipelines of the cancer analysis groups here at TGI. In this example lets look at how we can create a modified processing profile for a somatic variation model. Scroll down when ready !
 
 Lets list all the somatic-variation processing-profiles
 ```
