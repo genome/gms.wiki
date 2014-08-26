@@ -36,7 +36,7 @@ genome processing-profile describe refalign-test
 ```
 [[Images/processing_profile_tutorial/6.jpg]]
 
-Now that it looks like we have a new processing profile, lets try to use it. Lets try and create a new model that uses this processing-profile. Instead of creating a model from scratch lets try and create it from an existing model and just change the processing profile. This will copy the rest of the properties from the existing model, such as instrument-data, subject info etc and just update the processing-profile. Genome analysis doesn't have to be hard always does it?
+Now that it looks like we have a new processing profile, lets try to use it. Lets try and create a new model that uses this processing-profile. Instead of creating a model from scratch lets try and create it from an existing model and just change the processing profile. This will copy the rest of the properties from the existing model, such as instrument-data, subject info etc and just update the processing-profile. Genome analysis doesn't always  have to be hard does it?
  
 Lets first list all the available reference-alignment models,
 ```
