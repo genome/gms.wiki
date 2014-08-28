@@ -1,9 +1,9 @@
 ### Introduction
 For instructions on how to install the GMS within a vagrant/virtualbox virtual machine, refer to the [[installation documentation | Install]].  
 
-A virtual machine (often called the "guest" system) exists within a conceptual sandbox on your physical machine (often called the "host" system).  It shares resources of the host such as CPUs, memory, disk space, etc. with the host operating system.  The hardware within the guest system is therefore fundamentally limited to that available on the host.  The resources available to a virtual machine created using vagrant are configured by a configuration file called the 'vagrantfile'. 
+A virtual machine (often called the "guest" system) exists within a conceptual sandbox on your physical machine (often called the "host" system).  It shares resources such as CPUs, memory, disk space, etc. with the host operating system.  The hardware within the guest system is therefore fundamentally limited to that available on the host.  The resources available to a virtual machine created using vagrant are configured by a configuration file called the 'vagrantfile'. On the GMS this file is named `Vagrantfile.standalone.virtualbox`.
 
-There are many platforms for creating virtual machines.  This documentation describes the use of <a href="https://www.virtualbox.org/">VirtualBox</a> virtual machines.  These virtual machines are automatically created using another platform called <a href="https://www.vagrantup.com/">Vagrant</a>.  Vagrant allows us to fire up a virtual machine automatically at the command line without having to use a graphical user interface, wizards, etc.  It is much faster to configure a virtual machine this way than it would be to manually walk through the process of install Ubuntu on a blank virtual machine.
+There are many platforms for creating virtual machines.  This documentation describes the use of <a href="https://www.virtualbox.org/">VirtualBox</a> virtual machines.  These virtual machines are automatically created using another program called <a href="https://www.vagrantup.com/">Vagrant</a>.  Vagrant allows us to fire up a virtual machine automatically at the command line without having to use a graphical user interface, wizards, etc.  It is much faster to configure a virtual machine this way than it would be to manually walk through the process of installing Ubuntu on a blank virtual machine.
 
 We have no way to predict the resources available on your system.  You should always consider adjusting the resources of your virtual machine based on what you have available on your host system.
 
@@ -16,7 +16,7 @@ git clone https://github.com/genome/gms.git
 cd gms
 ```
 
-You can modify the vagrantfile `Vagrantfile.standalone.virtualbox` to configure host resources used by the virtual machine.  In particular refer to the `--memory` and `--cpus` options in this file.  If you change anything in this file and your virtual machine is already running you must restart it as follows at a terminal session (while within the directory containing your vagrantfile):
+You can modify the vagrantfile `Vagrantfile.standalone.virtualbox` to configure host resources used by the virtual machine.  In particular please refer to the `--memory` and `--cpus` options in this file and adjust these appropriately.  If you change anything in this file and your virtual machine is already running you must restart it as follows at a terminal session (while within the directory containing your vagrantfile):
 ```
 vagrant reload
 ```
