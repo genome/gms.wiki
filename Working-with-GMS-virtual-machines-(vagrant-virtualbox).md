@@ -1,5 +1,5 @@
 ### Introduction
-For instructions on how to install the GMS within a vagrant/virtualbox virtual machine, refer to the installation documentation.  
+For instructions on how to install the GMS within a vagrant/virtualbox virtual machine, refer to the [[installation documentation | Install]].  
 
 Following are some notes on configuring and working with GMS virtual machines
 
