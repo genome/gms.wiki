@@ -1,0 +1,54 @@
+To demonstrate that the GMS can truly be run on external data we will try importing some new data from a public repo and run through the pipelines. To illustrate we will process data from an additional breast cancer cell line as were published in:
+
+Daemen A*, Griffith OL*, Heiser LM, Wang NJ, Enache OM, Sanborn Z, Pepin F, Durinck S, Korkola JE, Griffith M, Hur JS, Huh N, Chung J, Cope L, Fackler MJ, Umbricht C, Sukumar S, Seth P, Sukhatme VP, Jakkula LR, Lu Y, Mills GB, Cho RJ, Collisson E, van’t Veer LJ, Spellman PT, Gray JW. 2013. Modeling precision treatment of breast cancer. Genome Biology. 14:R110.
+http://genomebiology.com/2013/14/10/R110
+
+Two good candidate cell lines (with match tumor/normal) are:
+HCC38/HCC38BL
+HCC1143/HCC1143BL
+
+Both have Exome-seq data for tumor/normal and RNAseq data for tumor. They were sequenced each with a single lane of Illumina GAIIx 2x100bp reads for exome and 2x76 for RNA-seq.
+
+Data were reposited at GEO/SRA and are accessible through the GEO dataset superseries:
+http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48216
+
+RNA subseries + SRA link:
+http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48213
+http://www.ncbi.nlm.nih.gov/sra?term=SRP026537
+
+DNA subseries + SRA link:
+http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48215
+http://www.ncbi.nlm.nih.gov/sra?term=SRP026538
+
+A BioStar tutorial exists on how to download fastq/bam files for individual cell lines from this dataset here:
+https://www.biostars.org/p/111040/
+
+These datasets are substantially smaller (GAIIx vs Hiseq2000 lanes) but otherwise conceptually identical to the HCC1395/BL cell line pair that we used previously for demonstration purposes. Except of course they lack WGS.
+
+NCBI fetch utilities are pre-installed in the sGMS. 
+
+By default, downloading with prefetch goes to /home/ubuntu/ncbi/. There is insufficient space there. A quick fix for this is to simply create a new folder in /opt/ and symlink to it as follows:
+
+```
+mkdir /opt/ncbi/
+ln -s /opt/ncbi/ /home/ubuntu/
+```
+
+Then you can download data with the following commands. Those are the run IDs for the three HCC1143/BL datasets (tumor exome, normal exome, tumor RNAseq).
+
+```
+prefetch -v SRR925765
+prefetch -v SRR925766
+prefetch -v SRR925702
+```
+
+The downloaded sra files can then be converted to fastq format
+
+```
+cd /home/ubuntu/ncbi/public/sra
+fastq-dump --split-files ./SRR925765.sra
+fastq-dump --split-files ./SRR925766.sra
+fastq-dump --split-files ./SRR925702.sra
+```
+
+Once all fastq files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data.
