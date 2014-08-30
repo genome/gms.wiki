@@ -29,14 +29,14 @@ These datasets are substantially smaller (GAIIx vs Hiseq2000 lanes) but otherwis
 
 NCBI fetch utilities are pre-installed in the sGMS. 
 
-By default, downloading with prefetch goes to /home/ubuntu/ncbi/. There is insufficient space there. A quick fix for this is to simply create a new folder in /opt/ and symlink to it as follows:
+By default, downloading with prefetch is set to /home/ubuntu/ncbi/. There is insufficient space there. A quick fix for this is to simply create a new folder in /opt/ and symlink to it as follows:
 
 ```
 mkdir /opt/ncbi/
 ln -s /opt/ncbi/ /home/ubuntu/
 ```
 
-Then you can download data with the following commands. Those are the run IDs for the three HCC1143/BL datasets (tumor exome, normal exome, tumor RNAseq).
+Then you can download data with the ncbi `prefetch` command. The run IDs for the three HCC1143/HCC1143BL datasets are SRR925765, SRR925766, and SRR925702 for tumor exome, normal exome and tumor RNAseq respectively.
 
 ```
 prefetch -v SRR925765
