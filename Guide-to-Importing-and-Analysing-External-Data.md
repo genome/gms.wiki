@@ -61,4 +61,4 @@ gmt picard fastq-to-sam --fastq=SRR925766_1.fastq --fastq2=SRR925766_2.fastq --o
 gmt picard fastq-to-sam --fastq=SRR925702_1.fastq --fastq2=SRR925702_2.fastq --output=SRR925702.bam --quality-format=Standard --sample-name=HCC1143_RNA
 ```
 
-Once all fastq files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data.
+Once all bam files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data.
