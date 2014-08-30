@@ -15,8 +15,8 @@ Data were reposited at GEO/SRA and are accessible through the GEO dataset supers
 http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48216
 
 RNA subseries + SRA link:
-http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48213
-http://www.ncbi.nlm.nih.gov/sra?term=SRP026537
+* http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48213
+* http://www.ncbi.nlm.nih.gov/sra?term=SRP026537
 
 DNA subseries + SRA link:
 http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48215
