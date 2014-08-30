@@ -53,4 +53,10 @@ fastq-dump --outdir /opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR92
 fastq-dump --outdir /opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR925702.sra
 ```
 
+Convert fastq files to unaligned bam format as expected by the GMS:
+```
+cd /opt/fastq/
+java -Xmx2g -jar picard-tools-1.118/SamToFastq.jar FASTQ=SRR925702_1.fastq FASTQ2=SRR925702_2.fastq OUTPUT=SRR925702.bam
+```
+
 Once all fastq files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data.
