@@ -57,6 +57,9 @@ Convert fastq files to unaligned bam format as expected by the GMS:
 ```
 cd /opt/fastq/
 java -Xmx2g -jar picard-tools-1.118/SamToFastq.jar FASTQ=SRR925702_1.fastq FASTQ2=SRR925702_2.fastq OUTPUT=SRR925702.bam
+
+gmt picard fastq-to-sam fastq=SRR925702_1.fastq fastq2=SRR925702_2.fastq output=SRR925702.bam --quality-format=Standard --sample-name=HCC1143_RNA
+
 ```
 
 Once all fastq files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data.
