@@ -34,7 +34,9 @@ mkdir /opt/ncbi/
 ln -s /opt/ncbi/ /home/ubuntu/
 ```
 
- The run IDs for the three HCC1143/HCC1143BL datasets are SRR925765, SRR925766, and SRR925702 for tumor exome, normal exome and tumor RNAseq respectively. Individual run record pages can be found here. 
+The run IDs for the three HCC1143/HCC1143BL datasets are SRR925765, SRR925766, and SRR925702 for tumor exome, normal exome and tumor RNAseq respectively. Individual run record pages can be found here:
+* http://www.ncbi.nlm.nih.gov/sra/SRX317772
+
 
 
 With these run IDs you can download data using the ncbi `prefetch` command.
