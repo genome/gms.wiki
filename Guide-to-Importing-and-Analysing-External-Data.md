@@ -67,5 +67,5 @@ gmt picard fastq-to-sam --fastq=/opt/fastq/SRR925702_1.fastq --/opt/fastq/fastq2
 Once all bam files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data. One strategy would be to simply copy the sample commands from the [Beginner's Guide to Data Import](Beginner's-Guide-to-Data-Import) and modify appropriately for this new data set.
 
 ```
-cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/bam/
+cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/bam/import-hcc1143-data.sh
 ```
