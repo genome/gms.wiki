@@ -1,7 +1,7 @@
 To demonstrate that the GMS can truly be run on external data we will try importing some new data from a public repo and run through the pipelines. 
 
 ```
-./prime-system.pl --data=none --low_resources --memory=60GB --sync=tarball
+/opt/src/gms/setup/prime-system.pl --data=none --low_resources --memory=60GB --sync=tarball
 ```
 
 To illustrate we will process data from an additional breast cancer cell line as were published in:
