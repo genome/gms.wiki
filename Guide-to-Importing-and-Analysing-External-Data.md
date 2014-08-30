@@ -64,4 +64,6 @@ gmt picard fastq-to-sam --fastq=SRR925766_1.fastq --fastq2=SRR925766_2.fastq --o
 gmt picard fastq-to-sam --fastq=SRR925702_1.fastq --fastq2=SRR925702_2.fastq --output=SRR925702.bam --quality-format=Standard --sample-name=HCC1143_RNA
 ```
 
-Once all bam files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data.
+Once all bam files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data. One strategy would be to simply copy the sample commands from the [Beginner's-Guide-to-Data-Import](Beginner's-Guide-to-Data-Import)
+
+/opt/src/gms/downsampled-demo-data/example-import-data.sh
