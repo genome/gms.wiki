@@ -14,13 +14,13 @@ Both have Exome-seq data for tumor/normal and RNAseq data for tumor. They were s
 Data were deposited at GEO/SRA and are accessible through the GEO dataset superseries:
 http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48216
 
-RNA subseries + SRA link:
-* http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48213
-* http://www.ncbi.nlm.nih.gov/sra?term=SRP026537
-
 DNA subseries + SRA link:
 * http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48215
 * http://www.ncbi.nlm.nih.gov/sra?term=SRP026538
+
+RNA subseries + SRA link:
+* http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48213
+* http://www.ncbi.nlm.nih.gov/sra?term=SRP026537
 
 A BioStar tutorial exists on how to download fastq/bam files for individual cell lines from this dataset here:
 https://www.biostars.org/p/111040/
