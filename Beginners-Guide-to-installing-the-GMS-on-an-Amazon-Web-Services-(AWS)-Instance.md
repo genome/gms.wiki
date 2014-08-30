@@ -110,7 +110,7 @@ cd /opt/src/gms
 [[Images/aws_tutorial/38.png]]
 
 
-Run the priming script.
+Run the priming script. Make sure to set --memory equal to the memory of the AWS instance type you chose.
 ```
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=32gb
 ```
