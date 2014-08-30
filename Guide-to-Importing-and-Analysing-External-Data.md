@@ -58,14 +58,14 @@ fastq-dump --outdir /opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR92
 
 Fastq files should be converted to unaligned bam format as expected by the GMS. This can be done using the Genome Model Tool for Picard as follows:
 ```
-cd /opt/fastq/
-gmt picard fastq-to-sam --fastq=SRR925765_1.fastq --fastq2=SRR925765_2.fastq --output=SRR925765.bam --quality-format=Standard --sample-name=HCC1143_DNA
-gmt picard fastq-to-sam --fastq=SRR925766_1.fastq --fastq2=SRR925766_2.fastq --output=SRR925766.bam --quality-format=Standard --sample-name=HCC1143BL_DNA
-gmt picard fastq-to-sam --fastq=SRR925702_1.fastq --fastq2=SRR925702_2.fastq --output=SRR925702.bam --quality-format=Standard --sample-name=HCC1143_RNA
+mkdir /opt/bam/
+gmt picard fastq-to-sam --fastq=/opt/fastq/SRR925765_1.fastq --fastq2=/opt/fastq/SRR925765_2.fastq --output=/opt/bam/SRR925765.bam --quality-format=Standard --sample-name=HCC1143_DNA
+gmt picard fastq-to-sam --fastq=/opt/fastq/SRR925766_1.fastq --fastq2=/opt/fastq/SRR925766_2.fastq --output=/opt/bam/SRR925766.bam --quality-format=Standard --sample-name=HCC1143BL_DNA
+gmt picard fastq-to-sam --fastq=/opt/fastq/SRR925702_1.fastq --/opt/fastq/fastq2=SRR925702_2.fastq --output=/opt/bam/SRR925702.bam --quality-format=Standard --sample-name=HCC1143_RNA
 ```
 
 Once all bam files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data. One strategy would be to simply copy the sample commands from the [Beginner's Guide to Data Import](Beginner's-Guide-to-Data-Import) and modify appropriately for this new data set.
 
 ```
-cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/fastq/
+cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/bam/
 ```
