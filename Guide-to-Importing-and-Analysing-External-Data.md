@@ -19,8 +19,8 @@ RNA subseries + SRA link:
 * http://www.ncbi.nlm.nih.gov/sra?term=SRP026537
 
 DNA subseries + SRA link:
-http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48215
-http://www.ncbi.nlm.nih.gov/sra?term=SRP026538
+* http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48215
+* http://www.ncbi.nlm.nih.gov/sra?term=SRP026538
 
 A BioStar tutorial exists on how to download fastq/bam files for individual cell lines from this dataset here:
 https://www.biostars.org/p/111040/
