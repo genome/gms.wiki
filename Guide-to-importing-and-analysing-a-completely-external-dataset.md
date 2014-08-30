@@ -46,9 +46,9 @@ The downloaded sra files can then be converted to fastq format
 
 ```
 mkdir /opt/fastq
-fastq-dump --outdir=/opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR925765.sra
-fastq-dump --outdir=/opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR925766.sra
-fastq-dump --outdir=/opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR925702.sra
+fastq-dump --outdir /opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR925765.sra
+fastq-dump --outdir /opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR925766.sra
+fastq-dump --outdir /opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR925702.sra
 ```
 
 Once all fastq files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data.
