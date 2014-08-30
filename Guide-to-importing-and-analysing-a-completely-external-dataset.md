@@ -1,8 +1,4 @@
-To demonstrate that the GMS can truly be run on external data we will try importing some new data from a public repo and run through the pipelines. 
-
-```
-/opt/src/gms/setup/prime-system.pl --data=none --low_resources --memory=60GB --sync=tarball
-```
+To demonstrate that the GMS can truly be run on external data we will try importing some new data from a public repo and run through the pipelines. Before continuing you must have an installed version of the GMS (see [Installation-Types-Overview](https://github.com/genome/gms/wiki/Installation-Types-Overview) for options) and already run the `./setup/prime-system.pl` command as documented in the installation [instructions](https://github.com/genome/gms/wiki/Install) or use the <a href="https://github.com/genome/gms/wiki/Quick-VM-Tour">Pre-configured Virtual Machine</a>.
 
 To illustrate we will process data from an additional breast cancer cell line as were published in:
 
