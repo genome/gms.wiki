@@ -1,4 +1,4 @@
-To demonstrate that the GMS can truly be run on external data we will try importing some new data from a public repo and run through the GMS pipelines. To proceed you must have an installed version of the GMS (see [Installation Types](Installation-Types-Overview) for options) and already run the `./setup/prime-system.pl` command as documented in the installation [instructions](https://github.com/genome/gms/wiki/Install) or use the <a href="https://github.com/genome/gms/wiki/Quick-VM-Tour">Pre-configured Virtual Machine</a>. We completed the following tutorial on an AWS instance of the i2.2xlarge type.
+To demonstrate that the GMS can be run on external data we will import some completely new data from a public repo and run through the GMS pipelines. To proceed you must have an installed version of the GMS (see [Installation Types](Installation-Types-Overview) for options) and have already run the `./setup/prime-system.pl` command as documented in the installation [instructions](https://github.com/genome/gms/wiki/Install) or use the <a href="https://github.com/genome/gms/wiki/Quick-VM-Tour">Pre-configured Virtual Machine</a>. We completed the following tutorial on an AWS instance of the i2.2xlarge type.
 
 To illustrate we will process data from an additional breast cancer cell line that was reported in:
 
@@ -23,7 +23,7 @@ RNA subseries + SRA link:
 A BioStar tutorial exists on how to download fastq/bam files for individual cell lines from this dataset here:
 https://www.biostars.org/p/111040/
 
-These datasets are substantially smaller (GAIIx vs Hiseq2000 lanes) but otherwise conceptually identical to the HCC1395/HCC1395BL cell line pair that we used previously for demonstration purposes. Except of course they lack WGS.
+These datasets are substantially smaller (GAIIx vs Hiseq2000 lanes) but otherwise conceptually similar to the HCC1395/HCC1395BL cell line pair that we used previously for demonstration purposes. Except of course they lack WGS.
 
 NCBI fetch utilities are pre-installed in the sGMS. 
 
@@ -56,7 +56,7 @@ fastq-dump --outdir /opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR92
 fastq-dump --outdir /opt/fastq/ --split-files /home/ubuntu/ncbi/public/sra/SRR925702.sra
 ```
 
-Fastq files should be converted to unaligned bam format as expected by the GMS. This can be done using the Genome Model Tool for Picard as follows:
+Fastq files can be converted to unaligned bam format as expected by the GMS. This can be done using the Genome Model Tool for Picard as follows:
 ```
 mkdir /opt/bam/
 gmt picard fastq-to-sam --fastq=/opt/fastq/SRR925765_1.fastq --fastq2=/opt/fastq/SRR925765_2.fastq --output=/opt/bam/SRR925765_1.bam --quality-format=Standard --sample-name=HCC1143_DNA
@@ -76,7 +76,7 @@ You can now follow the data import tutorial to add new data. This will require m
 cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/bam/import-hcc1143-data.sh
 ```
 
-To create the required models and start appropriate models you can use `genome model clin-seq advise` and follow the instructions. First, use the common name to identify sample IDs for HCC1143. Then run again, specifying those sample ids. Follow the prompts to define models and start builds.
+To create the required models and start appropriate builds you can use `genome model clin-seq advise` and follow the instructions. First, use the common name to identify sample IDs for HCC1143. Then run again, specifying those sample ids. Follow the prompts to define models and start builds. Depending on the resources of your hardware you may need to first run the two reference alignment builds (wait for completion), then exome somatic variation (wait for completion), then RNAseq (wait for completion), and finally clin-seq.
 
 ```
 genome model clin-seq advise  --allow-imported --individual='common_name=HCC1143'
