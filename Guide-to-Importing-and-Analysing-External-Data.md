@@ -64,8 +64,20 @@ gmt picard fastq-to-sam --fastq=/opt/fastq/SRR925766_1.fastq --fastq2=/opt/fastq
 gmt picard fastq-to-sam --fastq=/opt/fastq/SRR925702_1.fastq --/opt/fastq/fastq2=SRR925702_2.fastq --output=/opt/bam/SRR925702_1.bam --quality-format=Standard --sample-name=HCC1143_RNA
 ```
 
+Now that bam files have been created, you may wish to recover some disk space by cleaning up fastq and sra files:
+```
+rm -r /opt/fastq/
+rm -r /home/ubuntu/ncbi/public/sra/
+```
+
 Once all bam files have been created you can follow the data import tutorial to add new data. This will required modifying some commands and meta-data. One strategy would be to simply copy the sample commands from the [Beginner's Guide to Data Import](Beginner's-Guide-to-Data-Import) and modify appropriately for this new data set.
 
 ```
 cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/bam/import-hcc1143-data.sh
+```
+
+To start create the required models and start appropriate models you can use `genome model clin-seq advise` and follow the instructions. First, use the common name to identify sample IDs for HCC1143:
+
+```
+genome model clin-seq advise  --individual='common_name=HCC1143'
 ```
