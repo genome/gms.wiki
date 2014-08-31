@@ -109,9 +109,10 @@ genome individual list "name='$INDIVIDUAL'"
 ```
 
 ####Add samples to the system
-[1] DNA from tumor tissue : HCC1143_DNA
-[2] DNA from normal tissue : HCC1143BL_DNA
-[3] RNA from tumor tissue : HCC1143_RNA
+
+1. DNA from tumor tissue : HCC1143_DNA
+2. DNA from normal tissue : HCC1143BL_DNA
+3. RNA from tumor tissue : HCC1143_RNA
 
 The essential characteristics of each sample are:
 - extraction type: either "genomic dna" or "rna"
@@ -161,7 +162,7 @@ genome sample list "source.name='$INDIVIDUAL' and common_name like '%tumor'"
 - Each sample will have one or more libraries of DNA fragments in the system.
 - A library represents a specific set of DNA fragments, with expected fragment size, and possibly stranding data (for RNA).
 - One library of tumor DNA was used for exome sequencing. One library of normal DNA was used for exome sequencing. One library of tumor RNA was used for RNA-seq.
-NOTE: From the GEO sample page for library construction we can learn that the targeted library insert size was 150bp.
+- NOTE: From the GEO sample page for library construction we can learn that the targeted library insert size was 150bp.
 
 ```
 CAPTURE_LIBRARY_TUMOR='HCC1143-capture-lib1'
