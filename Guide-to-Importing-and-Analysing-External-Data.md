@@ -239,6 +239,6 @@ genome instrument-data list imported "sample.patient.common_name='HCC1143' and s
 To create the required models and start appropriate builds you can use `genome model clin-seq advise` and follow the instructions. First, use the common name to identify sample IDs for HCC1143. Then run again, specifying those sample ids. Follow the prompts to define models and start builds. Depending on the resources of your hardware you may need to first run the two reference alignment builds (wait for completion), then exome somatic variation (wait for completion), then RNAseq (wait for completion), and finally clin-seq.
 
 ```
-genome model clin-seq advise  --allow-imported --individual='common_name=HCC1143'
+genome model clin-seq advise --allow-imported --individual='common_name=HCC1143'
 genome model clin-seq advise --allow-imported --individual='common_name=HCC1143' --samples='id in [b5926e79060f41ca8a3ac3ddcdf7acbe,b6c71f0fb66e40939822c7433601da3b,5deb2f53bc404249b6816c7d8b2fd2a8]'
 ```
