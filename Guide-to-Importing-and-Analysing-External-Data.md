@@ -1,5 +1,7 @@
 To demonstrate that the GMS can be run on external data we will import some completely new data from a public repo and run through the GMS pipelines. To proceed you must have an installed version of the GMS (see [Installation Types](Installation-Types-Overview) for options) and have already run the `./setup/prime-system.pl` command as documented in the installation [instructions](https://github.com/genome/gms/wiki/Install) or use the <a href="https://github.com/genome/gms/wiki/Quick-VM-Tour">Pre-configured Virtual Machine</a>. We completed the following tutorial on an AWS instance of the i2.2xlarge type.
 
+###An external data set from GEO/SRA
+
 To illustrate we will process data from an additional breast cancer cell line that was reported in:
 
 Daemen A*, Griffith OL*, Heiser LM, Wang NJ, Enache OM, Sanborn Z, Pepin F, Durinck S, Korkola JE, Griffith M, Hur JS, Huh N, Chung J, Cope L, Fackler MJ, Umbricht C, Sukumar S, Seth P, Sukhatme VP, Jakkula LR, Lu Y, Mills GB, Cho RJ, Collisson E, van’t Veer LJ, Spellman PT, Gray JW. 2013. Modeling precision treatment of breast cancer. Genome Biology. 14:R110.
