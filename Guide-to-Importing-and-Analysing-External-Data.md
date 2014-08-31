@@ -76,8 +76,9 @@ Once all bam files have been created you can follow the data import tutorial to 
 cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/bam/import-hcc1143-data.sh
 ```
 
-To start create the required models and start appropriate models you can use `genome model clin-seq advise` and follow the instructions. First, use the common name to identify sample IDs for HCC1143:
+To start create the required models and start appropriate models you can use `genome model clin-seq advise` and follow the instructions. First, use the common name to identify sample IDs for HCC1143. Then run again, specifying those sample ids. Follow the prompts to define models and start builds.
 
 ```
-genome model clin-seq advise  --individual='common_name=HCC1143'
+genome model clin-seq advise  --allow-imported --individual='common_name=HCC1143'
+genome model clin-seq advise --allow-imported --individual='common_name=HCC1143' --samples='id in [b5926e79060f41ca8a3ac3ddcdf7acbe,b6c71f0fb66e40939822c7433601da3b,5deb2f53bc404249b6816c7d8b2fd2a8]'
 ```
