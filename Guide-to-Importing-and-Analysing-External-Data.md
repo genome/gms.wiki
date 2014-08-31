@@ -80,7 +80,7 @@ You can now follow the data import tutorial to add new data. This will require m
 cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/bam/import-hcc1143-data.sh
 ```
 
-Alternatively, you can review our version of the [import script for HCC1143 data](https://github.com/genome/gms/blob/ubuntu-12.04/demo-data/import-hcc1143-data.sh). 
+Alternatively, you can review our modified version of the [import script for HCC1143 data](https://github.com/genome/gms/blob/ubuntu-12.04/demo-data/import-hcc1143-data.sh) or simply run it from `/opt/src/gms/demo-data/import-hcc1143-data.sh`. 
 
 ###Analyzing the imported data
 
