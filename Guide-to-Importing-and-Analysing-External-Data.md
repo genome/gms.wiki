@@ -4,8 +4,8 @@ To demonstrate that the GMS can be run on external data we will import some comp
 
 To illustrate we will process data from an additional breast cancer cell line that was reported in:
 
-Daemen A*, Griffith OL*, Heiser LM, Wang NJ, Enache OM, Sanborn Z, Pepin F, Durinck S, Korkola JE, Griffith M, Hur JS, Huh N, Chung J, Cope L, Fackler MJ, Umbricht C, Sukumar S, Seth P, Sukhatme VP, Jakkula LR, Lu Y, Mills GB, Cho RJ, Collisson E, van’t Veer LJ, Spellman PT, Gray JW. 2013. Modeling precision treatment of breast cancer. Genome Biology. 14:R110.
-http://genomebiology.com/2013/14/10/R110
+Daemen A*, Griffith OL*, 2013. Modeling precision treatment of breast cancer. <a href="http://genomebiology.com/2013/14/10/R110">Genome Biology. 14:R110</a>.
+
 
 A good pair of candidate cell lines (with match tumor/normal) are HCC1143/HCC1143BL.
 
