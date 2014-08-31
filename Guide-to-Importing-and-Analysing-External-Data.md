@@ -80,6 +80,8 @@ You can now follow the data import tutorial to add new data. This will require m
 cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/bam/import-hcc1143-data.sh
 ```
 
+Alternatively, you can review our version of the [import script for HCC1143 data](https://github.com/genome/gms/blob/ubuntu-12.04/demo-data/import-hcc1143-data.sh). 
+
 ###Analyzing the imported data
 
 To create the required models and start appropriate builds you can use `genome model clin-seq advise` and follow the instructions. First, use the common name to identify sample IDs for HCC1143. Then run again, specifying those sample ids. Follow the prompts to define models and start builds. Depending on the resources of your hardware you may need to first run the two reference alignment builds (wait for completion), then exome somatic variation (wait for completion), then RNAseq (wait for completion), and finally clin-seq.
