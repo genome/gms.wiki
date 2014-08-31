@@ -2,14 +2,7 @@ To demonstrate that the GMS can be run on external data we will import some comp
 
 ###Downloading an external data set from GEO/SRA
 
-To illustrate we will process data from an additional breast cancer cell line that was reported in:
-
-Daemen A*, Griffith OL*, 2013. Modeling precision treatment of breast cancer. <a href="http://genomebiology.com/2013/14/10/R110">Genome Biology. 14:R110</a>.
-
-
-A good pair of candidate cell lines (with match tumor/normal) are HCC1143/HCC1143BL.
-
-Exome-seq data are available for both tumor/normal and RNAseq data for tumor. They were sequenced each with a single lane of Illumina GAIIx 2x100bp reads for exome and 2x76bp reads for RNA-seq.
+To illustrate we will process data from an additional breast cancer cell line that was reported in: Daemen A*, Griffith OL*, 2013. Modeling precision treatment of breast cancer. <a href="http://genomebiology.com/2013/14/10/R110">Genome Biology. 14:R110</a>. A good pair of candidate cell lines (with match tumor/normal) are HCC1143/HCC1143BL. Exome-seq data are available for both tumor/normal and RNAseq data for tumor. They were sequenced each with a single lane of Illumina GAIIx 2x100bp reads for exome and 2x76bp reads for RNA-seq.
 
 Data were deposited at GEO/SRA and are accessible through the GEO dataset superseries:
 http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48216
