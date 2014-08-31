@@ -71,7 +71,7 @@ You can now follow the data import tutorial to add new data. This will require m
 cp /opt/src/gms/downsampled-demo-data/example-import-data.sh /opt/bam/import-hcc1143-data.sh
 ```
 
-Alternatively, you can review our modified version of the [import script for HCC1143 data](https://github.com/genome/gms/blob/ubuntu-12.04/demo-data/import-hcc1143-data.sh) or simply run it from `/opt/src/gms/demo-data/import-hcc1143-data.sh`. 
+Alternatively, you can review our modified version of the [import script for HCC1143 data](https://github.com/genome/gms/blob/ubuntu-12.04/demo-data/import-hcc1143-data.sh) or simply run it from `/opt/src/gms/demo-data/import-hcc1143-data.sh`. The following sections walk you through the changes we made to the import commands. A helper script to generate these commands automatically from a spreadsheet-format file is under development.
 
 ####First, set the instrument data directory to where bam files were downloaded
 ```
