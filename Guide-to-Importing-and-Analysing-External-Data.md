@@ -20,9 +20,7 @@ https://www.biostars.org/p/111040/
 
 These datasets are substantially smaller (GAIIx vs Hiseq2000 lanes) but otherwise conceptually similar to the HCC1395/HCC1395BL cell line pair that we used previously for demonstration purposes. Except of course they lack WGS.
 
-NCBI fetch utilities are pre-installed in the sGMS. 
-
-By default, downloading with prefetch is set to /home/ubuntu/ncbi/. There is insufficient space there. A quick fix for this is to simply create a new folder in /opt/ and symlink to it as follows:
+NCBI fetch utilities are pre-installed in the sGMS. By default, downloading with prefetch is set to /home/ubuntu/ncbi/. There is insufficient space there. A quick fix for this is to simply create a new folder in /opt/ and symlink to it as follows:
 
 ```
 mkdir /opt/ncbi/
