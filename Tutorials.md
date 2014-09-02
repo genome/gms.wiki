@@ -8,7 +8,7 @@
 [[Guide to Importing and Analyzing External Data | Guide-to-Importing-and-Analyzing-External-Data]]  
 [[Explore Useful GMS Commands | Useful-GMS-Commands]]<br>
 [[Sharing GMS results using an Amazon AWS Instance | Sharing-GMS-results-using-an-Amazon-AWS-Instance]]<br>
-[[How to create new processing profiles based on existing ones ? | How-to-create-new-processing-profiles-based-on-existing-ones-?]]
+[[How to create new processing profiles | How-to-create-new-processing-profiles]]
 
 ###Presentations
 [[Genome Model Basics | Genome-Model-Basics]]
