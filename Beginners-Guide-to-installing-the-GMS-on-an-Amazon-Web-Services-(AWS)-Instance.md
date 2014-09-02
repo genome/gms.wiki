@@ -36,7 +36,7 @@ Click "Next" to Add Storage. The default options for storage work fine.
 Click "Next" to Create Tags for the instance, this helps track usage metrics later. For example, you might create key-value pairs like: "instance_type"="i2.2xlarge" and "ami_name"="SGMS_INSTALL_V3".
 [[Images/aws_tutorial/11.png]]
 
-Click "Next" to create a new security group. The default settings will be sufficient for demonstration purposes. However, if you plan to import your own data it is STRONGLY RECOMMENDED that you CONSULT WITH A SECURITY PROFESSIONAL to set up your instance with appropriate security.
+Click "Next" to create a new security group. The default settings will be sufficient for demonstration purposes. To open make the GMS webviewer publicly accessible you can read about [Sharing GMS results using an Amazon AWS Instance](Sharing-GMS-results-using-an-Amazon-AWS-Instance). However, if you plan to import your own data it is STRONGLY RECOMMENDED that you CONSULT WITH A SECURITY PROFESSIONAL to set up your instance with appropriate security.
 [[Images/aws_tutorial/12.png]]
 
 Review the details of the instance to be launched and hit 'Launch' once you are ready.
