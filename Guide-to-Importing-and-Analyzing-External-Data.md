@@ -64,7 +64,7 @@ samtools view -b -o /opt/bam/SRR925766_1.bam <(sam-dump /home/ubuntu/ncbi/public
 samtools view -b -o /opt/bam/SRR925702_1.bam <(sam-dump /home/ubuntu/ncbi/public/sra/SRR925702.sra)
 ```
 
-Now that all bam files have been created, you may wish to recover some disk space by cleaning up fastq and sra files:
+Once all bam files have been created, you may wish to recover some disk space by cleaning up fastq and sra files:
 ```
 rm -r /opt/fastq/
 rm -r /home/ubuntu/ncbi/public/sra/
