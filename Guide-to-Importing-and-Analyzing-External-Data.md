@@ -57,6 +57,13 @@ gmt picard fastq-to-sam --fastq=/opt/fastq/SRR925766_1.fastq --fastq2=/opt/fastq
 gmt picard fastq-to-sam --fastq=/opt/fastq/SRR925702_1.fastq --/opt/fastq/fastq2=SRR925702_2.fastq --output=/opt/bam/SRR925702_1.bam --quality-format=Standard --sample-name=HCC1143_RNA
 ```
 
+Alternatively, you can convert directly from sra to bam format with commands like:
+```
+samtools view -b -o /opt/bam/SRR925765_1.bam <(sam-dump /home/ubuntu/ncbi/public/sra/SRR925765.sra)
+samtools view -b -o /opt/bam/SRR925766_1.bam <(sam-dump /home/ubuntu/ncbi/public/sra/SRR925766.sra)
+samtools view -b -o /opt/bam/SRR925702_1.bam <(sam-dump /home/ubuntu/ncbi/public/sra/SRR925702.sra)
+```
+
 Now that all bam files have been created, you may wish to recover some disk space by cleaning up fastq and sra files:
 ```
 rm -r /opt/fastq/
