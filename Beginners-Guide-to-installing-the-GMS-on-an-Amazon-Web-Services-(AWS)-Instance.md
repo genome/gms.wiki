@@ -85,7 +85,7 @@ make
 Enter the password for the 'ubuntu' user. By default we have set this password to 'sgms'. If you wish to change this password you can use the `passwd` command and follow the prompts. CHANGING YOUR PASSWORD IS STRONGLY RECOMMENDED.
 [[Images/aws_tutorial/35.png]]
 
-Wait for the install to complete, it takes ~1 hour with good network speeds(~10 Mbps).
+Wait for the install to complete, it takes ~30 minutes with good network speeds(~10 Mbps).
 [[Images/aws_tutorial/36.png]]
 
 Logout and log back in once the install is complete. This can be done by issuing an `exit` or `logout` command in the terminal and then logging in again (remembering to use your own IP address).
@@ -110,7 +110,7 @@ cd /opt/src/gms
 [[Images/aws_tutorial/38.png]]
 
 
-Run the priming script. Make sure to set --memory equal to the memory of the AWS instance type you chose.
+Run the priming script. Make sure to set --memory and --cpus equal to the memory and number of cpus of the AWS instance type you chose.
 ```
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=32gb
 ```
