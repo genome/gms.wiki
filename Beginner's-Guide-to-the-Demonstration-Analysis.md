@@ -130,5 +130,5 @@ Or you can view the build summary where the 'Data Directory' will be listed near
 genome model build view model.name='hcc1395-clinseq'
 ```
 
-Furthermore, if you have access to a GUI environment you could open the [[GMS Web Viewer | Beginner's-Guide-to-the-GMS-Web-Viewer]] in your internet browser.  Additional commands to help you browse results can also be found in the [[Useful GMS Commands tutorial| Useful-GMS-Commands]]
+Furthermore, if you have access to a GUI environment you could open the [[GMS Web Viewer | Beginner's-Guide-to-the-GMS-Web-Viewer]] in your internet browser.  Additional commands to help you browse results can also be found in the [[Useful GMS Commands tutorial| Useful-GMS-Commands]].  Finally a detailed description of where to find important results file for various pipelines (including example paths) can be found in the [[Location and decription of results files page | Location-and-description-of-results-files-in-GMS-pipelines]].
 
