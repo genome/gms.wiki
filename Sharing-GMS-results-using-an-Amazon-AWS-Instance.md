@@ -53,11 +53,13 @@ A detailed description of result files in this build and the other build types c
 <a href="https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines">Location and description of results files in GMS pipelines</a>
 
 ### Configuring GMS to use your public domain name
-Some GMS build results contain links to data hosted through the GMS webviewer. This allows (for example) the creation of IGV session files with resource paths to bam files hosted through the web server. This can be very convenient for sharing/accessing data remotely. To configure the GMS to link to web-served files edit the following environment variables in `/etc/genome.conf` from localhost to the appropriate public domain name. WARNING: BE VERY CAREFUL TO CONSIDER THE SECURITY/SENSITIVITY OF YOUR DATA BEFORE EXPOSING IT TO THE WWW IN THIS MANNER.
+Some GMS build results contain links to data hosted through the GMS webviewer. This allows (for example) the creation of IGV session files with resource paths to bam files hosted through the web server. This can be convenient for sharing/accessing data remotely. To configure the GMS to link to web-served files edit the following environment variables in `/etc/genome.conf` from localhost to the appropriate public domain name. WARNING: BE VERY CAREFUL TO CONSIDER THE SECURITY/SENSITIVITY OF YOUR DATA BEFORE EXPOSING IT TO THE WWW IN THIS MANNER.
 
+```
 export GENOME_SYS_SERVICES_SEARCH_URL='http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com'
 export GENOME_SYS_SERVICES_WEB_VIEW_URL='http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com'
 export GENOME_SYS_SERVICES_FILES_URL='http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com'
+```
 
 ### Allowing SSH access to the GMS instance so that users can log in with a terminal session
 In order to allow users to log into your GMS instance and use command line GMS commands to perform analyses or explore existing results, you will need to do two things.  
