@@ -234,6 +234,8 @@ genome model clin-seq advise --allow-imported --individual='common_name=HCC1143'
 genome model clin-seq advise --allow-imported --individual='common_name=HCC1143' --samples='id in [b5926e79060f41ca8a3ac3ddcdf7acbe,b6c71f0fb66e40939822c7433601da3b,5deb2f53bc404249b6816c7d8b2fd2a8]'
 ```
 
+### Visualizing the results
+
 The results of our own run-through of this tutorial are currently live in this AWS instance:
 http://ec2-54-218-91-201.us-west-2.compute.amazonaws.com/opt/gms/9WVAL60/fs/9WVAL60/info/model_data/1e1a73674e1e4e6082cab7a5780252ca/buildf4937fca72e746b191972d279efdee9e/HCC1143/
 
