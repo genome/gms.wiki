@@ -247,3 +247,5 @@ Opening the ~/snv/exome/summary/VariantExpressionSummary.tsv file reveals that t
 
 Viewing the raw data for this region is as simple as going to the ~/igv/level1_igv_session.xml file. Right-click and copy the link location, open [IGV](http://www.broadinstitute.org/igv/), and choose File->Load from URL. This will load the alignment bam files and bed tracks necessary to manually review the variant in question.
 
+
+![TP53 IGV Snapshot](https://raw2.github.com/wiki/genome/gms/Images/HCC1143_TP53_igv_snapshot.png)
