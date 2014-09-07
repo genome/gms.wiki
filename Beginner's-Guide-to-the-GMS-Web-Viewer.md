@@ -104,7 +104,9 @@ The Build Data Directory is linked to from the Build Details page and Model Deta
 
 ![Build Data Directory](https://raw2.github.com/wiki/genome/gms/Images/gms_webviews/data_dir.png)
 
-See [Location and description of results files in GMS pipelines](Location-and-description-of-results-files-in-GMS-pipelines) for an explanation and path to the most interesting result files (in particular, see the clinseq/medseq results). 
+See [Location and description of results files in GMS pipelines](Location-and-description-of-results-files-in-GMS-pipelines) for an explanation and path to the most interesting result files. In particular, explore the clinseq/medseq results. This build directory contains many useful tables and visualizations. To show just one example, below is a CNV visualization for chr6 of the HCC1395 demonstration array data that can be found in the clinseq/medseq build directory at ~/cnv/microarray_cnv/CNView_CancerGeneCensusPlus_Sanger/Gains_chr6.jpeg.
+
+![CNV Example](https://raw2.github.com/wiki/genome/gms/Images/HCC1395_Array_Gains_chr6.jpeg)
 
 ## Apache Configuration and Security
 
