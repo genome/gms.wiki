@@ -152,3 +152,5 @@ Now prime the system with basic database entries, reference sequences, test data
 ./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=rsync --low_resources --memory=32gb
 ```
 [[Images/aws_tutorial/39.png]]
+
+Testing of the GMS on Amazon AWS EC2 and development of this documentation was generously supported by [Amazon AWS Education grants](http://aws.amazon.com/grants/).
