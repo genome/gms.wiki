@@ -117,3 +117,5 @@ Run the priming script. Make sure to set --memory and --cpus equal to the memory
 [[Images/aws_tutorial/39.png]]
 
 Now the system is fully ready to start your analysis! You may proceed to [Beginner's Guide to the Demonstration Analysis](https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-the-Demonstration-Analysis).
+
+Testing of the GMS on Amazon AWS EC2 and development of this documentation was generously supported by [Amazon AWS Education grants](http://aws.amazon.com/grants/).
