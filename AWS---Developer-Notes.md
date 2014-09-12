@@ -31,4 +31,4 @@ Change the permissions of the AMI to "public" if you would like it to be listed 
 [[Images/aws_tutorial/b20.png]]
 [[Images/aws_tutorial/b21.png]]
 
- 
+Testing of the GMS on Amazon AWS EC2 and development of this documentation was generously supported by [Amazon AWS Education grants](http://aws.amazon.com/grants/). 
