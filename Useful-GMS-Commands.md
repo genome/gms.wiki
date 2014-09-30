@@ -439,7 +439,8 @@ genome model build start 'HCC1395 Differential Expression'
 
 Define a med-seq (aka clin-seq) model to integrate WGS, exome and transcriptome data, to perform additional annotations, to create extensive visualizations of all somatic mutation types, and to assess druggability and clinical relevance of these events:
 ```bash
-genome model define clin-seq  --wgs-model='HCC1395 Somatic Variation WGS'  --exome-model='HCC1395 Somatic Variation Exome'  --normal-rnaseq-model='HCC1395 Normal RNA-seq'  --tumor-rnaseq-model='HCC1395 Tumor RNA-seq'  --de-model='HCC1395 Differential Expression'  --name='HCC1395 Clin-Seq'
+genome model define clin-seq  --wgs-model='HCC1395 Somatic Variation WGS'  --exome-model='HCC1395 Somatic Variation Exome'  --normal-rnaseq-model='HCC1395 Normal RNA-seq'  --tumor-rnaseq-model='HCC1395 Tumor RNA-seq'  --de-model='HCC1395 Differential Expression'  --name='HCC1395 Clin-Seq' --processing-profile='Default Clinical Sequencing'
+genome model build start 'HCC1395 Somatic Variation WGS'
 ```
 
 ### Exercises to perform after completing the HCC1395 analysis builds
