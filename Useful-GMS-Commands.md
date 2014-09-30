@@ -173,6 +173,11 @@ List all builds in the system:
 genome model build list
 ```
 
+List all models again and find one that needs a build:
+```bash
+genome model list
+```
+
 Start a new build for an existing model:
 ```bash
 genome model build start $model_id
