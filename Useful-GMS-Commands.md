@@ -417,12 +417,12 @@ genome model build start 'HCC1395 Somatic Variation Exome'
 Define tumor and normal RNA-seq models to align all RNA-seq reads to the human reference sequence, perform transcript assembly, estimate isoform and gene expression, and complete extensive quality assessments of the data:
 ```bash
 #normal
-genome model define rna-seq  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL_RNA'  --processing-profile='October 2012 Default Ovation V2 RNA-seq'  --model-name='HCC1395 Normal RNA-seq'
+genome model define rna-seq  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL_RNA'  --processing-profile='Default Ovation V2 RNA-seq'  --model-name='HCC1395 Normal RNA-seq'
 genome model instrument-data assign all-compatible --model='HCC1395 Normal RNA-seq' 
 genome model build start 'HCC1395 Normal RNA-seq'
 
 #tumor
-genome model define rna-seq  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_RNA'  --processing-profile='October 2012 Default Ovation V2 RNA-seq'  --model-name='HCC1395 Tumor RNA-seq'
+genome model define rna-seq  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_RNA'  --processing-profile='Default Ovation V2 RNA-seq'  --model-name='HCC1395 Tumor RNA-seq'
 genome model instrument-data assign all-compatible --model='HCC1395 Tumor RNA-seq'
 genome model build start 'HCC1395 Tumor RNA-seq'
 ```
