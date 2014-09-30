@@ -240,7 +240,7 @@ genome model reference-alignment list --filter model_groups.name="HCC1395 refere
 
 Use the somatic-variation model lister, filter on model-group name, and display input models:
 ```bash
-genome model-group create --models="2891407507,2891454547" "HCC1395 somatic models"
+genome model-group create --models="34c6469f77cd47de9f5731394594dada,77ae30e13e154ddb918b8903fb02ff8d" "HCC1395 somatic models"
 genome model somatic-variation list --filter model_groups.name="HCC1395 somatic models" --show id,name,tumor_model,normal_model
 ```
 
