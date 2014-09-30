@@ -359,12 +359,12 @@ Using various concepts and inputs described above the new section will review th
 Define tumor and normal genotype-microarray models to perform microarray based genotyping and copy number analysis:
 ```bash
 #normal
-genome model define genotype-microarray --processing-profile='2575175' --reference='106942997' --subject-name='H_NJ-HCC1395-HCC1395_BL' --model-name='HCC1395 Normal SNP Array'
+genome model define genotype-microarray --processing-profile='2575175' --variation-list-build='127786607' --subject-name='H_NJ-HCC1395-HCC1395_BL' --model-name='HCC1395 Normal SNP Array'
 genome instrument-data list imported --filter sample_name='H_NJ-HCC1395-HCC1395_BL'
 genome model instrument-data assign expression --model='HCC1395 Normal SNP Array' --instrument-data=2891080776
 
 #tumor
-genome model define genotype-microarray --processing-profile='2575175' --reference='106942997' --subject-name='H_NJ-HCC1395-HCC1395' --model-name='HCC1395 Tumor SNP Array'
+genome model define genotype-microarray --processing-profile='2575175' --variation-list-build='127786607' --subject-name='H_NJ-HCC1395-HCC1395' --model-name='HCC1395 Tumor SNP Array'
 genome instrument-data list imported --filter sample_name='H_NJ-HCC1395-HCC1395'
 genome model instrument-data assign expression --model='HCC1395 Tumor SNP Array' --instrument-data=2891080777
 ```
