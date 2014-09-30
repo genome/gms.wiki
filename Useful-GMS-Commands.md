@@ -110,12 +110,12 @@ genome sample list
 
 List only DNA samples with a particular patient sample name and refine the info shown:
 ```bash
-genome sample list --filter patient_common_name=TST1,common_name=tumor --show name,patient_common_name,common_name,extraction_type,extraction_label
+genome sample list --filter 'patient_common_name=TST1,common_name=tumor' --show name,patient_common_name,common_name,extraction_type,extraction_label
 ```
 
 List attributes of a particular sample:
 ```bash
-genome sample attribute list --filter sample.name=H_NJ-HCC1395-HCC1395
+genome sample attribute list --filter sample.name='H_NJ-HCC1395-HCC1395'
 ```
 
 Use a pattern match to find all HCC1395 related samples:
