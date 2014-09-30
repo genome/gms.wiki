@@ -389,12 +389,12 @@ genome model build start 'HCC1395 Tumor Ref Align WGS'
 Define tumor and normal Exome reference-alignment models.  Note the main difference from the previous models is that we must now specify additional inputs to define the regions targeted by the Exome capture reagent:
 ```bash
 #normal
-genome model define reference-alignment  --reference-sequence-build='GRCh37-lite-build37'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 Normal Ref Align Exome'
+genome model define reference-alignment  --reference-sequence-build='GRCh37-lite-build37'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395_BL'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='NimbleGen v3 Capture Chip Set'  --region-of-interest-set-name='NimbleGen v3 Capture Chip Set'  --genotype-microarray-model='HCC1395 Normal SNP Array'  --model-name='HCC1395 Normal Ref Align Exome'
 genome model instrument-data assign all-compatible --model='HCC1395 Normal Ref Align Exome' 
 genome model build start 'HCC1395 Normal Ref Align Exome'
 
 #tumor
-genome model define reference-alignment  --reference-sequence-build='GRCh37-lite-build37'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='11111001 capture chip set'  --region-of-interest-set-name='11111001 capture chip set'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 Tumor Ref Align Exome'
+genome model define reference-alignment  --reference-sequence-build='GRCh37-lite-build37'  --annotation-reference-build='124434505'  --subject='H_NJ-HCC1395-HCC1395'  --processing-profile='2635769'  --dbsnp-build='127786607'  --target-region-set-names='NimbleGen v3 Capture Chip Set'  --region-of-interest-set-name='NimbleGen v3 Capture Chip Set'  --genotype-microarray-model='HCC1395 Tumor SNP Array'  --model-name='HCC1395 Tumor Ref Align Exome'
 genome model instrument-data assign all-compatible --model='HCC1395 Tumor Ref Align Exome'
 genome model build start 'HCC1395 Tumor Ref Align Exome'
 ```
