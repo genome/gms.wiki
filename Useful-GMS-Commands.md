@@ -132,10 +132,8 @@ genome library list
 ```
 
 List more detailed information for tumor, rna samples:
-```shell
-genome library list                                                 \ 
-     --filter 'sample.common_name=tumor,sample.extraction_type=rna' \ 
-     --show 'name,original_insert_size,library_insert_size,protocol,transcript_strand,sample_source'
+```bash
+genome library list --filter 'sample.common_name=tumor,sample.extraction_type=rna' --show 'name,original_insert_size,library_insert_size,protocol,transcript_strand,sample_source'
 ```
 
 #### Models
