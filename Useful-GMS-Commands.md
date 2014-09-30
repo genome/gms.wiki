@@ -591,7 +591,8 @@ gmt analysis coverage add-readcounts --genome-build=/opt/gms/GMS1/fs/ams1102/inf
 
 Create a mutation diagram or 'lollipop plot' for each gene mutation:
 ```bash
-gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --annotation='example_variants.annotated.tsv' --annotation-format=tgi
+cat example_variants.annotated.tsv | grep -v chromosome_name > example_variants.annotated.noheader.tsv
+gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --annotation='example_variants.annotated.noheader.tsv' --annotation-format=tgi
 ```
 
 #### Software results
