@@ -473,7 +473,8 @@ Copy an existing model and apply a new processing-profile to the new model:
 genome model input show 'hcc1395-tumor-refalign-wgs'
 genome model reference-alignment list --filter name='hcc1395-tumor-refalign-wgs'
 genome processing-profile create reference-alignment --based-on=2635769 --read-aligner-params='-t 8 -q 5::' --name='Feb 2014 Test Reference Alignment'
-genome model copy "hcc1395-tumor-refalign-wgs" "name=hcc1395-tumor-refalign-wgs-new" "processing_profile=925fe6b09de247b397b1e3a77128dad9"
+genome processing-profile list reference-alignment --filter name='Feb 2014 Test Reference Alignment' --show id
+genome model copy "hcc1395-tumor-refalign-wgs" "name=hcc1395-tumor-refalign-wgs-new" "processing_profile=$processing_profile_id"
 ```
 
 Update inputs on an existing model (note that processing-profile is not an input and can not be updated in this manner): 
