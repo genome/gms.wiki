@@ -71,12 +71,13 @@ genome sys gateway list
 ```
 
 ### Exercises to perform after downloading the test data
-Once you have completed the installation, don't forget to sync over the test data as follows:
+Once you have completed the installation, if you have not already done so, don't forget to sync over the test data as follows:
 ```bash
 wget https://xfer.genome.wustl.edu/gxfer1/project/gms/testdata/GMS1/export/18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
 genome model import metadata 18177dd5eca44514a47f367d9804e17a-2014.1.16.dat
 genome sys gateway attach GMS1 --protocol ftp --rsync
 ```
+If you have already synced over the example data, or imported your own data, skip this step.
 
 #### Taxa
 A taxon object is how a species is defined in the GMS.
@@ -160,8 +161,9 @@ genome model list --show name,type_name,creation_date --style tsv
 
 Show the inputs on a model (in addition to 'show', refer to documentation for input 'add', 'remove', 'update'):
 ```bash
-genome model input show $model_id
+genome model input show '$model'
 ```
+Replace '$model' with a valid model id or name from the list you displayed with the `genome model list` command.
 
 #### Builds
 In the following commands you will need to replace $build_id or $model_id with a valid id from your system.  The first command will provide all build IDs currently in the system
