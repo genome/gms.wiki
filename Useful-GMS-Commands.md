@@ -254,12 +254,12 @@ genome processing-profile list reference-alignment
 
 Describe a specific processing profile in detail:
 ```bash
-genome processing-profile describe --processing-profiles $processing_profile_id
+genome processing-profile describe --processing-profiles 'Default Reference Alignment'
 ```
 
 View a specific processing profile in more human readable format:
 ```bash
-genome processing-profile view --processing-profile $processing_profile_id
+genome processing-profile view --processing-profile 'Default Reference Alignment'
 ```
 
 Create a new reference-alignment processing profile, based on an existing one and increase the number of threads used by BWA from 4 to 8:
