@@ -334,7 +334,7 @@ genome model instrument-data unassign --model='hcc1395-tumor-refalign-wgs' --ins
 
 Assign all instrument data to a model:
 ```bash
-genome model instrument-data assign --all --model='hcc1395-tumor-refalign-wgs'
+genome model instrument-data assign all-compatible --model='hcc1395-tumor-refalign-wgs'
 ```
 
 #### Databases
