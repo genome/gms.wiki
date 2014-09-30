@@ -303,7 +303,7 @@ genome instrument-data list imported --filter sequencing_platform=infinium,impor
 
 List only exome data from the NimbleGen v3 platform:
 ```bash
-genome instrument-data list solexa --filter target_region_set_name='11111001 capture chip set'
+genome instrument-data list solexa --filter target_region_set_name='NimbleGen v3 Capture Chip Set'
 ``` 
 
 List only tumor Illumina data:
