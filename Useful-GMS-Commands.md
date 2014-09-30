@@ -431,7 +431,7 @@ genome model build start 'HCC1395 Tumor RNA-seq'
 
 Define a differential expression model to compare expression of genes between tumor and normal:
 ```bash
-genome model define differential-expression --processing-profile='cuffcompare/cuffdiff 2.0.2 protein_coding only'  --condition-labels-string='normal,tumor' --condition_model_ids_string='$normal_rnaseq_id,$tumor_rnaseq_id'  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505' --model-name='HCC1395 Differential Expression' 
+genome model define differential-expression --processing-profile='cuffcompare/cuffdiff 2.0.2 protein_coding only'  --condition-labels-string='normal,tumor' --condition-model-ids-string='$normal_rnaseq_id,$tumor_rnaseq_id'  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505' --model-name='HCC1395 Differential Expression' 
 genome model build start 'HCC1395 Differential Expression'
 ```
 
