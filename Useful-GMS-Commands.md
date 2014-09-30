@@ -404,11 +404,11 @@ genome model build start 'HCC1395 Tumor Ref Align Exome'
 Define a somatic-variation model that compares tumor and normal to identify somatic variants.  Note that this model uses the reference-alignment models created above as inputs:
 ```bash
 #WGS data
-genome model define somatic-variation  --processing-profile='Oct 2012 Default Somatic Variation WGS'  --normal-model='HCC1395 Normal Ref Align WGS'  --tumor-model='HCC1395 Tumor Ref Align WGS'  --annotation-build='124434505'  --previously-discovered-variations-build='127786607'  --subject='H_NJ-HCC1395-HCC1395'  --model-name='HCC1395 Somatic Variation WGS'
+genome model define somatic-variation  --processing-profile='Default Somatic Variation WGS'  --normal-model='HCC1395 Normal Ref Align WGS'  --tumor-model='HCC1395 Tumor Ref Align WGS'  --annotation-build='124434505'  --previously-discovered-variations-build='127786607'  --subject='H_NJ-HCC1395-HCC1395'  --model-name='HCC1395 Somatic Variation WGS'
 genome model build start 'HCC1395 Somatic Variation WGS'
 
 #Exome data
-genome model define somatic-variation  --processing-profile='Oct 2012 Default Somatic Variation Exome'  --normal-model='HCC1395 Normal Ref Align Exome'  --tumor-model='HCC1395 Tumor Ref Align Exome'  --annotation-build='124434505'  --previously-discovered-variations-build='127786607'  --subject='H_NJ-HCC1395-HCC1395'  --model-name='HCC1395 somatic-variation Exome'
+genome model define somatic-variation  --processing-profile='Default Somatic Variation Exome'  --normal-model='HCC1395 Normal Ref Align Exome'  --tumor-model='HCC1395 Tumor Ref Align Exome'  --annotation-build='124434505'  --previously-discovered-variations-build='127786607'  --subject='H_NJ-HCC1395-HCC1395'  --model-name='HCC1395 somatic-variation Exome'
 genome model build start 'HCC1395 Somatic Variation Exome'
 ```
 
