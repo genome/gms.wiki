@@ -431,9 +431,11 @@ genome model build start 'HCC1395 Tumor RNA-seq'
 
 Define a differential expression model to compare expression of genes between tumor and normal:
 ```bash
-genome model define differential-expression --processing-profile='cuffcompare/cuffdiff 2.0.2 protein_coding only'  --condition-labels-string='normal,tumor' --condition-model-ids-string='$normal_rnaseq_id,$tumor_rnaseq_id'  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505' --model-name='HCC1395 Differential Expression' --subject='H_NJ-HCC1395'
+genome model define differential-expression --processing-profile='cuffcompare/cuffdiff 2.0.2 protein_coding only'  --condition-labels-string='normal,tumor' --condition-model-ids-string='$normal_rnaseq_model_id $tumor_rnaseq_model_id'  --reference-sequence-build='GRCh37-lite-build37'  --annotation-build='124434505' --model-name='HCC1395 Differential Expression' --subject='H_NJ-HCC1395'
 genome model build start 'HCC1395 Differential Expression'
 ```
+
+In the above command, --condition-model-ids-string accepts a list of samples and optionally replicates of those samples.  The format to provide them is as a space separated list of samples.  If available replicates are grouped together and comma separated.  For example: 'sample1_rep1,sample1_rep2 sample2_rep1,sample2_rep2'
 
 **Med-Seq models (aka clin-seq)**
 
