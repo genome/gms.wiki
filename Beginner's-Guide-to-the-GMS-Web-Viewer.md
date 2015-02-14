@@ -21,6 +21,7 @@ The GMS comes pre-installed with a fully functional web viewer. The web viewer i
 
 The app allows rapid searching and filtering of models, builds, processing profiles, instrument data and subjects. It also allows convenient browsing of data directories for all builds at [http://localhost/data/](http://localhost/data/). This tutorial will walk through screenshot examples of many of the views available. 
 
+We are currently hosting a live version of the GMS, installed on Amazon AWS, and the web viewer for the demonstration instance can be browsed at: http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com/.
 
 ## Models
 The main page (Models) of the GMS webviewer (shown below) defaults to the list of current models in the GMS database. It shows the model names and their corresponding processing profile. Clicking on the Model Name takes a user to the [Model Details Page](#model-details) for that model. Similarly, clicking on a Processing Profile Name takes a user to the corresponding [Processing Profile Details](#processing-profile-details) Page. Additional tabs show similar views for [Processing Profiles](#search-processing-profiles), [Instrument Data](#search-instrument-data), [Subjects](#search-subjects), [Builds](#search-builds).
