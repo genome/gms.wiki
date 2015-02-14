@@ -356,7 +356,7 @@ The TSV file has the statistics collected for each region of the processed BED f
 
 Processing Profile: 2635769 "Nov 2011 Default Reference Alignment" (Current Default)
 
-![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/Level-1%20ReferenceAlignment%20-%20NoBack2.png)
+[[Images/Level_1_ReferenceAlignment_NoBack2.png]]
 
 ### Description
 
