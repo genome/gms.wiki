@@ -28,7 +28,7 @@ Note that when you modify the security group of a running instance you will have
 Once the instance reboots.  Find the 'Public DNS' or 'Public IP' for your instance.  These can be found in the description section for the instance after selecting 'Instances' and clicking on the row for the instance you are sharing.
 [[Images/aws_sharing/5.png]]
 
-Enter either the 'Public DNS' or 'Public IP' in a browser window.  You will land on the home page for the GMS Web Viewer running on your GMS instance.  You can share this link with your collaborators and they should be able to see everything you see.  For example: <a href="http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com/">http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com/</a>
+Enter either the 'Public DNS' or 'Public IP' in a browser window.  You will land on the home page for the GMS Web Viewer running on your GMS instance.  You can share this link with your collaborators and they should be able to see everything you see.  For example: <a href="http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com/">http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com/</a>
 [[Images/aws_sharing/6.png]]
 
 In the top right hand corner of this view is the unique GMS system ID created when you installed the GMS.  To view a particular processing profile, you can select that tab and select it.  For example, the default exome somatic-variation processing profile.
@@ -43,11 +43,11 @@ To see some results, try clicking on the build ID for the model 'hcc1395-clinseq
 All of the clin-seq (aka 'med-seq') results are available here.  Note that in this example we used the downsampled data instead of the complete data set.  So the results will be conceptually identical to those described in the GMS manuscript but will not match exactly.  We could have easily shared results from the complete analysis but it would cost more to maintain the Amazon instance persistently.  
 
 Individual results can now be browsed and shared by URL.  For example the circos plot for HCC1395 is here:
-http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com/opt/gms/5GC0L02/fs/5GC0L02/info/model_data/18177dd5eca44514a47f367d9804e17a/build23c23b49c80048f4a386bb0285279995/TST1/circos/circos.png
+http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com/opt/gms/73W2T82/fs/73W2T82/info/model_data/18177dd5eca44514a47f367d9804e17a/build4e7cad31cac5405a9d7db3baa9befdfe/TST1/circos/circos.png
 [[Images/aws_sharing/10.png]]
 
 A complete report of annotated SNVs and Indels with supporting read counts in Excel format can be found here:
-http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com/opt/gms/5GC0L02/fs/5GC0L02/info/model_data/18177dd5eca44514a47f367d9804e17a/build23c23b49c80048f4a386bb0285279995/TST1/snv_indel_report/TST1_final_filtered_coding_clean.xls
+http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com/opt/gms/73W2T82/fs/73W2T82/info/model_data/18177dd5eca44514a47f367d9804e17a/build4e7cad31cac5405a9d7db3baa9befdfe/TST1/snv_indel_report/TST1_final_filtered_coding_clean.xls
 
 A detailed description of result files in this build and the other build types can be found here:
 <a href="https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines">Location and description of results files in GMS pipelines</a>
@@ -56,9 +56,9 @@ A detailed description of result files in this build and the other build types c
 Some GMS build results contain links to data hosted through the GMS webviewer. This allows (for example) the creation of IGV session files with resource paths to bam files hosted through the web server. This can be convenient for sharing/accessing data remotely. To configure the GMS to link to web-served files edit the following environment variables in `/etc/genome.conf` from localhost to the appropriate public domain name. WARNING: BE VERY CAREFUL TO CONSIDER THE SECURITY/SENSITIVITY OF YOUR DATA BEFORE EXPOSING IT TO THE WWW IN THIS MANNER.
 
 ```
-export GENOME_SYS_SERVICES_SEARCH_URL='http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com'
-export GENOME_SYS_SERVICES_WEB_VIEW_URL='http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com'
-export GENOME_SYS_SERVICES_FILES_URL='http://ec2-54-201-216-53.us-west-2.compute.amazonaws.com'
+export GENOME_SYS_SERVICES_SEARCH_URL='http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com'
+export GENOME_SYS_SERVICES_WEB_VIEW_URL='http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com'
+export GENOME_SYS_SERVICES_FILES_URL='http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com'
 ```
 
 ### Allowing SSH access to the GMS instance so that users can log in with a terminal session
@@ -75,7 +75,7 @@ As previously, if you update the security group applied to a running instance yo
 #Download the key pair file using wget, modify permissions of this file and log in as 'ubuntu'
 wget https://raw.githubusercontent.com/genome/gms/ubuntu-12.04/setup/aws/sgms-public-key1.pem
 chmod 600 sgms-public-key1.pem
-ssh -i sgms-public-key1.pem ubuntu@54.201.216.53
+ssh -i sgms-public-key1.pem ubuntu@54.200.252.44
 
 #Now perform a few simple queries to test the GMS 
 genome model list
