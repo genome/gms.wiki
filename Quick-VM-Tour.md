@@ -65,11 +65,11 @@ Open VirtualBox and add the GMS virtual machine by selecting the GMS .vbox file 
 
 Within VirtualBox, use the `Machine -> Add` option:
 
-![Adding a Virtual Machine in VirtualBox](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_01.png)
+[[Images/vm_tour/gms_vm_01.png]]
 
 Find the GMS `.vbox` file and open it:
 
-![Open the GMS .vbox file](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_02.png)
+[[Images/vm_tour/gms_vm_02.png]]
 
 ### Step 5. Configure system resources to be used for the virtual machine
 
@@ -77,23 +77,23 @@ Depending on the resources available on your system you may want to adjust resou
 
 General settings:
 
-![General settings](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_06.png)
+[[Images/vm_tour/gms_vm_06.png]]
 
 Number of processors:
 
-![Number of processors](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_07.png)
+[[Images/vm_tour/gms_vm_07.png]]
 
 Base memory:
 
-![Base memory](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_08.png)
+[[Images/vm_tour/gms_vm_08.png]]
 
 Video memory:
 
-![Video memory](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_09.png)
+[[Images/vm_tour/gms_vm_09.png]]
 
 Network (set to `NAT` by default by `Bridged Adaptor` may be faster):
 
-![Network](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_10.png)
+[[Images/vm_tour/gms_vm_10.png]]
 
 ### Step 6. Start the GMS system
 
@@ -101,13 +101,13 @@ Select the machine `GMS_VM_V1` and press the `Start ->` button at the top left o
 
 Logging into the GMS
 
-![Logging into the GMS](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_11.png)
+[[Images/vm_tour/gms_vm_11.png]]
 
 ### Step 7. Open the GMS web-viewer and explore demonstration models, processing-profiles, instrument-data, etc.
 
 Open the FireFox browser by clicking the orange and blue icon on the left. Firefox has been pre-configured to open the GMS web-viewer, github wiki and github source code pages in three separate tabs.
 
-![GMS Web-viewer](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_05.png)
+[[Images/vm_tour/gms_vm_05.png]]
 
 ### Step 8. Perform some initial sanity checks of the system
 Open a Terminal window by clicking the black icon on the left.  Then execute the following commands to test various basic components of the system:
@@ -156,7 +156,7 @@ genome model build start 'hcc1395-normal-snparray'
 genome model build start 'hcc1395-tumor-snparray'
 ```
 
-![Starting a genotype microarray build for the normal DNA sample](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_03.png)
+[[Images/vm_tour/gms_vm_03.png]]
 
 You can monitor progress of ongoing analysis runs in several ways.  For example, you can load the GMS web-viewer and go to the `builds` tab.  Or you can view the status of all builds in a Terminal using the command `genome model build list`.  Or you can view a much more detailed status of a running build using the following command for the build of interest (replacing '$build_id' with your own build ID): 
 
@@ -164,7 +164,7 @@ You can monitor progress of ongoing analysis runs in several ways.  For example,
 genome model build view '$build_id'
 ```
 
-![View a running build](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_04.png)
+[[Images/vm_tour/gms_vm_04.png]]
 
 You can find the `genotype-microarray` results files as follows:
 ```
@@ -177,7 +177,7 @@ Once the `genotype-microarray` builds are done launch the `reference-alignment` 
 genome model build start 'hcc1395-normal-refalign-exome'
 ```
 
-![Starting a reference-alignment build](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_12.png)
+[[Images/vm_tour/gms_vm_12.png]]
 
 Once again you can view the progress of this build as follows:
 
@@ -185,7 +185,7 @@ Once again you can view the progress of this build as follows:
 genome model build view '$build_id'
 ```
 
-![View a progress of a reference-alignment build](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_13.png)
+[[Images/vm_tour/gms_vm_13.png]]
 
 As above you can find the results files for the `reference-alignment` pipeline including BAM files and germline variants in VCF format as follows: 
 ```
