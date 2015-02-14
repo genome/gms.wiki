@@ -43,7 +43,7 @@ The pre-configured virtual machine image contains the GMS installation, a fully 
 
 The image files are large (~48 Gb) and will take some time to download. You should therefore use a download agent that will allow the download to resume if it is interrupted.  For example, at a terminal you could use `wget`.
 ```
-wget -c https://xfer.genome.wustl.edu/gxfer1/project/gms/vms/GMS_VM_V1.tar.gz
+wget -c --no-check-certificate https://xfer.genome.wustl.edu/gxfer1/project/gms/vms/GMS_VM_V1.tar.gz
 ```
 
 Or using `curl` instead
