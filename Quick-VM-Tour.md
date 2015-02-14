@@ -77,7 +77,7 @@ Depending on the resources available on your system you may want to adjust resou
 
 General settings:
 
-![General settings](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gms_vm_06.png)
+[[Images/vm_tour/gms_vm_01.png]]
 
 Number of processors:
 
