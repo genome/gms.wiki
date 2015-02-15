@@ -22,7 +22,7 @@
 
 Processing Profile: 2762562
 
-![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/Level-1%20SomaticVariation%20-%20New%20Page2.png)
+[[Images/Level_1_SomaticVariation_New_Page2.png]]
 
 # Description
 ## Alignment
