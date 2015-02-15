@@ -18,7 +18,7 @@
 
 The differential expression pipeline is modeled after this Nature Protocols publication: Differential gene and transcript expression analysis of RNA-seq experiments with TopHat and Cufflinks
 
-![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/nprot.2012.016-F2.jpg)
+[[Images/nprot.2012.016-F2.jpg]]
 
 # Processing Profile
 ## Current Default
