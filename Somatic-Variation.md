@@ -126,7 +126,7 @@ TBD
 ## References
 # Conceptual Pipeline Overview
 
-![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/SomaticVariantCalling_Flowchart_Large.jpg)
+[[Images/SomaticVariantCalling_Flowchart_Large.jpg]]
 
 # Post Processing
 
