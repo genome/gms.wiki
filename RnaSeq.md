@@ -51,7 +51,7 @@
 
 Processing Profile: 2762841
 
-![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/Level%201%20-%20RNAseq%20-%20New%20Page2.png)
+[[Images/Level_1_RNAseq_New_Page2.png]]
 
 # Description
 ## Alignment
@@ -80,16 +80,16 @@ Resultant TopHat mappings are processed through Cufflinks <sub> 4,5,6,7 </sub> v
 # Overview
 ## Conceptual
 
-![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/RNA-seq_Flowchart_Large.jpeg)
+[[Images/RNA-seq_Flowchart_Large.jpeg]]
 
 ## Actual
 ### Pipeline
 
-![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/RNAseq-pipeline_v1b.png)
+[[Images/RNAseq-pipeline_v1b.png]]
 
 ### TopHat2
 
-![](https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/screenshots/gb-2013-14-4-r36-6-l.jpg)
+[[Images/gb-2013-14-4-r36-6-l.jpg]]
 
 # How to Analyze RNA-seq data?
 
