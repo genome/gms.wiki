@@ -233,7 +233,8 @@ To create the required models and start appropriate builds you can use `genome m
 
 ```
 genome model clin-seq advise --allow-imported --individual='common_name=HCC1143'
-genome model clin-seq advise --allow-imported --individual='common_name=HCC1143' --samples='id in [b5926e79060f41ca8a3ac3ddcdf7acbe,b6c71f0fb66e40939822c7433601da3b,5deb2f53bc404249b6816c7d8b2fd2a8]'
+genome model clin-seq advise --allow-imported --individual='common_name=HCC1143' --samples='id in [73b7920f458847859307ffa70e133d48,deeb79f7e17a47cb96e9f6c7505dd6f9,d8881d439c2c427e8c599b95d7c6756c]'
+genome model define rna-seq  --reference-sequence-build='106942997'  --annotation-build='124434505'  --cancer-annotation-db='tgi/cancer-annotation/human/build37-20131010.1' --subject='HCC1143_RNA'  --processing-profile='2762841'  --instrument-data='36b6cbf7847c4df28ffa0adf16002caa'
 ```
 
 ### Visualizing the results
