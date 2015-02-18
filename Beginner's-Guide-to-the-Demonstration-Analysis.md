@@ -44,7 +44,7 @@ genome model build start "name='hcc1395-tumor-snparray'"
 ```
 
 This should look something like:
-![genome model build start example](https://raw2.github.com/wiki/genome/gms/Images/gmbs_example.png)
+[[Images/gmbs_example.png]]
 
 Once those have completed, let's start exome reference alignments:
 ```
@@ -89,17 +89,17 @@ Each time you run a `genome model build start` command you may wish to follow th
 
 ```genome model build list --show id,model_id,model_name,run_by,status```
 
-[[Images/gmbs_example.png]]
+[[Images/gmbl_example.png]]
 
 Next, using the build ID and `genome model build view` command we can see details of any of these builds. In this case, we are looking at the report for a 'Running' exome reference alignment build. At top are general details about the build including the 'Data Directory' where all build data will be stored. See the documentation on the [location and description of results files in GMS pipelines](https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines). The workflow section lists all steps in the pipeline and their current status. Finally, paths to error logs are shown for running steps and crashed steps (if any).
 
 ```genome model build view 77bf344b12d94186b7a19191fcfe65ea```
 
-![genome model build view example](https://raw2.github.com/wiki/genome/gms/Images/gmbv_long_example.png)
+[[Images/gmbv_long_example.png]]
 
 Each step in the workflow represents a job that is submitted to the job queue. With the openlava `bjobs` command we can see what jobs have been submitted to the queue and their status. As you can see, at the moment there are 13 jobs in the queue, all running concurrently. You can also use `bhosts` to get a general summary of status in the queue and the linux command `top` to see what jobs are actually running on the system. 
 
-![bjobs example](https://raw2.github.com/wiki/genome/gms/Images/bjobs_example.png)
+[[Images/bjobs_example.png]]
 
 ###Trouble-shooting a failed build
 
