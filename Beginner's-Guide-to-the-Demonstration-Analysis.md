@@ -89,7 +89,7 @@ Each time you run a `genome model build start` command you may wish to follow th
 
 ```genome model build list --show id,model_id,model_name,run_by,status```
 
-![genome model build list example](https://raw2.github.com/wiki/genome/gms/Images/gmbl_example.png)
+[[Images/gmbl_example.png]]
 
 Next, using the build ID and `genome model build view` command we can see details of any of these builds. In this case, we are looking at the report for a 'Running' exome reference alignment build. At top are general details about the build including the 'Data Directory' where all build data will be stored. See the documentation on the [location and description of results files in GMS pipelines](https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines). The workflow section lists all steps in the pipeline and their current status. Finally, paths to error logs are shown for running steps and crashed steps (if any).
 
