@@ -1,4 +1,4 @@
-To create a new export of the metadata:
+To create a new export of the metadata from inside TGI:
 
 ```
 cd /gscuser/mgriffit/
