@@ -7,7 +7,7 @@ genome model export metadata id=18177dd5eca44514a47f367d9804e17a --output-path=/
 mv /gscuser/mgriffit/18177dd5eca44514a47f367d9804e17a-2014.1.3.dat $STAGING_DIR/gms/testdata/GMS1/export/
 ```
 
-## How do I run make-target db-drop
+## How do I run the make target `db-drop`
 This can be useful when testing different schema dumps.
 ```
 cd gms/
