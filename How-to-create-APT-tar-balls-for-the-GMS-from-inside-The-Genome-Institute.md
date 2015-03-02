@@ -56,7 +56,7 @@ So make sure your GPG keys are setup correctly before attempting this process, t
 
 After the make step, 
 
-Try `debsign genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes`(replace with your changes file), if things went well to this point, this file should already be signed with your ID and this step is not necessary. 
+Try `debsign ../genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes`(replace with your changes file), if things went well to this point, this file should already be signed with your ID and this step is not necessary. 
 
 The next step is to upload these changes to repo.gsc.wustl.edu which is done by 
 `dput precise-genome-development genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes`(replace with your changes file)`
