@@ -4,6 +4,7 @@ The apt-repos for TGI are on http://repo.gsc.wustl.edu, to make changes to the p
 
 To get a version of genome-snapshot-deps, from within the TGI do 
 `git clone ssh://git/srv/git/genome-snapshot-deps.git`
+The GitHub version of this repo is https://github.com/genome/genome-snapshot-deps
 
 Once you have cloned this repo, to change the packages dependencies for precise go into the 'precise/' folder. This has a bunch of files which indicate the dependencies for installing the sGMS on precise. These are of the form genome-snapshot-deps-*.depends. So, for example, to add a perl package, modify the genome-snapshot-deps-perl.depends file. To add a python package, modify the genome-snapshot-deps-python.depends file and so on.
 
