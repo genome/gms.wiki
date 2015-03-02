@@ -7,7 +7,7 @@ System Requirements
 
 To install the GMS you will need root/sudo access and a fast internet connection to download all packages and demonstration data sets (150 - 500 Gb total depending on which data set you select).
 
-Minimum System requirements for processing the example data through all pipelines:
+Minimum System requirements for processing the full example data through all pipelines:
  * 100 GB for reference-related data used by pipelines
  * 284 GB for test data
  * 1 TB for the results (40x WGS tumor/normal, 1 lane of exome, 1 lane of tumor RNA, processing through MedSeq)
@@ -23,7 +23,7 @@ For running on full-sized data we recommend a single high-performance blade with
 
 Or, a high performance cluster.
 
-For testing or review purposes using the down-sampled demonstration data sets we recommend (at minimum):
+For testing or review purposes using the [down-sampled demonstration data sets](https://github.com/genome/gms/wiki/HCC1395-WGS-Exome-RNA-Seq-Data) we recommend (at minimum):
  * Dual quad core @ 2.4GHz (64-bit)
  * 16 GB ram
  * 2 TB 7200rpm 6Gb/s storage
