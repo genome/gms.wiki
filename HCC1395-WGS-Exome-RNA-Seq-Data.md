@@ -38,6 +38,7 @@ After installation of the GMS you should prime the system with one of these data
 
 To select one of the datasets above set `--data` to one of: `hcc1395, hcc1395_1percent, hcc1395_1tenth_percent, hcc1395_exome_only`
 
+#### Converting from BAM to FASTQ format for other uses of this data
 Note: If you just want to use this data and need to create a complete version of the data in FASTQ format, you can do this quite easily using <a href="http://picard.sourceforge.net/command-line-overview.shtml#SamToFastq">Picard SamToFastq</a>
 
 For example:
