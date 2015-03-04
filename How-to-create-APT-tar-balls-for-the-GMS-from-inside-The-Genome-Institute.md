@@ -29,10 +29,8 @@ The apt-repos for TGI are on http://repo.gsc.wustl.edu, to make changes to the p
 * After updating the changelog, commit the changes using `git commit`
 
 * The next step is to upload these changes to the repo.gsc.wustl.edu site. 
- This is mostly automated and is done by running
- `make debian DISTRO=precise`
+ This is mostly automated and is done by running `make debian DISTRO=precise`
  this creates a bunch of files that for example look like 
-
  ```
  genome-snapshot-deps-apps-external_2014.03.10-1~Ubuntu~precise_all.deb
  genome-snapshot-deps-apps-tgi_2014.03.10-1~Ubuntu~precise_all.deb
@@ -48,16 +46,11 @@ The apt-repos for TGI are on http://repo.gsc.wustl.edu, to make changes to the p
  genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes
  genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.precise-genome-development.upload
  ```
+The genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes (replace with your version here) file should be signed automatically by the last step in  the `make debian DISTRO=precise` process with your GPG key unless there is some problem.
+Note:  if you do a `make debian DISTRO=precise` the GPG key of the person who made the last entry in the precise/changelog file is required to sign the 'changes' file. So you can only sign the changes file if you made the last entry in the changelog(I need to double check this with someone in APIPE, but it sounds logical.)
+So make sure your GPG keys are setup correctly before attempting this process, there are a bunch of tutorials within the TGI and on the inter webs which tell you how to accomplish this. 
 
- The genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes (replace with your version here) file should be signed automatically by the last step in  the `make debian DISTRO=precise` process with your GPG key unless there is some problem.
-
- Note:  if you do a `make debian DISTRO=precise` the GPG key of the person who made the last entry in the precise/changelog file is required to sign the 'changes' file. So you can only sign the changes file if you made the last entry in the changelog(I need to double check this with someone in APIPE, but it sounds logical.)
-
- So make sure your GPG keys are setup correctly before attempting this process, there are a bunch of tutorials within the TGI and on the inter webs which tell you how to accomplish this. 
-
-* After the make step, 
-
- Try `debsign ../genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes`(replace with your changes file), if things went well to this point, this file should already be signed with your ID and this step is not necessary. 
+* After the make step, try `debsign ../genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes`(replace with your changes file), if things went well to this point, this file should already be signed with your ID and this step is not necessary. 
 
 * The next step is to upload these changes to repo.gsc.wustl.edu which is done by 
  `dput precise-genome-development genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes`(replace with your changes file)`
