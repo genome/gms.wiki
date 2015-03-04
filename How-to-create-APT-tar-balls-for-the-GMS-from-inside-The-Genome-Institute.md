@@ -51,9 +51,9 @@ Note:  if you do a `make debian DISTRO=precise` the GPG key of the person who ma
 So make sure your GPG keys are setup correctly before attempting this process, there are a bunch of tutorials within the TGI and on the inter webs which tell you how to accomplish this. 
 
 * After the make step, try 
-```
- debsign ../genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes
-```
+ ```
+  debsign ../genome-snapshot-deps_2014.03.10-1~Ubuntu~precise_amd64.changes
+ ```
 (replace with your changes file), if things went well to this point, this file should already be signed with your ID and this step is not necessary. 
 
 * The next step is to upload these changes to repo.gsc.wustl.edu which is done by 
