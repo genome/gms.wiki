@@ -60,9 +60,7 @@ So make sure your GPG keys are setup correctly before attempting this process, t
 
  This process is accomplished with the help of another Makefile inside the 'gms' repo.
  To get this repo do, 
- `git clone https://github.com/genome/gms.git`
-
- change directories to gms/setup/stage and run `make`
+ `git clone https://github.com/genome/gms.git`. Change directories to gms/setup/stage and run `make`
 
  This will create a mirror of the `repo.gsc.wustl.edu` and make a tar ball with all the packages in it. The tar ball has a timestamp on it which is the current date unless specified manually.  This tar ball is stored in the gms/setup/archive files. The `make` step also automatically copies the tar ball over to the FTP staging site which is, 
  ` /gscmnt/sata102/info/ftp-staging/pub/software/gms/testdata/GMS1/setup/archive-files`, currently the end of the Make process complains about setting timestamps on the files in the staging directory, this might be a permissions related issue.
