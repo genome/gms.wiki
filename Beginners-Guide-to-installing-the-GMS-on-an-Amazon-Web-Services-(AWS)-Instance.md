@@ -20,7 +20,7 @@ This brings you to a screen where you can choose the AMI you like. Click the "Co
 This brings you to the Community AMI screen.
 [[Images/aws_tutorial/5.png]]
 
-Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V3" and hit search.
+Find the following AMI in the 'Community AMIs': "SGMS_INSTALL_V3" and hit search. Note this AMI is available currently in the Oregon region.
 [[Images/aws_tutorial/a6.png]]
 
 This should pull up the right AMI, click the AMI.
