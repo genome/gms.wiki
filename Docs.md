@@ -33,3 +33,4 @@
 [[How is the APT repo that the sGMS installs from created ? | How-to-create-APT-tar-balls-for-the-GMS-from-inside-The-Genome-Institute]]<br>
 [[Writing a New Command Class in the Genome Modeling System | Writing-a-New-Command-Class-in-the-Genome-Modeling-System]]<br>
 [[Adding a Result to the ClinSeq Pipeline | Adding-a-Result-to-the-ClinSeq-Pipeline]]<br>
+[[Using the Genome/UR Class Browser | Using-the-Genome-Class-Browser]]
