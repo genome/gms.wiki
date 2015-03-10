@@ -1,10 +1,12 @@
 ####Introduction
 
-The GMS Class Browser provides a graphical user interface to interact with.  Some of the useful features:
+The GMS system is large with a complex object oriented code base.  The GMS Class Browser provides a graphical user interface to interact with it.  Some of the useful features:
 
 - A visual representation of class dependencies
 - The properties of each class and how those properties are inherited
-- example :  The properties I can put after $genome model list --show
+- Public and private methods available for each class
+- How each Genome class relates to PostGres schema and table definitions
+- For example: You might use it to quickly learn the properties you can put after `genome model list --show`
 
 ####Tutorial
 
