@@ -18,5 +18,10 @@ ur sys class-browser --namespace-name Genome --port 8081
 
 Paste the resulting URL in your web browser: http://localhost.localdomain:8081/
 
-You see the pretty GUI below.
+You see will see a GUI that looks like this.
 [[Images/ClassBrowser1.png]]
+
+- Navigate this interface by selecting the desired class at the left
+- Under `Class Metadata` you will see a property `table_name` that indicates the database table the current class corresponds to (if applicable)
+- Use the `Show inherited properties` check box to activate or deactivate the display of properties inherited by the class
+- Scroll down to a see a list of public and private methods associated with the class.
