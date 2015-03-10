@@ -29,4 +29,4 @@ select * from timeline.allocation_event_type;
 insert into timeline.allocation_event_type values ('invalidated');
 \q
 ```
-Postgres tip - use singlequotes while inserting values and not double-quotes. PostgreSQL interprets " as being quotes for identifiers, ' as being quotes for strings.
+postgres tip - use singlequotes while inserting values and not double-quotes. PostgreSQL interprets " as being quotes for identifiers, ' as being quotes for strings.
