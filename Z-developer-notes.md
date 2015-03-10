@@ -20,3 +20,12 @@ make db-rebuild
 ```
 genome-perl -d -S gmt varscan somatic-filter-workflow --tumor-bam=/gscmnt/gc13001/info/build_merged_alignments/merged-alignment-blade14-3-15.gsc.wustl.edu-apipe-builder-13744-135837918/135837918.bam --normal-bam=/gscmnt/gc8001/info/build_merged_alignments/merged-alignment-blade11-4-15.gsc.wustl.edu-apipe-builder-25117-135524160/135524160.bam --outdir=/gscuser/aramu/test/ --prefix=/gscmnt/gc7007/info/genome/test_inputs/Genome-Model-Tools-VarScan-SomaticWorkflowFilter/2015-02-06/varscan.snps --reference=/gscmnt/ams1102/info/model_data/2869585698/build106942997/all_sequences.fa
 ```
+
+## How do I query the postgres tables directly ?
+```
+sudo -u postgres psql
+\c genome
+select * from timeline.allocation_event_type;
+insert into timeline.allocation_event_type values ('invalidated');
+\q
+```
