@@ -10,6 +10,8 @@ The GMS system is large with a complex object oriented code base.  The GMS Class
 
 ####Tutorial
 
+Note: To use the class browser you will need to be on a GMS system with a graphical display or you will need to log into that system with display forwarding working (e.g. by `ssh -Y $hostname`)
+
 To launch the class browser from the source code directory (git repo or snapshot):
 ```bash
 cd /opt/gms/73W2T82/sw/genome/lib/perl/Genome
