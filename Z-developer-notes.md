@@ -29,5 +29,6 @@ select * from timeline.allocation_event_type;
 insert into timeline.allocation_event_type values ('invalidated');
 \q
 ```
-The schema of the tables is in the 'gms' repo under setup/schema.psql .
+The schema of the tables is in the 'gms' repo under setup/schema.psql  
+
 postgres tip - use singlequotes while inserting values and not double-quotes. PostgreSQL interprets " as being quotes for identifiers, ' as being quotes for strings.
