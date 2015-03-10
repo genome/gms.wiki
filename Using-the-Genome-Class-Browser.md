@@ -19,3 +19,4 @@ ur sys class-browser --namespace-name Genome --port 8081
 Paste the resulting URL in your web browser: http://localhost.localdomain:8081/
 
 You see the pretty GUI below.
+[[Images/ClassBrowser1.png]]
