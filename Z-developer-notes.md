@@ -37,3 +37,6 @@ Use UR_DBI_MONITOR_SQL, for example
 ```
 UR_DBI_MONITOR_SQL=1 genome model build list
 ```
+
+##Where is the staging directory inside TGI ?
+`/gscmnt/sata102/info/ftp-staging/pub/software/gms`
