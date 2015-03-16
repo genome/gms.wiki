@@ -1,1 +1,1 @@
-[[Images/GMS_commandtreev2.png]]
+[[Images/gms_commandtreev2.png]]
