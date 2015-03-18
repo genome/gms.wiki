@@ -40,3 +40,19 @@ UR_DBI_MONITOR_SQL=1 genome model build list
 
 ##Where is the staging directory inside TGI ?
 `/gscmnt/sata102/info/ftp-staging/pub/software/gms`
+
+##How do I stage files onto the FTP site from TGI ?(this will probably change often.)
+```
+- Update the contents of the source/staging area: /gscmnt/sata102/info/ftp-staging/pub/software/gms/
+- Touch "syncme":
+   touch /gscmnt/sata102/info/ftp-staging/pub/software/gms/syncme
+   watch -n1 ls -l /gscmnt/sata102/info/ftp-staging/pub/software/gms/
+- Within 60 seconds, you'll see "syncme" become "syncing"
+- When the rsync to the destination completes, "syncing" will be removed.
+- Note that even a "No Op" sync operation takes upwards of 4 minutes for filesystem analysis.
+
+Recall the new download location:
+https://xfer.genome.wustl.edu/gxfer1/project/gms/
+
+If you update files in gms/testdata a new tarball `GMS1.tgz` will also have to be created.
+```
