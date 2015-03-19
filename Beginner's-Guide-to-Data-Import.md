@@ -122,4 +122,4 @@ NOTE: Replace ?? with sample ids
 
 NOTE: Depending on the amount of resources available to your system or virtual machine you may not be able to start all builds recommended by `clin-seq advise` simultaneously. See the [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]] or [[Quick-VM-Tour | Quick-VM-Tour]] for more details. You can repeat the `clin-seq advise` command as many times as you wish and it will give you the current status of models/builds and how to progress with the next steps until a complete analysis.
 
-An example list of model define commands is [here.](https://gist.github.com/gatoravi/e760ea98c560a059dde9) This will vary depending on instrument-data ID's which are not set in a deterministic fashion.
+An example list of model define commands is [here.](https://gist.github.com/gatoravi/e760ea98c560a059dde9) These commands will vary depending on instrument-data ID's which are not set in a deterministic fashion, hence the users will have to replace the ID's with the ones on their system, the first two commands in the gist show how to obtain the ID's.
