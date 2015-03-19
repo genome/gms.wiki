@@ -33,6 +33,8 @@ Sub-commands for genome:
 ERROR: Please specify valid params for 'genome'.
 ```
 
+For a visual summary of some commonly used GMS commands, please refer to the [[GMS Commands Cheat sheet|GMS-commands-cheatsheet]]
+
 Some commonly used commands have abbreviated versions.  For example, `genome model build view` can also be executed as 'gmbv'.  This convention is followed throughout the GMS and this document.
 
 To view documentation on any GMS command, simply run the command without options and add `--help` to the end.  For example, `genome model build view --help`.
