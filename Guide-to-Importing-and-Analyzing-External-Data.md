@@ -1,6 +1,6 @@
 To demonstrate that the GMS can be run on external data we will import some completely new data from a public repo and run through the GMS pipelines. To proceed you must have an installed version of the GMS (see [Installation Types](Installation-Types-Overview) for options) and have already run the `./setup/prime-system.pl` command as documented in the installation [instructions](https://github.com/genome/gms/wiki/Install) or use the <a href="https://github.com/genome/gms/wiki/Quick-VM-Tour">Pre-configured Virtual Machine</a>. We completed the following tutorial on an AWS instance of the i2.2xlarge type.
 
-NOTE: We are currently hosting a live demonstration of the GMS, installed on Amazon AWS. The [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]] and [[Guide to Importing and Analyzing External Data | Guide-to-Importing-and-Analyzing-External-Data]] have been completed on that instance. The web viewer for that demonstration instance can be browsed at: http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com/. Please visit the tutorial on [[Sharing GMS results using an Amazon AWS Instance | Sharing-GMS-results-using-an-Amazon-AWS-Instance]] for more details on how it was set up and how to connect to it.
+NOTE: We are currently hosting a live demonstration of the GMS, installed on Amazon AWS. The [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]] and [[Guide to Importing and Analyzing External Data | Guide-to-Importing-and-Analyzing-External-Data]] have been completed on that instance. The web viewer for that demonstration instance can be browsed at: http://ec2-52-10-204-88.us-west-2.compute.amazonaws.com/. Please visit the tutorial on [[Sharing GMS results using an Amazon AWS Instance | Sharing-GMS-results-using-an-Amazon-AWS-Instance]] for more details on how it was set up and how to connect to it.
 
 ###Downloading an external data set from GEO/SRA
 
@@ -239,7 +239,7 @@ genome model clin-seq advise --allow-imported --individual='common_name=HCC1143'
 ### Visualizing the results
 
 The results of our own run-through of this tutorial are currently live in this AWS instance:
-http://ec2-54-200-252-44.us-west-2.compute.amazonaws.com/opt/gms/73W2T82/fs/73W2T82/info/model_data/d5814459416f4744b5d02ab8843da9d9/builddbb7bad71d0547f7a3f2c0fafdf0dabb/HCC1143/
+http://ec2-52-10-204-88.us-west-2.compute.amazonaws.com/opt/gms/73W2T82/fs/73W2T82/info/model_data/d5814459416f4744b5d02ab8843da9d9/builddbb7bad71d0547f7a3f2c0fafdf0dabb/HCC1143/
 
 Please feel free to browse these results. See [Location and description of results files in GMS pipelines](Location-and-description-of-results-files-in-GMS-pipelines) for an explanation of the path to most interesting result files (especially the clinseq/medseq results). 
 
