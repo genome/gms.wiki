@@ -233,7 +233,7 @@ To create the required models and start appropriate builds you can use `genome m
 
 ```
 genome model clin-seq advise --allow-imported --individual='common_name=HCC1143'
-genome model clin-seq advise --allow-imported --individual='common_name=HCC1143' --samples='id in [73b7920f458847859307ffa70e133d48,deeb79f7e17a47cb96e9f6c7505dd6f9,d8881d439c2c427e8c599b95d7c6756c]'
+genome model clin-seq advise --allow-imported --individual='common_name=HCC1143' --samples='id in [eb963047a2054fbbad872b35a7a98523,0456ded1220949d09a38726b36d0ed25,9be3ad5f2e5d45e9b3e3680be3e9d5c8]'
 ```
 
 ### Visualizing the results
