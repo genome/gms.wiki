@@ -239,7 +239,7 @@ genome model clin-seq advise --allow-imported --individual='common_name=HCC1143'
 ### Visualizing the results
 
 The results of our own run-through of this tutorial are currently live in this AWS instance:
-http://ec2-52-10-204-88.us-west-2.compute.amazonaws.com/opt/gms/73W2T82/fs/73W2T82/info/model_data/d5814459416f4744b5d02ab8843da9d9/builddbb7bad71d0547f7a3f2c0fafdf0dabb/HCC1143/
+http://ec2-52-10-204-88.us-west-2.compute.amazonaws.com/opt/gms/U6GNV74/fs/U6GNV74/info/model_data/8cae417fdb1648ee8daa88a974a4f596/build99cd0558dd4c4c2ea43076a503c7a78b/HCC1143/
 
 Please feel free to browse these results. See [Location and description of results files in GMS pipelines](Location-and-description-of-results-files-in-GMS-pipelines) for an explanation of the path to most interesting result files (especially the clinseq/medseq results). 
 
