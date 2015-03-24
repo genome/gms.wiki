@@ -43,11 +43,11 @@ To see some results, try clicking on the build ID for the model 'hcc1395-clinseq
 All of the clin-seq (aka 'med-seq') results are available here.  Note that in this example we used the downsampled data instead of the complete data set.  So the results will be conceptually identical to those described in the GMS manuscript but will not match exactly.  We could have easily shared results from the complete analysis but it would cost more to maintain the Amazon instance persistently.  
 
 Individual results can now be browsed and shared by URL.  For example the circos plot for HCC1395 is here:
-http://ec2-52-10-204-88.us-west-2.compute.amazonaws.com/opt/gms/73W2T82/fs/73W2T82/info/model_data/18177dd5eca44514a47f367d9804e17a/build4e7cad31cac5405a9d7db3baa9befdfe/TST1/circos/circos.png
+http://ec2-52-10-204-88.us-west-2.compute.amazonaws.com/opt/gms/U6GNV74/fs/U6GNV74/info/model_data/18177dd5eca44514a47f367d9804e17a/build110d56825c354097a11b97d52f96aef5/TST1/circos/circos.png
 [[Images/aws_sharing/10.png]]
 
 A complete report of annotated SNVs and Indels with supporting read counts in Excel format can be found here:
-http://ec2-52-10-204-88.us-west-2.compute.amazonaws.com/opt/gms/73W2T82/fs/73W2T82/info/model_data/18177dd5eca44514a47f367d9804e17a/build4e7cad31cac5405a9d7db3baa9befdfe/TST1/snv_indel_report/TST1_final_filtered_coding_clean.xls
+http://ec2-52-10-204-88.us-west-2.compute.amazonaws.com/opt/gms/U6GNV74/fs/U6GNV74/info/model_data/18177dd5eca44514a47f367d9804e17a/build110d56825c354097a11b97d52f96aef5/TST1/snv_indel_report/TST1_final_filtered_coding_clean.xls
 
 A detailed description of result files in this build and the other build types can be found here:
 <a href="https://github.com/genome/gms/wiki/Location-and-description-of-results-files-in-GMS-pipelines">Location and description of results files in GMS pipelines</a>

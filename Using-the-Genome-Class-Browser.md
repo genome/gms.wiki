@@ -14,7 +14,7 @@ Note: To use the class browser you will need to be on a GMS system with a graphi
 
 To launch the class browser from the source code directory (git repo or snapshot):
 ```bash
-cd /opt/gms/73W2T82/sw/genome/lib/perl/Genome
+cd /opt/gms/U6GNV74/sw/genome/lib/perl/Genome
 ur sys class-browser --namespace-name Genome --port 8081
 ```
 
