@@ -13,5 +13,5 @@ Software that is used within TGI comes in one of several ways:
 - A custom installation procedure was created with R to work around problems with the publicly available debian packages for R.  We hope to replace that soon.  For now the list of installed CRAN and BioConductor libraries installed can be found here in `gms/setup/install_custom_r/install_custom_r.sh` 
 
 The archives mentioned above get placed in the following directory within TGI and from there they are staged to an FTP server that serves them up:
-/gscmnt/sata102/info/ftp-staging/pub/software/gms/setup/archive-files
+`/gscmnt/sata102/info/ftp-staging/pub/software/gms/setup/archive-files`
 https://xfer.genome.wustl.edu/gxfer1/project/gms/setup/archive-files
