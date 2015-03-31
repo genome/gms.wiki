@@ -1,9 +1,9 @@
-Software is installed into the sGMS in many ways depending on where it comes from and the form it is available in:
+##Software is installed into the sGMS in many ways depending on where it comes from and the form it is available in.
 
-Software that is available publicly as packages:
+###Software that is available publicly as packages:
 - Some software is installed directly in the gms/Makefile using 'sudo apt-get install' commands.  Some of these are listed directly in the Makefile, while others are listed in `gms/setup/packages.lst` and `gms/setup/install_custom_r/packages.r.lst`.
 
-Software that is used within TGI comes in one of several ways:
+###Software that is used within TGI comes in one of several ways:
 - The sGMS itself consists of four git repositories produced by the Genome Institute, <a href="https://github.com/genome/gms">gms</a> (the GMS installer), <a href="https://github.com/genome/genome">genome<a/> (the pipeline code), <a href="https://github.com/genome/UR">ur</a> (our custom object relational mapper), <a href="https://github.com/genome/tgi-workflow">tgi-workflow</a> (for constructing workflows to be run on a cluster), and <a href="https://github.com/genome/gms-webviews">gms-webviews</a> (the sGMS web interface).
 - An archive of pre-compiled binaries specified by `$APPS_DUMP_VERSION` is installed during the make process.  These apps are manually installed software from within the TGI (/gsc/pkg/bio/*) that have not been successfully converted to debian packages yet.  These are installed into `$(GMS_HOME)/sw/apps` which can be accessed by the environment variable `$GENOME_SW` set in `/etc/genome.conf` . If you need to modify the packages that are being installed this way, unpack the most recent archive add/remove packages, repackage it with a name containing the new date and move it to the staging directory.
 - An archive of pre-compiled JAVA binaries specified by `$JAVA_DUMP_VERSION` is installed during the make process.  These apps are also manually installed software that have not been packaged yet.  They are installed into `$(GMS_HOME)/sw/java` which can be accessed by the environment variable `$GENOME_SW_LEGACY_JAVA` set in `/etc/genome.conf`
