@@ -11,7 +11,7 @@ NOTE: We are currently hosting a live demonstration of the GMS, installed on Ama
 If you have already run the `prime-system.pl` script you should skip to the section 'Running the GMS Pipelines' below. To run the GMS in a low resources environment, you should have used the "low_resources" and "memory" options described in the [Install instructions](https://github.com/genome/gms/wiki/Install) or [Beginner's Guide to Installation](https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-Installation) tutorial: 
 
 ```bash
-./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb --metadata=setup/metadata/b6e5b2395bab44289123e9114817a92d.dat
 ```
 
 If you wish you may also set GENOME_USER_EMAIL to the GMS-user's email address in /etc/genome.conf. This is the email address where the user wishes to receive emails when open-lava jobs complete.
