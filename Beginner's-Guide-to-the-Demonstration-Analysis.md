@@ -32,7 +32,7 @@ The reads from (1) ensure at least some minimum coverage across all windows of t
 To install the demo data you should have chosen the "hcc1395_1tenth_percent" option described in the [Install instructions](https://github.com/genome/gms/wiki/Install) or [Beginner's Guide to Installation](https://github.com/genome/gms/wiki/Beginner%27s-Guide-to-Installation) tutorial:
 
 ```bash
-./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb --metadata=setup/metadata/b6e5b2395bab44289123e9114817a92d.dat
 ```
 
 ##Running the GMS pipelines
