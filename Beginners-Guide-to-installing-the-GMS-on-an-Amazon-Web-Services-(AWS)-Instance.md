@@ -77,7 +77,13 @@ bash setup/aws/preinstall.sh
 ```
 [[Images/aws_tutorial/b34.png]]
 
-Note that this pre-install step performs basic provisioning of storage and it assumes that there are two volumes present.  This is the case for the EC2 instance type listed above and several others that will work with this demonstration.  However, if you have more or less of these volumes available in the instance you should customize `setup/aws/preinstall.sh` to match the instance type.  Once the pre-install is complete, change directory to `/opt/src/gms` and run make to start the install of the GMS: 
+Note that this pre-install step performs basic provisioning of storage and it assumes that there are two volumes present.  This is the case for the EC2 instance type listed above and several others that will work with this demonstration.  However, if you have more or less of these volumes available in the instance you should customize `setup/aws/preinstall.sh` to match the instance type.  
+
+On one particular instance with two EBS backed volumes(200 GB each), running `df -h` looks like
+```
+[[Images/aws_tutorial/aws_df_output.jpg]]
+```
+Once the pre-install is complete, change directory to `/opt/src/gms` and run make to start the install of the GMS: 
 ```
 cd /opt/src/gms
 make
