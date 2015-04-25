@@ -75,7 +75,7 @@ As previously, if you update the security group applied to a running instance yo
 #Download the key pair file using wget, modify permissions of this file and log in as 'ubuntu'
 wget https://raw.githubusercontent.com/genome/gms/ubuntu-12.04/setup/aws/sgms-public-key1.pem
 chmod 600 sgms-public-key1.pem
-ssh -i sgms-public-key1.pem ubuntu@54.200.252.44
+ssh -i sgms-public-key1.pem ubuntu@52.10.204.88
 
 #Now perform a few simple queries to test the GMS 
 genome model list
