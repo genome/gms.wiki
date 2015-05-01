@@ -56,3 +56,16 @@ https://xfer.genome.wustl.edu/gxfer1/project/gms/
 
 If you update files in gms/testdata a new tarball `GMS1.tgz` will also have to be created.
 ```
+
+##How do I create a new meta-data dump for the Workflow db?
+Remove Workflow/DataSource/Meta.* and from  /usr/share/perl5/Workflow/DataSource and launch a build. This should regenerate a fresh meta-data dump.
+Sometimes running a build might produce this error, 
+```
+  74 2015-04-29 22:17:18-0500 clia1: ERROR: No schema or dump file found for /opt/gms/8VOJX98/sw/workflow/lib/Workflow/DataSource/Meta.sqlite3.
+   75 2015-04-29 22:17:18-0500 clia1:   Tried schema path /opt/gms/8VOJX98/sw/workflow/lib/Workflow/DataSource/Meta.sqlite3-schema
+   76 2015-04-29 22:17:18-0500 clia1:   and dump path /opt/gms/8VOJX98/sw/workflow/lib/Workflow/DataSource/Meta.sqlite3-dump
+   77 2015-04-29 22:17:18-0500 clia1: If you still have *sqlite3n* SQLite database files please rename them to *sqlite3*, without the 'n' at (eval 358) line 3
+```
+The error shows up if the sqlite3 files are removed but the
+Meta.pm is still present. The error should be resolved if the Meta.pm is removed and a fresh build is launched.
+removed.
