@@ -41,8 +41,9 @@ UR_DBI_MONITOR_SQL=1 genome model build list
 ##Where is the staging directory inside TGI ?
 `/gscmnt/sata102/info/ftp-staging/pub/software/gms`
 
-##How do I stage files onto the FTP site from TGI ?(this will probably change often.)
+##How do I stage files onto the FTP site from TGI ?
 ```
+#The location of the staging directory is likely to change often.
 - Update the contents of the source/staging area: /gscmnt/sata102/info/ftp-staging/pub/software/gms/
 - Touch "syncme":
    touch /gscmnt/sata102/info/ftp-staging/pub/software/gms/syncme
