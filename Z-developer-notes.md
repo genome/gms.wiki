@@ -68,4 +68,4 @@ Sometimes running a build might produce this error,
 ```
 The error shows up if the sqlite3 files are removed but the
 Meta.pm is still present. The error should be resolved if the Meta.pm is removed and a fresh build is launched.
-removed.
+removed. Otherwise `ur update classes-from-db` may work to update the MetaDb. (It will also make changes to the .pm files, but you could revert those afterwards. This method has also been a bit flaky.)  
