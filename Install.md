@@ -165,7 +165,7 @@ Usage
 To install an example set of human cancer data, including reference sequences and annotation data sets, first *log into the system*, then move into the gms repo directory (e.g. `cd /vagrant` or  `cd /vagrant/gms` or `cd ~/gms` or `cd /opt/src/gms`), and finally run the following:
 
 ```bash
-./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb
+./setup/prime-system.pl --data=hcc1395_1tenth_percent --sync=tarball --low_resources --memory=Xgb --metadata=./setup/metadata/18177dd5eca44514a47f367d9804e17a.dat
 ```
 
 After running `prime-system.pl`, log out and log back in.  Some environment settings may be changed during this process that will not take effect until you log in again.
