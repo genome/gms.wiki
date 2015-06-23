@@ -33,7 +33,9 @@
 * [How was this work funded?](#how-was-this-work-funded)
 
 #### How do I cite the GMS?
-A paper submission is under way. Please check back here for citation details.
+The GMS was recently accepted for publication in PLoS Computational Biology. Please check back here for updated citation details soon.
+
+Griffith M*,†, Griffith OL*,†, Smith SM*, Ramu A, Callaway MB, Brummett AM, Kiwala M, Coffmann AC, Regier AA, Oberkfell BJ, Sanderson GE, Mooney TP, Nutter N, Belter EA, Du F, Long RL, Abbott TE, Ferguson I, Morton D, Burnett M, Weible JV, Peck JB, Dukes A, McMichael JF, Lolofie JT, Derickson BR, Hundall J, Skidmore ZL, Ainscough BJ, Dees ND, Schierding WS, Kandoth C, Kim K, Lu C, Harris CC, Maher N, Maher CA, Magrini VJ, Abbott BS, Chen K, Clark E, Das I, Fan X, Hawkins AE, Hepler TG, Wylie TN, Leonard S, Schroeder WE, Shi X, Carmichael KL, Weil M, Wohldstadter RW, Stiehr G, McLellan MD, Pohl CS, Miller CA, Koboldt DC, Walker JR, Eldred JM, Larson DE, Dooling DJ, Ding L, Mardis ER, Wilson RK. 2015. Genome Modeling System: A Knowledge Management Platform for Genomics. PLoS Computational Biology. Accepted. *These authors contributed equally to this work and are listed in alphabetical order. †Corresponding author. 
 
 #### The GMS installation is time consuming. What is the fastest and easiest way for me to take a tour of the system?
 You can download a pre-configured virtual machine with the GMS and demonstration data installed into it. Please refer to the <a href="https://github.com/genome/gms/wiki/Quick-VM-Tour">Quick VM Tour Tutorial</a> for details.
