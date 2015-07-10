@@ -1,5 +1,6 @@
 #Results from Clinseq
 This page is a summary of the result files produced by the Clinseq pipeline of the Genome Modeling System.
+[DOCM results](#DOCM)
 
 ## DOCM
 The primary sites are the canonical mutations that were curated. For example BRAFV600E.
