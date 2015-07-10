@@ -7,6 +7,7 @@ This page is a summary of the result files produced by the Clinseq pipeline of t
 
 ## DOCM
 The DOCM results are in the `docm_report/` folder.
+
 The primary sites are the canonical mutations that were curated. For example BRAFV600E.
 We are also interested in nucleotide changes that result in changes to the neighboring amino acids,
 so we basically permuted the +/- 5 bases of the canonical sites to get the permuted sites.
@@ -16,4 +17,5 @@ In our experience so far we hardly see reads supporting the permuted variants(mo
 
 ## Exome CNV
 The copy-number results from exome data are in the `cnv/exome_cnv/` folder.
+
 The `cnmops.cnvs.txt` would be the best to use at this point, the first three columns are the same as the BED format. The next two columns are the median and mean between the tumor and normal copy-number for the identified segments. The last column is the copy-number of the tumor assuming that the normal is diploid. For example, CN3 means that the tumor has 3 copies of this segment. If you’d like to use a discrete copy-number output, the last column would work. The median of the segment would work if you want to be more precise. A quick check that these values are right would be to look at the `cnmops.segplot_*pdf` plots.
