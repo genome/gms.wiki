@@ -1,9 +1,9 @@
-#Results from Clinseq
+* #Results from Clinseq
 This page is a summary of the result files produced by the Clinseq pipeline of the Genome Modeling System.
 
 ## Table of contents
-[DOCM results](##DOCM)<br>
-[Exome CNV results](##Exome CNV)<br>
+*[DOCM results](##DOCM)<br>
+*[Exome CNV results](##Exome CNV)<br>
 
 
 
