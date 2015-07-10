@@ -1,6 +1,7 @@
+#Results from Clinseq
 This page is a summary of the result files produced by the Clinseq pipeline of the Genome Modeling System.
 
-#h2 DOCM
+## DOCM
 The primary sites are the canonical mutations that were curated. For example BRAFV600E.
 We are also interested in nucleotide changes that result in changes to the neighboring amino acids,
 so we basically permuted the +/- 5 bases of the canonical sites to get the permuted sites.
