@@ -599,6 +599,10 @@ cat example_variants.annotated.tsv | grep -v chromosome_name > example_variants.
 gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --annotation='example_variants.annotated.noheader.tsv' --annotation-format=tgi
 ```
 
+Create a cn-view plot to visualize somatic copy-number results
+```perl
+gmt copy-number cn-view --annotation-build='d00a39c84382427fa0efdec3229e8f5f' --cancer-annotation-db='tgi/cancer-annotation/human/build37-20140205.1' --output-dir='manual_cnview_wgs/' --segments-file='dummy.cnaseq.cnvhmm' --image-type='jpeg' --somatic-build='317aa4fbcf20498fab800843d8151fd0' --gene-targets-file='/gmnt/sata132/techd/mgriffit/reference_annotations/GeneSymbolLists/CancerGeneCensusPlus_Sanger.txt' --name='Cancer_Genes'
+```
 #### Software results
 Software results are associated with most pipelines in the GMS.  These are independent results that are linked into particular builds that, where appropriate, can be used by subsequent builds of the same model, or even builds of different models.  This prevents unnecessary duplication of analyses.  For example, when a new aligner is used, an index of the reference genome must be built for that aligner.  This index is stored as a software result.  In the future, if an alignment is being performed with the same aligner and parameters for that aligner, the existing index will be retrieved as a software result.
 
