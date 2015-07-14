@@ -591,27 +591,27 @@ genome model clin-seq list  --filter name='hcc1395-clinseq' --show wgs_model.nor
 #### Genome model tools
 There are many genome model tools ('gmt's) used in the GMS pipelines and many more that may not be used in a pipeline.  The following are some useful examples: 
 
-Run the *GMS annotator* on an example list of variants:
+Run the **GMS annotator** on an example list of variants:
 ```bash
 wget https://xfer.genome.wustl.edu/gxfer1/project/gms/examples/example_variants.tsv
 grep -v chr example_variants.tsv > example_variants.noheader.tsv
 gmt annotate transcript-variants --annotation-filter=top --variant-file=example_variants.noheader.tsv --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --output-file='example_variants.annotated.tsv'
 ```
 
-Add *read counts and variant allele frequencies* to the annotated variants using some Exome BAMs:
+Add **read counts and variant allele frequencies** to the annotated variants using some Exome BAMs:
 ```bash
 genome model list --filter 'name like "%refalign-exome%"' --show last_complete_build.whole_rmdup_bam_file
 perl -e 'use Genome; $reference_build=Genome::Model::Build->get(106942997); $ref_fasta_path = $reference_build->full_consensus_path('fa'); print "\n\n$ref_fasta_path\n\n";'
 gmt analysis coverage add-readcounts --genome-build=/opt/gms/GMS1/fs/ams1102/info/model_data/2869585698/build106942997/all_sequences.fa --variant-file=example_variants.annotated.tsv --header-prefixes='normal,tumor' --bam-files='/opt/gms/KE56B14/fs/KE56B14/info/build_merged_alignments/merged-alignment-clia1.gsc.wustl.edu-gmsuser-15727-6305caabaf594e6bb28878c4ff116913/6305caabaf594e6bb28878c4ff116913.bam,/opt/gms/KE56B14/fs/KE56B14/info/build_merged_alignments/merged-alignment-clia1.gsc.wustl.edu-gmsuser-36717-86e2649d86fe4be1808e0b9a79bf2aba/86e2649d86fe4be1808e0b9a79bf2aba.bam' --output-file=example_variants.annotated.readcounts.tsv
 ```
 
-Create a mutation diagram or *'lollipop plot'* for each gene mutation:
+Create a mutation diagram or **'lollipop plot'** for each gene mutation:
 ```bash
 cat example_variants.annotated.tsv | grep -v chromosome_name > example_variants.annotated.noheader.tsv
 gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2' --annotation='example_variants.annotated.noheader.tsv' --annotation-format=tgi
 ```
 
-Create a *cn-view plot* to visualize somatic copy-number results
+Create a **cn-view plot** to visualize somatic copy-number results
 ```perl
 gmt copy-number cn-view --annotation-build='d00a39c84382427fa0efdec3229e8f5f' --cancer-annotation-db='tgi/cancer-annotation/human/build37-20140205.1' --output-dir='manual_cnview_wgs/' --segments-file='dummy.cnaseq.cnvhmm' --image-type='jpeg' --somatic-build='317aa4fbcf20498fab800843d8151fd0' --gene-targets-file='/gmnt/sata132/techd/mgriffit/reference_annotations/GeneSymbolLists/CancerGeneCensusPlus_Sanger.txt' --name='Cancer_Genes'
 ```
