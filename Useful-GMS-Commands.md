@@ -44,7 +44,9 @@ Many commands, sub-commands, and options will also display by tab-completion. In
  
 
 ## Example commands
-* [Openlava](#monitoring-jobs-submitted-to-openlava-\(the-sgms-job-scheduler\))<br>
+* [Install exercises](#exercises-to-perform-after-a-fresh-install) <br>
+* [Taxa](#taxa)<br>
+
 ### Exercises to perform after a fresh install
 
 #### Monitoring jobs submitted to openlava (the sGMS job scheduler)
