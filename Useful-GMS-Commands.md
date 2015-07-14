@@ -60,7 +60,7 @@ Many commands, sub-commands, and options will also display by tab-completion. In
   * [Finding reference annotation files used for analysis](#finding-reference-annotation-files-used-for-analysis)<br>
   * [Updating models and builds](#updating-models-and-builds)<br>
   * [Finding result directories, BAM files, and other output](#finding-result-directories,-bam-files,-and-other-output)<br>
-  * [Querying input models from a somatic-variation or clin-seq/med-seq model](#querying-input-models-from-a-somatic\-variation-or-clin\-seq\/med\-seq-model)<br>
+  * [Querying input models from a somatic-variation or clin-seq/med-seq model](#querying-input-models-from-a-somatic(-)variation-or-clin(-)seq(/)med(-)seq-model)<br>
   * [Genome model tools](#genome-model-tools)<br>
 
 ### Exercises to perform after a fresh install
