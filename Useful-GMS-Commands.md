@@ -41,13 +41,7 @@ To view documentation on any GMS command, simply run the command without options
 
 Many commands, sub-commands, and options will also display by tab-completion. In many of the GMS lister commands used below, multiple output styles can be selected.  Most listers allow filtering where a query can be constructed with an 'SQL like' syntax.
 
-### The GMS environment
-Some notes on the location of various GMS components.
-* /opt/gms/$GENOME_SYS_ID is the location of all GMS software and results.  Where $SYS_ID is a unique 7 character alphanumeric string, randomly generated at install time.
-* /opt/gms/GMS1 is the location of the test data 
-* /opt/gms/$GENOME_SYS_ID/db is the location of certain file based databases used during analysis (e.g. COSMIC)
-* /opt/gms/$GENOME_SYS_ID/fs is where disk allocations for all analysis results are stored.
-* /opt/gms/$GENOME_SYS_ID/sw is where all software, git repositories, packages, etc. related to the GMS system are stored. 
+ 
 
 ## Example commands
 
@@ -616,7 +610,13 @@ Get all results for a particular reference sequence build and display basic resu
 ```bash
 perl -e 'use Genome; my @r = Genome::Model::Build::ReferenceSequence::AlignerIndex->get(reference_build_id=>106942997); foreach my $r (@r){$a_id=$r->id; $a_name=$r->aligner_name; $a_version=$r->aligner_version; $a_params=$r->aligner_params; $test_name=$r->test_name; print "$a_id\t$a_name\t$a_version\t$a_params\t$test_name\n"}';
 ```
-
+### Notes on the GMS environment
+Listed below are the location of various GMS components.
+* /opt/gms/$GENOME_SYS_ID is the location of all GMS software and results.  Where $SYS_ID is a unique 7 character alphanumeric string, randomly generated at install time.
+* /opt/gms/GMS1 is the location of the test data 
+* /opt/gms/$GENOME_SYS_ID/db is the location of certain file based databases used during analysis (e.g. COSMIC)
+* /opt/gms/$GENOME_SYS_ID/fs is where disk allocations for all analysis results are stored.
+* /opt/gms/$GENOME_SYS_ID/sw is where all software, git repositories, packages, etc. related to the GMS system are stored.
 
 ### Closing remarks
 The above examples are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with GMS commands can require experimentation.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
