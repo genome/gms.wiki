@@ -45,7 +45,8 @@ Many commands, sub-commands, and options will also display by tab-completion. In
 
 ## Example commands
 * [Install exercises](#exercises-to-perform-after-a-fresh-install) <br>
-* [Taxa](#taxa)<br>
+* [General usage](#exercises-to-perform-after-downloading-the-test-data) <br>
+  * [Taxa](#taxa)<br>
 
 ### Exercises to perform after a fresh install
 
