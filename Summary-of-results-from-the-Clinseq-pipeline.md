@@ -2,8 +2,15 @@
 This page is a summary of the result files produced by the Clinseq pipeline of the Genome Modeling System.
 
 ## Table of contents
-* [DOCM results](#docm)<br>
-* [Exome CNV results](#exome-cnv)<br>
+* [Single Nucleotide Variants(SNV)](#snv)<br>
+  * [DOCM](#docm)<br>
+  * [SNV-indel-report](#snv-indel-report)<br>
+* [Indels](#indel)<br>
+* [Copy Number Variation(CNV)](#cnv)<br>
+  * [WGS CNV results](#wgs-cnv)<br>
+  * [Microarray CNV results](#microarray-cnv)<br>
+  * [Exome CNV results](#exome-cnv)<br>
+
 
 ## DOCM
 The DOCM results are in the `docm_report/` folder.
