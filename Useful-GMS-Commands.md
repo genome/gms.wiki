@@ -261,6 +261,10 @@ Use the somatic-variation model lister, filter on model-group name, and display 
 genome model-group create --models="34c6469f77cd47de9f5731394594dada,77ae30e13e154ddb918b8903fb02ff8d" "HCC1395 somatic models"
 genome model somatic-variation list --filter model_groups.name="HCC1395 somatic models" --show id,name,tumor_model,normal_model
 ```
+Copy an existing model-group to a new model-group and update the processing-profile:
+```bash
+ genome model-group copy 73905 "HCC ClinSeq v4" processing_profile=ac594e8c10ac420aaf8e6cfa64888e92
+```
 
 #### Processing profiles
 Processing profiles are the detailed plans, parameters, and options of an analysis.  For example, a reference-alignment processing profile describes what aligner will be used with what options, how variants will be called from the resulting BAM, etc.  Genome 'models' of each type have a single processing-profile associated with them.  To run an analysis on a set of data in a different way, one could create a new processing-profile and create a new model that uses it.
