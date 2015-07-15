@@ -246,6 +246,10 @@ Get the last complete builds for all models of a model group:
 ```bash
 genome model-group get-last-completed-builds --model-group="HCC1395 reference models" --print-output
 ```
+Get the last run builds(succeeded/failed) for all models of a model group:
+```bash
+genome model-group member list model_group.id=73905 --show +model.latest_build.status,+model.latest_build.id
+```
 
 Use the reference-alignment model lister and filter on model-group name:
 ```bash
@@ -612,7 +616,7 @@ gmt graph mutation-diagram --reference-transcripts='NCBI-human.ensembl/67_37l_v2
 ```
 
 Create a **cn-view plot** to visualize somatic copy-number results
-```perl
+```bash
 gmt copy-number cn-view --annotation-build='d00a39c84382427fa0efdec3229e8f5f' --cancer-annotation-db='tgi/cancer-annotation/human/build37-20140205.1' --output-dir='relapse2/' --segments-file='/gscmnt/gc13027/info/model_data/52f3b8ad88fa4df79196d179aa29e00b/build4c73477e164b470eab1348c90396b435/AML103/cnv/wgs_cnv/cnview/CNView_All/cnaseq.cnvhmm.tsv' --image-type='pdf' --somatic-build='da309160185a464c9707ad6ccb2fed9d' --gene-targets-file='/gscmnt/sata132/techd/mgriffit/reference_annotations/GeneSymbolLists/CancerGeneCensusPlus_Sanger.txt' --name='Cancer_Genes' --cnv-file='/gscmnt/gc13027/info/model_data/52f3b8ad88fa4df79196d179aa29e00b/build4c73477e164b470eab1348c90396b435/AML103/cnv/wgs_cnv/cnvs.hq'
 ```
 #### Software results
