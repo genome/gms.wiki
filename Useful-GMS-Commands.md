@@ -638,11 +638,11 @@ perl -e 'use Genome; my @r = Genome::Model::Build::ReferenceSequence::AlignerInd
 ```
 ### Notes on the GMS environment
 Listed below are the location of various GMS components.
-* /opt/gms/$GENOME_SYS_ID is the location of all GMS software and results.  Where $SYS_ID is a unique 7 character alphanumeric string, randomly generated at install time.
-* /opt/gms/GMS1 is the location of the test data 
-* /opt/gms/$GENOME_SYS_ID/db is the location of certain file based databases used during analysis (e.g. COSMIC)
-* /opt/gms/$GENOME_SYS_ID/fs is where disk allocations for all analysis results are stored.
-* /opt/gms/$GENOME_SYS_ID/sw is where all software, git repositories, packages, etc. related to the GMS system are stored.
+* `/opt/gms/$GENOME_SYS_ID` is the location of all GMS software and results.  Where $SYS_ID is a unique 7 character alphanumeric string, randomly generated at install time.
+* `/opt/gms/GMS1` is the location of the test data 
+* `/opt/gms/$GENOME_SYS_ID/db` is the location of certain file based databases used during analysis (e.g. COSMIC)
+* `/opt/gms/$GENOME_SYS_ID/fs` is where disk allocations for all analysis results are stored.
+* `/opt/gms/$GENOME_SYS_ID/sw` is where all software, git repositories, packages, etc. related to the GMS system are stored.
 
 ### Closing remarks
 The above examples are just that, examples.  There is an almost limitless combination of potentially useful commands composed from the ideas represented above.  Determining what is possible with GMS commands can require experimentation.  Refer to the help documentation for each command to determine what basic options and associated objects are available.  Everything done above can also be done in a Perl script by simply adding 'use Genome' to the script and calling various classes by name.  To know what is possible you may have to review the code itself.
