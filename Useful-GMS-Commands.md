@@ -317,6 +317,11 @@ To list all feature lists in the system
 genome feature-list list
 ```
 
+To list information for a specific ROI (region of interest) file
+```bash
+genome feature-list list --filter name="11111001 capture chip set"
+```
+
 #### Instrument data
 Instrument data are single pieces of data from some high-throughput platform.  In the GMS we use primarily Illumina sequence data and genotype microarray data.  A single piece of Illumina instrument data is usually a single lane from a flowcell.  If multiple samples were pooled, indexed and sequenced in a single lane, there will be one piece of instrument data for each lane/index combination.  Note that exome or other capture data is defined as such by the presence of a `target_region_set_name` associated with the instrument data.  Whole genome data and RNA-seq data will not have a target region set associated with it. 
 
