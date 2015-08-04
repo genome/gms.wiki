@@ -173,7 +173,7 @@ List all models but change the output format to one of 'text', 'pretty', 'html',
 genome model list --show name,type_name,creation_date --style tsv
 ```
 
-List models by filtering on a group of ID's
+List models by filtering on a group of ID's, the 'in' syntax is very helpful to filter based on a group of valid values:
 ```bash
 genome model reference-alignment list --filter 'subject.extraction_label in ["TCGA-A2-A04P-10A-01D-A128-09","TCGA-A2-A04Q-10A-01D-A128-09"]'
 ```
