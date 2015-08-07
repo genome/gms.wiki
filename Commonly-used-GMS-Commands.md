@@ -291,6 +291,8 @@ genome processing-profile view --processing-profile 'Default Reference Alignment
 Create a new reference-alignment processing profile, based on an existing one and increase the number of threads used by BWA from 4 to 8:
 ```bash
 genome processing-profile create reference-alignment --based-on=2635769 --read-aligner-params='-t 8 -q 5::' --name='Feb 2014 Test Reference Alignment'
+
+genome processing-profile create rna-seq --based-on=56d4842f4db64d199cf18c55ff20705a  --name=December 2014 OvationV2 RNA-seq - No Chimerascan - Candidate 1 --fusion-detector "" --fusion-detector-params "" --fusion-detector-version ""
 ```
 
 Now view this new reference-alignment processing profile:
