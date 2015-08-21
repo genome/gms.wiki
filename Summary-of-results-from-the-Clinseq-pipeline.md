@@ -37,8 +37,8 @@ A couple of rough guidelines that might be helpful in this regard,
 ### DOCM
 The Database of canonical mutations(DOCM) is a resource that is an effort from folks at MGI. The web-server is [here.](http://docm.genome.wustl.edu/) We are obviously interested in using this resource as well. The way we use DOCM is by looking at all the DOCM positions and counting the number of reads supporting the reference and variant alleles using [bam-readcount.](https://github.com/genome/bam-readcount) This offers us to be very sensitive and look for variants that might have very little read support. This tradeoff of specificity for sensitivity is affordable since we are looking at a fairly 'small' number of curated sites. Almost all of these sites will have zero reads supporting the alternate allele.
 
-DOCM has a concept of 'primary' and 'permuted' sites. The primary sites are the canonical mutations that were curated. For example BRAFV600E. We are also interested in nucleotide changes that result in changes to the neighboring amino acids, so we basically permuted the +/- 5 bases of the canonical sites to get the permuted sites.
-So if the original ‘primary’ site was chr1:10000, we look for all possible changes from chr1:9995-10005
+DOCM has a concept of 'primary' and 'permuted' sites. The primary sites are the canonical mutations that were curated. For example `BRAFV600E`. We are also interested in nucleotide changes that result in changes to the neighboring amino acids, so we basically permuted the +/- 5 bases of the canonical sites to get the permuted sites.
+So if the original ‘primary’ site was `chr1:10000`, we look for all possible changes from `chr1:9995-10005`
 The column primary is a 0/1 field that tells you if this was a primary site or a permuted site.
 
 In our experience so far we usually don't see reads supporting the permuted variants(most sites have zero reads supporting the variant allele) but it’s good to make sure. The primary sites are definitely interesting for followup.
