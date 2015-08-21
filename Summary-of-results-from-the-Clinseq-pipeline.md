@@ -94,6 +94,21 @@ The visualizations are in the folder `CNView_*` These visualizations were produc
 
 
 ## Structural variants
+Structural variants identified from DNA sequencing data are in the `sv/` folder. Currently the structural variants are identified from WGS data using BreakDancer and a couple of validation tools such as Tigra-SV. Breakdancer calls SVs based on abnormal insert sizes between read-pairs. Modern SV callers such as Lumpy integrate information from split-reads as well but integrating Lumpy into the pipelines has been on our to-do list for a while now. The identified structural variants are in the file `sv/svs.hq.merge.annot.somatic` These structural variants have read-support in the tumor sample and no read support in the normal and hence potentially somatic.
+
+The different types of structural variants that BreakDancer identifies are 
+1. CTX - Inter-chromosomal translocations
+2. ITX - Intra-chromosomal translocations
+3. DEL - Deletions
+4. INV - Inversions
+5. INS - Insertions
+The number of calls for each SV type are summarized in the file `sv/Stats.tsv`. This is based on the raw calls prior to any sort of review.
+
+Most of the focus in ClinSeq so far has been on inter-chromosomal translocations. These are denoted by the string "CTX" in the `sv/svs.hq.merge.annot.somatic` file. These are pulled out and stored separately in a different file `CandidateSvCodingFusions.tsv`.
+
+[[Images/clinseq_tutorial/example_pairoscope_image.png]]
+
+A basic visualization tool Pairoscope(http://pairoscope.sourceforge.net/) is run on the per-sample alignments to visualize the read-pairs which span the CTX junctions. These visualizations are stored in the `sv/pairoscope` folder. Separate visualizations are available for tumor and normal samples. The number of reads that Pairoscope finds is also stored in the `CandidateSvCodingFusions.tsv` file. SV's with Pairoscope read-support in both the tumor and normal are likely to be germline variants. These CTX's are also run through the DgiDB API to see if the SV spans any druggable targets. These results are in the `sv/CandidateSvCodingFusions.tsv.dgidb/` folder.
 
 ## Clonality
 
