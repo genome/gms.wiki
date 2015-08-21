@@ -51,8 +51,16 @@ The DOCM results are in the `docm_report/` folder.
 
 ##CNV
 
+### WGS CNV
+Whole genome data usually produces the 'cleanest' CNV calls due to the uniform coverage profiles across the genome. 
+The algorithm we use for calling somatic copy-number changes is CopyCat by Chris Miller et al. The WGS cnv results are in the folder `cnv/wgs_cnv`. 
+
+The read-depth and CNV information for 10kb windows across the genome are in the `wgs_cnv/cnvs.hq` file. The format of this file is `chromosome position tumor_readdepth normal_readdepth copy_number_difference_tumor_normal` The copy-number segments identified by CopyCat are in `wgs_cnv/cnview/CNView_All/cnaseq.cnvhmm.tsv` These segments are of the format `chr start end num_probes num_probes tumor_copynumber tumor_copynumber normal_copynumber normal_copynumber NA Gain/Loss` As you can see, some of these columns are repetitive and one of the columns is actually NA, this is the format that the visualization tool CnView expects(based on an earlier copy-number caller called cnvhmm), and we've modified the pipelines to produce files of similar format.
+
+The visualizations of the copy number calls are in the folder `CNView_*` These visualizations were produced by an in-house script called CnView. The y axis is the absolute copy number difference between tumor and normal. The background data is obtained from the `cnvs.hq` file while the actual copy-number variable segments are plotted using the `cnaseq.cnvhmm.tsv`. The color coding for gains and losses is done using absolute cutoffs which are indicated in the legends. The different folders `CNView_All/`, `CNView_AntineoplasticTargets_DrugBank/`, `CNView_CancerGeneCensusPlus_Sanger/` and `CNView_Kinase_dGene/` differ in the genes that are annotated in the figures. For example if you would like figures which highlight just the cancer genes the plots in `CNView_CancerGeneCensusPlus_Sanger/` would be the ones to look at. This is useful especially for large segments when the number of genes in the identified CNV segment is large.
+
 ### Exome CNV
-The copy-number results from Exome sequencing if available are in the `cnv/exome_cnv/` folder.
+The copy-number results from Exome sequencing if available are in the `cnv/exome_cnv/` folder. 
 
 The `cnmops.cnvs.txt` file contains the copy number calls. The first three columns are the identical to the BED format ("chr", "start", "end"). The next two columns are the median and mean copy-number difference between the tumor and normal copy-number for each segment. The last column is the copy-number of the tumor assuming that the normal is diploid. For example, CN3 means that the tumor has 3 copies of this segment. If you’d like to use a discrete copy-number output, the last column would work. The median of the segment would work if you want to be more precise(not rounded to the nearest integer). 
 
@@ -63,12 +71,21 @@ The figures in the CNView* folders provide alternate visualizations, however the
 
 An effort was made to extract posterior probabilities for the CNV calls, CnMops did not provide this output by default at the time of writing. These values are in the `cnmops.cnvs.filtered.txt` file. However the version of CnMops currently  installed at MGI seems to have a bug which prints sometimes spits out incorrect chromosomes in the `cnmops.cnvs.filtered.txt` This has been fixed in the newer versions of CnMops but we haven't switched over to the newer versions yet. Hence this file is not recommended to be used.
 
-### Exome CNV
+The exome-cnv step is run only on the regions which were captured for exome sequencing. The region of interest file is obtained from the reference-alignment model. This tells us what were the regions that were captured for sequencing. If the tumor and normal samples were run on distinct capture reagents then an intersection of the capture regions is used for the analysis. Using incorrect regions can render the exome-CNV analysis useless as it becomes hard to obtain an accurate picture of baseline normal coverage(skewed by regions of no/very low coverage). The actual genomic regions used for the analysis are saved in the file `exome_cnv/tumor.normal.ROI.intersect.bed`.
 
+If you would like to debug what went wrong with the exome-cnv step or are super-inclined to dive into the data, the R session is stored as an R object in the file `exome_cnv/cnmops.RD.Robject`. Open up an R session and use `load()` to load this file into memory and you have all the data structures used to produced this result.
 
 ### Microarray CNV
 
-The microarray CNV results are in the `cnv/microarray_cnv/` folder. 
+The microarray CNV results are in the `cnv/microarray_cnv/` folder. The microarray data is probe level intensity data. CopyNumber is inferred by comparing the probe intensities to a set of reference probes and then by clustering(segmenting) probes with similar intensities. We use the Circular Binary Segmentation(CBS) algorithm by Olshen and Venkatraman for this analysis. This algorithm is implemented in the R package `DNACopy`. The segments with mean intensity above or below 'normal' intensity(determined from the reference probes) are inferred to be copy-number variable segments. When both tumor and normal microarray data is available the difference in the log intensity between the tumor and normal is used, when only the tumor microarray data is used analysis can be performed using just the tumor intensity data.
+
+The individual probe level intensity and copy-number values are in `microarray_cnv/cnvs.hq`. The number of probes in this file depends on the array used. We currently use arrays which have about 4.2 million probes on them(most of these are common SNPs/INDELs). 
+
+The identified CNV segments are in the `microarray_cnv/cnvs.diff.cbs.cnvhmm` file. These segments are of the format 
+`chr start end num_probes num_probes tumor_copynumber tumor_copynumber normal_copynumber normal_copynumber NA Gain/Loss` As you can see, some of these columns are repetitive, this is the format that the visualization tool CnView expects(based on an earlier copy-number caller called cnvhmm).
+
+The visualizations are in the folder `CNView_*` These visualizations were produced by CnView with WGS data in mind. The y axis is the absolute copy number difference between tumor and normal whereas microarray data is usually plotted on a log scale, hence these plots look incredibly noisy. The individual tumor and normal array files are in `tumor.copynumber.original` and `normal.copynumber.original`. These are obtained from the genotype microarray builds. These files contain LogR and BAF values at each probe for each sample.
+
 
 ## Structural variants
 
