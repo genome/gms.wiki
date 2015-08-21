@@ -43,14 +43,12 @@ The column primary is a 0/1 field that tells you if this was a primary site or a
 
 In our experience so far we usually don't see reads supporting the permuted variants(most sites have zero reads supporting the variant allele) but it’s good to make sure. The primary sites are definitely interesting for followup.
 
-#### Files to use
 The DOCM results are in the `docm_report/` folder.
 
 
 ## Indels
 
 ##CNV
-
 ### WGS CNV
 Whole genome data usually produces the 'cleanest' CNV calls due to the uniform coverage profiles across the genome. 
 The algorithm we use for calling somatic copy-number changes is CopyCat by Chris Miller et al. The WGS cnv results are in the folder `cnv/wgs_cnv`. 
