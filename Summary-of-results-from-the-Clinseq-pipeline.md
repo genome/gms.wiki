@@ -1,12 +1,12 @@
 **This page is work-in-progress**
 #Results from Clinseq
-This page is a summary of the result files produced by the Clinseq pipeline of the Genome Modeling System.
+This page is a summary of the results produced by the Clinseq pipeline of the Genome Modeling System.
 
 In the examples below the base directory assumed is,
 ```
 $clinseq_build_data_directory/$sample_identifier/
 ```
-The $sample_identifier can be a individual_common_name or a sample_name or any other valid identifier depending on the samples that serve as input to the clin-seq model.
+The $sample_identifier can be a individual_common_name or a sample_name or any other valid identifier depending on the samples that serve as input to the Clinseq model.
 
 ## Table of contents
 * [Single Nucleotide Variants(SNV)](#snv)<br>
@@ -25,7 +25,7 @@ The $sample_identifier can be a individual_common_name or a sample_name or any o
 * [QC reports](#qc-reports)<br>
 
 ## SNV
-The Single Nucleotide Variant(SNV) results are a major portion of the ClinSeq build's output and there are several different directories containing these results currently. This can be quite confusing at first but once you identify your use-case you should be able to figure out where to look pretty quickly.
+The Single Nucleotide Variant(SNV) results are a major portion of the Clinseq build's output and there are several different directories containing these results currently. This can be quite confusing at first but once you identify your use-case you should be able to figure out where to look pretty quickly.
 
 A couple of rough guidelines that might be helpful in this regard,
 1. If you are looking for read-support for all somatic variants in the sample look at [SNV-indel-report](#snv-indel-report.) This recently added tool should satisfy most of your needs with respect to SNVs and INDELs.
