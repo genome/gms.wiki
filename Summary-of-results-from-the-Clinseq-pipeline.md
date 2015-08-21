@@ -57,6 +57,8 @@ The algorithm we use for calling somatic copy-number changes is CopyCat by Chris
 
 The read-depth and CNV information for 10kb windows across the genome are in the `wgs_cnv/cnvs.hq` file. The format of this file is `chromosome position tumor_readdepth normal_readdepth copy_number_difference_tumor_normal` The copy-number segments identified by CopyCat are in `wgs_cnv/cnview/CNView_All/cnaseq.cnvhmm.tsv` These segments are of the format `chr start end num_probes num_probes tumor_copynumber tumor_copynumber normal_copynumber normal_copynumber NA Gain/Loss` As you can see, some of these columns are repetitive and one of the columns is actually NA, this is the format that the visualization tool CnView expects(based on an earlier copy-number caller called cnvhmm), and we've modified the pipelines to produce files of similar format.
 
+[[Images/clinseq_tutorial/example_wgs_cnv_wg.jpeg]]
+
 The visualizations of the copy number calls are in the folder `CNView_*` These visualizations were produced by an in-house script called CnView. The y axis is the absolute copy number difference between tumor and normal. The background data is obtained from the `cnvs.hq` file while the actual copy-number variable segments are plotted using the `cnaseq.cnvhmm.tsv`. The color coding for gains and losses is done using absolute cutoffs which are indicated in the legends. The different folders `CNView_All/`, `CNView_AntineoplasticTargets_DrugBank/`, `CNView_CancerGeneCensusPlus_Sanger/` and `CNView_Kinase_dGene/` differ in the genes that are annotated in the figures. For example if you would like figures which highlight just the cancer genes the plots in `CNView_CancerGeneCensusPlus_Sanger/` would be the ones to look at. This is useful especially for large segments when the number of genes in the identified CNV segment is large.
 
 ### Exome CNV
@@ -66,6 +68,8 @@ The `cnmops.cnvs.txt` file contains the copy number calls. The first three colum
 
 A quick check to visualize the CNV segments are the `cnmops.segplot_*pdf` plots. There are chromosome level plots
 as well as a whole-genome plot. The x axis is the chromosome co-ordinate and the y axis is `log(tumor_copy_number/normal_copy_number)`. You can deduce that if the tumor and normal have identical inferred copy-numbers(CnMops does this using the read-depth information.) you get `log(1)` which is equal to zero. Thus this plot usually has the majority of the points clustered around zero with the CNV segments being outliers.
+
+[[Images/clinseq_tutorial/example_exome_cnv_wg.png]]
 
 The figures in the CNView* folders provide alternate visualizations, however these plots were designed with Whole Genome data in mind and since exome data usually has a higher variance in terms of read-depth these visualizations are usually incredible noisy and not very useful. The `cnmops.segplot_*pdf` plots are first recommended for any inference. 
 
@@ -83,6 +87,8 @@ The individual probe level intensity and copy-number values are in `microarray_c
 
 The identified CNV segments are in the `microarray_cnv/cnvs.diff.cbs.cnvhmm` file. These segments are of the format 
 `chr start end num_probes num_probes tumor_copynumber tumor_copynumber normal_copynumber normal_copynumber NA Gain/Loss` As you can see, some of these columns are repetitive, this is the format that the visualization tool CnView expects(based on an earlier copy-number caller called cnvhmm).
+
+[[Images/clinseq_tutorial/example_ma_cnv_wg.jpeg]]
 
 The visualizations are in the folder `CNView_*` These visualizations were produced by CnView with WGS data in mind. The y axis is the absolute copy number difference between tumor and normal whereas microarray data is usually plotted on a log scale, hence these plots look incredibly noisy. The individual tumor and normal array files are in `tumor.copynumber.original` and `normal.copynumber.original`. These are obtained from the genotype microarray builds. These files contain LogR and BAF values at each probe for each sample.
 
