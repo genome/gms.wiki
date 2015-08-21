@@ -52,9 +52,23 @@ The DOCM results are in the `docm_report/` folder.
 ##CNV
 
 ### Exome CNV
-The copy-number results from exome data are in the `cnv/exome_cnv/` folder.
+The copy-number results from Exome sequencing if available are in the `cnv/exome_cnv/` folder.
 
-The `cnmops.cnvs.txt` would be the best to use at this point, the first three columns are the same as the BED format. The next two columns are the median and mean between the tumor and normal copy-number for the identified segments. The last column is the copy-number of the tumor assuming that the normal is diploid. For example, CN3 means that the tumor has 3 copies of this segment. If you’d like to use a discrete copy-number output, the last column would work. The median of the segment would work if you want to be more precise. A quick check that these values are right would be to look at the `cnmops.segplot_*pdf` plots.
+The `cnmops.cnvs.txt` file contains the copy number calls. The first three columns are the identical to the BED format ("chr", "start", "end"). The next two columns are the median and mean copy-number difference between the tumor and normal copy-number for each segment. The last column is the copy-number of the tumor assuming that the normal is diploid. For example, CN3 means that the tumor has 3 copies of this segment. If you’d like to use a discrete copy-number output, the last column would work. The median of the segment would work if you want to be more precise(not rounded to the nearest integer). 
+
+A quick check to visualize the CNV segments are the `cnmops.segplot_*pdf` plots. There are chromosome level plots
+as well as a whole-genome plot. The x axis is the chromosome co-ordinate and the y axis is log(tumor_copy_number/normal_copy_number). You can deduce that if the tumor and normal have identical inferred copy-numbers(CnMops does this using the read-depth information.) you get log(1) which is equal to zero. Thus this plot usually has the majority of the points clustered around zero with the CNV segments being outliers.
+
+The figures in the CNView* folders provide alternate visualizations, however these plots were designed with Whole Genome data in mind and since exome data usually has a higher variance in terms of read-depth these visualizations are usually incredible noisy and not very useful. The `cnmops.segplot_*pdf` plots are first recommended for any inference. 
+
+An effort was made to extract posterior probabilities for the CNV calls, CnMops did not provide this output by default at the time of writing. These values are in the `cnmops.cnvs.filtered.txt` file. However the version of CnMops currently  installed at MGI seems to have a bug which prints sometimes spits out incorrect chromosomes in the `cnmops.cnvs.filtered.txt` This has been fixed in the newer versions of CnMops but we haven't switched over to the newer versions yet. Hence this file is not recommended to be used.
+
+### Exome CNV
+
+
+### Microarray CNV
+
+The microarray CNV results are in the `cnv/microarray_cnv/` folder. 
 
 ## Structural variants
 
