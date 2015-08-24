@@ -120,5 +120,8 @@ The variants used and the CNV results are also present in the same folder. The c
 The R script that replicates the SciClone analysis(`sciclone.tumor_exome_day0.R`) and the files containing the subclone information(`sciclone.*.clusters.txt`) are also present in the same folder. Whilst the automated analysis is a quick way to identify apparent clusters we typically use variants that we are really confident about and possibly manually reviewed to confirm the results. WGS data has a lot more events compared to exome data and we hence might be more powered to detect sub-clones in WGS.
 
 ## IGV sessions
+It is always nice to pop open IGV and visualize/understand an event that algorithms have identified in the data. To make this process a little less painful session files are pre-generated and are present as XML files in the `igv` folder. All you have to do next is open IGV and click on `Load session` to load the session files. 
 
+The session files load the relevant alignments for the clinseq model, e.g WGS, exome and RNA seq alignments for the tumor and normal samples where available. You will see a bunch of session files numbered level1-level7, details about what variants/tracks are loaded in the different sessions can be found in the `DumpIgvXml.log.txt` file. The different BED files that are loaded are from the somatic-variation builds. Level1 auto-loads the minimum set of SNVs/INDELs.
+ 
 ## QC reports
