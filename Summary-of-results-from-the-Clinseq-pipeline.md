@@ -9,6 +9,7 @@ $clinseq_build_data_directory/$sample_identifier/
 The $sample_identifier can be a individual_common_name or a sample_name or any other valid identifier depending on the samples that serve as input to the Clinseq model.
 
 ## Table of contents
+* [QC reports](#qc-reports)<br>
 * [Single Nucleotide Variants(SNV)](#snv)<br>
   * [DOCM](#docm)<br>
   * [SNV-indel-report](#snv-indel-report)<br>
@@ -22,7 +23,12 @@ The $sample_identifier can be a individual_common_name or a sample_name or any o
 * [Structural Variants(SV)](#structural-variants)<br>
 * [Clonality](#clonality)<br>
 * [IGV sessions](#igv-sessions)<br>
-* [QC reports](#qc-reports)<br>
+
+
+## QC reports
+One of the first things to look at when a clin-seq build is run for the first time is the metrics from the sequencing experiment. Things such as the amount of coverage observed in the various samples, the inferred insert size, concordance based on different metrics(e.g SNP concordance with dbSNP) etc. can provide valuable clues as to what to expect from the analysis results. 
+
+The QC reports are present in the `input` folder. The file `QC_Report.tsv` has a majority of the metrics that we typically used. This file lists the instrument-data, processing-profiles, input-builds, somatic-variation statistics, library level information such as insert-sizes and a bunch of other miscellaneous QC metrics. If you need them further metrics are available within the various subfolders under `input`. For example the `wgs`, `exome` and `rnaseq` folders contain per-lane and summary BAM-QC results for the different datasets. This can be useful to identify lane-level artefacts and capture efficiency for example. A lot of these metrics are produced by running the BAM files through [Picard](http://broadinstitute.github.io/picard/). Flowcell level information is also available under the `APIPE_reports` folder for different samples. This is produced by querying the APIPE databases with the sample name. We used to pull metrics from the LIMS tables as well but that process has hence been discontinued. A lot of the commonly used metrics are aggregated in the `summary/Stats.tsv` This file along with `QC_Report.tsv` typically contains most of the information that one needs to understand the quality of the sample/sequencing experiment.
 
 ## SNV
 The Single Nucleotide Variant(SNV) results are a major portion of the Clinseq build's output and there are several different directories containing these results currently. This can be quite confusing at first but once you identify your use-case you should be able to figure out where to look pretty quickly.
@@ -124,4 +130,3 @@ It is always nice to pop open IGV and visualize/understand an event that algorit
 
 The session files load the relevant alignments for the clinseq model, e.g WGS, exome and RNA seq alignments for the tumor and normal samples where available. You will see a bunch of session files numbered level1-level7, details about what variants/tracks are loaded in the different sessions can be found in the `DumpIgvXml.log.txt` file. The different BED files that are loaded are from the somatic-variation builds. Level1 auto-loads the minimum set of SNVs/INDELs.
  
-## QC reports
