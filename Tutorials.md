@@ -6,7 +6,7 @@
 [[Beginner's Guide to the Demonstration Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]]  
 [[Beginner's Guide to the GMS Web Viewer | Beginner's-Guide-to-the-GMS-Web-Viewer]]<br>
 [[Guide to Importing and Analyzing External Data | Guide-to-Importing-and-Analyzing-External-Data]]  
-[[Explore Useful GMS Commands | Commonly-used-GMS-Commands.md]]<br>
+[[Explore Useful GMS Commands | Commonly-used-GMS-Commands]]<br>
 [[Sharing GMS results using an Amazon AWS Instance | Sharing-GMS-results-using-an-Amazon-AWS-Instance]]<br>
 [[How to create new processing profiles | How-to-create-new-processing-profiles]]
 
