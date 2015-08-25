@@ -85,7 +85,7 @@ genome model build view model.name=hcc1395-clinseq
 
 To further explore results and GMS commands in this demonstration instance, please refer to additional tutorials such as:
 - [[Beginner's-Guide-to-the-Demonstration-Analysis | Beginner's-Guide-to-the-Demonstration-Analysis]]
-- [[Useful-GMS-Commands | Useful-GMS-Commands]]
+- [[Commonly-used-GMS-Commands | Commonly-used-GMS-Commands]]
 - [[Location-and-description-of-results-files-in-GMS-pipelines | Location-and-description-of-results-files-in-GMS-pipelines]]
 
 ### Setting up sharing during the initial creation of a new GMS instance
