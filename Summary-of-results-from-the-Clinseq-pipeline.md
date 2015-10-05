@@ -133,5 +133,6 @@ It is always nice to pop open IGV and visualize/understand an event that algorit
 The session files load the relevant alignments for the clinseq model, e.g WGS, exome and RNA seq alignments for the tumor and normal samples where available. You will see a bunch of session files numbered level1-level7, details about what variants/tracks are loaded in the different sessions can be found in the `DumpIgvXml.log.txt` file. The different BED files that are loaded are from the somatic-variation builds. Level1 auto-loads the minimum set of SNVs/INDELs.
  
 ## Circos plots
-TBD
+[[Images/clinseq_tutorial/example_circos_plot.png]]
+
 
