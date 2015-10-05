@@ -1,4 +1,3 @@
-**This page is work-in-progress**
 #Results from Clinseq
 This page is a summary of the results produced by the Clinseq pipeline of the Genome Modeling System.
 
