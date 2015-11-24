@@ -1,7 +1,8 @@
 ## Introduction
 In the following sections we will go through many genome model system (GMS) commands that are useful for creating, running, monitoring and exploring analyses.  This tutorial assumes you have already completed the GMS installation.  Some commands will be relevant with a fresh install.  Some commands will assume that you have also downloaded our test data set (see installation document for details).  The test data consists of whole genome (WGS), exome, and RNA-seq data from HCC1395 and HCC1395/BL breast cancer cell lines.  Finally, some commands will only be relevant after you have successfully generated results from the test builds.  You should complete the installation and simple tutorial before getting into some of the more advanced commands here.  This document is provided as a reference.  There are many more possibilities than what is depicted here but the hope is that between these examples and the help documentation for each command, you will be able to figure out most things needed to use the standalone GMS (sGMS). 
 
-GMS commands follow a simple pattern. The top level program is `genome` and all other commands are subcommands of the genome command. Typing a command at the command line with either `--help` or no arguments will display available subcommands and a brief description of them. Subcommands with additional subcommands are indicated by an ellipsis next to the name (...) For example:
+GMS commands follow a simple pattern. The top level program is `genome` and all other commands are subcommands of the genome command. Typing a command at the command line with either `--help` or no arguments will display available subcommands and a brief description of them. Subcommands with additional subcommands are indicated by an ellipsis next to the name `(...)`
+For example:
 ```
 $ genome
 Sub-commands for genome:
