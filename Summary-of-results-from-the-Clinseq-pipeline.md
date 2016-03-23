@@ -100,7 +100,7 @@ The visualizations are in the folder `CNView_*` These visualizations were produc
 
 ##LOH
 ###Filtering
-LOH segments with a average tumor variant allele frequency > 0.95 || < 0.05(these are presumably homozygous in the tumor) AND with at-least 10 SNPs in the segment are retained.
+LOH segments with a average tumor variant allele frequency `> 0.95 || < 0.05` (these are presumably homozygous in the tumor) AND with at-least 10 SNPs in the segment are retained.
 
 ## Structural variants
 Structural variants identified from DNA sequencing data are in the `sv/` folder. Currently the structural variants are identified from WGS data using BreakDancer and a couple of validation tools such as Tigra-SV. Breakdancer calls SVs based on abnormal insert sizes between read-pairs. Modern SV callers such as Lumpy integrate information from split-reads as well but integrating Lumpy into the pipelines has been on our to-do list for a while now. The identified structural variants are in the file `sv/svs.hq.merge.annot.somatic` These structural variants have read-support in the tumor sample and no read support in the normal and hence potentially somatic.
