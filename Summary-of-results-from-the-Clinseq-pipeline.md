@@ -19,6 +19,7 @@ The `$sample_identifier` can be a individual_common_name like "BRC38", "TST1" et
   * [WGS CNV results](#wgs-cnv)<br>
   * [Microarray CNV results](#microarray-cnv)<br>
   * [Exome CNV results](#exome-cnv)<br>
+* [Loss of heterozygosity(LOH)](#loh)<br>
 * [Structural Variants(SV)](#structural-variants)<br>
 * [Clonality](#clonality)<br>
 * [IGV sessions](#igv-sessions)<br>
@@ -97,6 +98,9 @@ The identified CNV segments are in the `microarray_cnv/cnvs.diff.cbs.cnvhmm` fil
 
 The visualizations are in the folder `CNView_*` These visualizations were produced by CnView with WGS data in mind. The y axis is the absolute copy number difference between tumor and normal whereas microarray data is usually plotted on a log scale, hence these plots look incredibly noisy. The individual tumor and normal array files are in `tumor.copynumber.original` and `normal.copynumber.original`. These are obtained from the genotype microarray builds. These files contain LogR and BAF values at each probe for each sample.
 
+##LOH
+###Filtering
+LOH segments with a average tumor variant allele frequency > 0.95 || < 0.05(these are presumably homozygous in the tumor) AND with at-least 10 SNPs in the segment are retained.
 
 ## Structural variants
 Structural variants identified from DNA sequencing data are in the `sv/` folder. Currently the structural variants are identified from WGS data using BreakDancer and a couple of validation tools such as Tigra-SV. Breakdancer calls SVs based on abnormal insert sizes between read-pairs. Modern SV callers such as Lumpy integrate information from split-reads as well but integrating Lumpy into the pipelines has been on our to-do list for a while now. The identified structural variants are in the file `sv/svs.hq.merge.annot.somatic` These structural variants have read-support in the tumor sample and no read support in the normal and hence potentially somatic.
