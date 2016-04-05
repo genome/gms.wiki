@@ -116,7 +116,7 @@ After modifying the `/etc/genome.conf` file, be sure to log out and log back in 
 ```sh
 $ cd
 $ wget -r ftp://ftp.ensembl.org/pub/current_mysql/homo_sapiens_core_76_38/
-$ cd cd ftp.ensembl.org/pub/current_mysql/homo_sapiens_core_77_38/
+$ cd ftp.ensembl.org/pub/current_mysql/homo_sapiens_core_77_38/
 $ gunzip *.gz
 $ mysql -u mse homo_sapiens_core_76_38 < homo_sapiens_core_76_38.sql
 $ mysqlimport -u mse --fields_escaped_by=\\ homo_sapiens_core_76_38 -L *.txt
