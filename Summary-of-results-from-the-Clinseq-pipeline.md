@@ -99,8 +99,10 @@ The identified CNV segments are in the `microarray_cnv/cnvs.diff.cbs.cnvhmm` fil
 The visualizations are in the folder `CNView_*` These visualizations were produced by CnView with WGS data in mind. The y axis is the absolute copy number difference between tumor and normal whereas microarray data is usually plotted on a log scale, hence these plots look incredibly noisy. The individual tumor and normal array files are in `tumor.copynumber.original` and `normal.copynumber.original`. These are obtained from the genotype microarray builds. These files contain LogR and BAF values at each probe for each sample.
 
 ##LOH
-###Filtering
-LOH segments with a average tumor variant allele frequency `> 0.95 || < 0.05` (these are presumably homozygous in the tumor) AND with at-least 10 SNPs in the segment are retained. These two parameters are specified by the `minprobes` and `min_segmean` parameters of the `IdentifyLoh.pm` module.
+ClinSeq attempts to identify regions of somatic LOH in the tumor.
+
+###Brief workflow
+The `IdentifyLoh.pm` module fetches unfiltered Varscan snvs from the somatic-variation build, these are then split by chromosome and then passed to `FilterFalsePositives.pm` which does the actual filtering of these variants and splits the SNVs into germline, somatic or LOH. The LOH and germline variants are then combined and segmented  using `Genome::Model::Tools::Varscan::LohSegments` to identify segments of LOH. These segments are then filtered on segment-mean and number of SNVs in the segment. LOH segments with a average tumor variant allele frequency `> 0.95 || < 0.05` (these are presumably homozygous in the tumor) AND with at-least 10 SNPs in the segment are retained. These two parameters are specified by the `minprobes` and `min_segmean` parameters of the `IdentifyLoh.pm` module.
 
 ## Structural variants
 Structural variants identified from DNA sequencing data are in the `sv/` folder. Currently the structural variants are identified from WGS data using BreakDancer and a couple of validation tools such as Tigra-SV. Breakdancer calls SVs based on abnormal insert sizes between read-pairs. Modern SV callers such as Lumpy integrate information from split-reads as well but integrating Lumpy into the pipelines has been on our to-do list for a while now. The identified structural variants are in the file `sv/svs.hq.merge.annot.somatic` These structural variants have read-support in the tumor sample and no read support in the normal and hence potentially somatic.
