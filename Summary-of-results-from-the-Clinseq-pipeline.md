@@ -102,7 +102,8 @@ The visualizations are in the folder `CNView_*` These visualizations were produc
 ClinSeq attempts to identify regions of somatic LOH in the tumor.
 
 ###Brief workflow
-The `IdentifyLoh.pm` module fetches unfiltered Varscan snvs from the somatic-variation build, these are then split by chromosome and then passed to `FilterFalsePositives.pm` which splits the SNVs into germline, somatic or LOH and filters out false-positives. The `genome/lib/perl/Genome/Model/Tools/Varscan/ProcessSomatic.pm` module splits the variants into somatic, germline and loh variants, this status is assigned by Varscan during variant-calling.
+The `IdentifyLoh.pm` module fetches unfiltered Varscan snvs from the somatic-variation build, these are then split by chromosome and then passed to `FilterFalsePositives.pm` which splits the SNVs into germline, somatic or LOH and filters out false-positives. The `genome/lib/perl/Genome/Model/Tools/Varscan/ProcessSomatic.pm` module splits the variants into somatic, germline and loh variants, this status is assigned by Varscan during variant-calling. These variants are then filtered by `genome/lib/perl/Genome/Model/Tools/Somatic/FilterFalsePositives.pm` the default filtering parameters are used in this module, the minimum variant allele read count is 4, and minimum variant allele frequency is 0.05, there are also other filters based on mismatch base qualities, proximity to end of reads, minimum strandedness etc.
+
 
 The LOH and germline variants are then combined and segmented  using `Genome::Model::Tools::Varscan::LohSegments` to identify segments of LOH. These segments are then filtered on segment-mean and number of SNVs in the segment. LOH segments with a average tumor variant allele frequency `> 0.95 || < 0.05` (these are presumably homozygous in the tumor) AND with at-least 10 SNPs in the segment are retained. These two parameters are specified by the `minprobes` and `min_segmean` parameters of the `IdentifyLoh.pm` module.
 
