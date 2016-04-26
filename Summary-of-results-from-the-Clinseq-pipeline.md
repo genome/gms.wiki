@@ -59,7 +59,7 @@ described in the perl module [here](https://github.com/genome/genome/blob/master
 ```
 -|3_prime_flanking_region|3_prime_untranslated_region|3_prime_untranslated_region|5_prime_flanking_region|5_prime_untranslated_region|intronic|silent|rna|splice_region
 ``` 
-The `trv_type` is the annotation from the GMS annotator. It functions similarly to VEP/Annovar outside the GMS-world.
+The `trv_type` is the variant-annotation from the GMS annotator. The GMS annotator is an in-house annotator which can be invoked with `gmt annotate transcript-variants`.
     
 - The `*clean*` files in this folder have the same variants as the 'not-clean' equivalent, they just don't have the following columns - `qw (gene_name transcript_species transcript_source transcript_version transcript_status c_position ucsc_cons domain all_domains deletion_substructures transcript_error gene_name_source)` The clean versions were created in
 the hope that these are easier to read with the most frequently used columns.
