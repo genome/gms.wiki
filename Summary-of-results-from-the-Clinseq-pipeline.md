@@ -43,7 +43,9 @@ A couple of rough guidelines that might be helpful in this regard,
 
 ### SNV-INDEL-report
 The SNV-INDEL report is perhaps the most widely used result from the ClinSeq pipeline. These are somatic SNVs and INDELs called by different variant callers and stored in the `snv_indel_report` folder. Most of the files in the folder contain headers which are hopefully self-explanatory. We usually look at variants that are called by multiple variant-callers and then manually review those.
-Some notes about the different files in the folder. 
+
+Some notes about the different files in the folder are listed below. 
+
 - The `*unfiltered*` version of the files contains all the variants
 - The `*filtered*` version of the files contains the variants filtered by various filters, these are 
 described in the perl module [here](https://github.com/genome/genome/blob/master/lib/perl/Genome/Model/ClinSeq/Command/Converge/SnvIndelReport.pm), at the time of writing the different filters applied to the somatic variants were
@@ -59,7 +61,8 @@ described in the perl module [here](https://github.com/genome/genome/blob/master
 ``` 
 The `trv_type` is the annotation from the GMS annotator. It functions similarly to VEP/Annovar outside the GMS-world.
     
-- The `*clean*` files in this folder don't have the following columns - `qw (gene_name transcript_species transcript_source transcript_version transcript_status c_position ucsc_cons domain all_domains deletion_substructures transcript_error gene_name_source)`
+- The `*clean*` files in this folder have the same variants as the 'not-clean' equivalent, they just don't have the following columns - `qw (gene_name transcript_species transcript_source transcript_version transcript_status c_position ucsc_cons domain all_domains deletion_substructures transcript_error gene_name_source)` The clean versions were created in
+the hope that these are easier to read with the most frequently used columns.
 
 ### DOCM
 The Database of canonical mutations(DOCM) is a resource that is an effort from folks at MGI. The web-server is [here.](http://docm.genome.wustl.edu/) We are obviously interested in using this resource as well. The way we use DOCM is by looking at all the DOCM positions and counting the number of reads supporting the reference and variant alleles using [bam-readcount.](https://github.com/genome/bam-readcount) This offers us to be very sensitive and look for variants that might have very little read support. This tradeoff of specificity for sensitivity is affordable since we are looking at a fairly 'small' number of curated sites. Almost all of these sites will have zero reads supporting the alternate allele.
