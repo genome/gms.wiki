@@ -41,6 +41,8 @@ A couple of rough guidelines that might be helpful in this regard,
 3. If you are looking for general patterns of somatic mutation such as mutation-rates or frequency of different nucleotide changes(A->C, G->T etc.) look at [Mutation spectrum](#mutation-spectrum.)
 4. If you are looking for visualizations of the mutation within the context of a gene(the classic 'lolliplot') look at [Mutation diagrams/Lolliplots](#mutation-diagram)
 
+### SNV-INDEL-report
+The clean version of the files in this folder don't have the following columns - `qw (gene_name transcript_species transcript_source transcript_version transcript_status c_position ucsc_cons domain all_domains deletion_substructures transcript_error gene_name_source)`
 
 ### DOCM
 The Database of canonical mutations(DOCM) is a resource that is an effort from folks at MGI. The web-server is [here.](http://docm.genome.wustl.edu/) We are obviously interested in using this resource as well. The way we use DOCM is by looking at all the DOCM positions and counting the number of reads supporting the reference and variant alleles using [bam-readcount.](https://github.com/genome/bam-readcount) This offers us to be very sensitive and look for variants that might have very little read support. This tradeoff of specificity for sensitivity is affordable since we are looking at a fairly 'small' number of curated sites. Almost all of these sites will have zero reads supporting the alternate allele.
