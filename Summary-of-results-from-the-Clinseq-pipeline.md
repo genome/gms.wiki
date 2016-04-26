@@ -10,8 +10,8 @@ The `$sample_identifier` can be a individual_common_name like "BRC38", "TST1" et
 ## Table of contents
 * [QC reports](#qc-reports)<br>
 * [Single Nucleotide Variants(SNV)](#snv)<br>
-  * [DOCM](#docm)<br>
   * [SNV-indel-report](#snv-indel-report)<br>
+  * [DOCM](#docm)<br>
   * [Mutation diagrams/Lolliplots](#mutation-diagram)<br>
   * [Mutation spectrum](#mutation-spectrum)<br>
 * [Indels](#indel)<br>
@@ -42,7 +42,20 @@ A couple of rough guidelines that might be helpful in this regard,
 4. If you are looking for visualizations of the mutation within the context of a gene(the classic 'lolliplot') look at [Mutation diagrams/Lolliplots](#mutation-diagram)
 
 ### SNV-INDEL-report
+The SNV-INDEL report is perhaps the most widely used result from the ClinSeq pipeline, these results
+are in the `snv_indel_report` folder and contain somatic SNVs and INDELs called by different variant
+callers. The files contain headers which are hopefully self-explanatory. We usually look at variants
+that are called by multiple variant-callers and then manually review those.
 
+Some notes about the different files in the folder. 
+- The `*unfiltered*` version of the files contains all the variants
+- The `*filtered*` version of the files contains the variants filtered by various filters, these are 
+described in the perl module [here](https://github.com/genome/genome/blob/master/lib/perl/Genome/Model/ClinSeq/Command/Converge/SnvIndelReport.pm), at the time of writing the different filters applied to the somatic variants were
+1. 20x min coverage
+2. min 2.5% tumor vaf
+3. min 4 tumor var reads
+4. max 10% normal vaf
+ 
 - The `*coding*` files in this folder contain SNVs and INDELs that are not of the following trv_types 
 `-|3_prime_flanking_region|3_prime_untranslated_region|3_prime_untranslated_region|5_prime_flanking_region|5_prime_untranslated_region|intronic|silent|rna|splice_region` The trv_type is the annotation from the GMS annotator. It functions similarly to VEP/Annovar outside the GMS-world.
     
@@ -159,5 +172,4 @@ A brief outline of the tracks plotted on a Circos plots is below, this is based 
 - The next track shows the differential-expression status of genes. This is calculated as fold increase/decrease and plotted as a bar-plot. This track is only plotted when RNAseq data is available for both the tumor and normal sample. Genes with up-fold changes are in red/orange and the down-fold changes are in blue.
 - The next track shows the copy-number deletions/amplifications. If WGS data is available, CNV calls from this data is used, else if exome data is available CNV calls from the exome data is plotted. The amplifications are in red/orange and the deletions are in blue.
 - The innermost part of the Circos plot is used to depict translocations in the DNA and gene-fusions from RNAseq data. The lines connect different regions of the genome which are involved in the structural variants. The WGS structural variants are depicted by the black lines and the RNA seq events are depicted by orange/red lines.
-
 
