@@ -42,7 +42,11 @@ A couple of rough guidelines that might be helpful in this regard,
 4. If you are looking for visualizations of the mutation within the context of a gene(the classic 'lolliplot') look at [Mutation diagrams/Lolliplots](#mutation-diagram)
 
 ### SNV-INDEL-report
-The clean version of the files in this folder don't have the following columns - `qw (gene_name transcript_species transcript_source transcript_version transcript_status c_position ucsc_cons domain all_domains deletion_substructures transcript_error gene_name_source)`
+
+- The `*coding*` files in this folder contain SNVs and INDELs that are not of the following trv_types 
+`-|3_prime_flanking_region|3_prime_untranslated_region|3_prime_untranslated_region|5_prime_flanking_region|5_prime_untranslated_region|intronic|silent|rna|splice_region` The trv_type is the annotation from the GMS annotator. It functions similarly to VEP/Annovar outside the GMS-world.
+    
+- The `*clean*` files in this folder don't have the following columns - `qw (gene_name transcript_species transcript_source transcript_version transcript_status c_position ucsc_cons domain all_domains deletion_substructures transcript_error gene_name_source)`
 
 ### DOCM
 The Database of canonical mutations(DOCM) is a resource that is an effort from folks at MGI. The web-server is [here.](http://docm.genome.wustl.edu/) We are obviously interested in using this resource as well. The way we use DOCM is by looking at all the DOCM positions and counting the number of reads supporting the reference and variant alleles using [bam-readcount.](https://github.com/genome/bam-readcount) This offers us to be very sensitive and look for variants that might have very little read support. This tradeoff of specificity for sensitivity is affordable since we are looking at a fairly 'small' number of curated sites. Almost all of these sites will have zero reads supporting the alternate allele.
