@@ -54,7 +54,10 @@ described in the perl module [here](https://github.com/genome/genome/blob/master
    5. max GMAF of 2.5 at this locus. The GMAF is usually obtained from dbSNP.
    Please refer to the Perl module for more detailed explanations.
 - The `*coding*` files in this folder contain SNVs and INDELs that are not of the following `trv_types`
-`-|3_prime_flanking_region|3_prime_untranslated_region|3_prime_untranslated_region|5_prime_flanking_region|5_prime_untranslated_region|intronic|silent|rna|splice_region` The `trv_type` is the annotation from the GMS annotator. It functions similarly to VEP/Annovar outside the GMS-world.
+```
+-|3_prime_flanking_region|3_prime_untranslated_region|3_prime_untranslated_region|5_prime_flanking_region|5_prime_untranslated_region|intronic|silent|rna|splice_region
+``` 
+The `trv_type` is the annotation from the GMS annotator. It functions similarly to VEP/Annovar outside the GMS-world.
     
 - The `*clean*` files in this folder don't have the following columns - `qw (gene_name transcript_species transcript_source transcript_version transcript_status c_position ucsc_cons domain all_domains deletion_substructures transcript_error gene_name_source)`
 
