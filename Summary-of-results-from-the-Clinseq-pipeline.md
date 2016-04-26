@@ -51,11 +51,12 @@ Some notes about the different files in the folder.
 - The `*unfiltered*` version of the files contains all the variants
 - The `*filtered*` version of the files contains the variants filtered by various filters, these are 
 described in the perl module [here](https://github.com/genome/genome/blob/master/lib/perl/Genome/Model/ClinSeq/Command/Converge/SnvIndelReport.pm), at the time of writing the different filters applied to the somatic variants were
-1. 20x min coverage
-2. min 2.5% tumor vaf
-3. min 4 tumor var reads
-4. max 10% normal vaf
- 
+1. min 20x coverage in both the tumor and normal sample.
+2. min 2.5% tumor variant allele frequency.
+3. min 3 variant supporting reads in the tumor sample.
+4. max 10% variant allele frequency in the normal sample.
+5. max GMAF of 2.5 at this locus. The GMAF is usually obtained from dbSNP.
+Please refer to the Perl module for more detailed explanations.
 - The `*coding*` files in this folder contain SNVs and INDELs that are not of the following trv_types 
 `-|3_prime_flanking_region|3_prime_untranslated_region|3_prime_untranslated_region|5_prime_flanking_region|5_prime_untranslated_region|intronic|silent|rna|splice_region` The trv_type is the annotation from the GMS annotator. It functions similarly to VEP/Annovar outside the GMS-world.
     
