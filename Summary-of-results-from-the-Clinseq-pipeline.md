@@ -14,6 +14,7 @@ The `$sample_identifier` can be a individual_common_name like "BRC38", "TST1" et
   * [DOCM](#docm)<br>
   * [Mutation diagrams/Lolliplots](#mutation-diagram)<br>
   * [Mutation spectrum](#mutation-spectrum)<br>
+  * [Expressed SNVs](#expressed-snvs)<br>
 * [Indels](#indel)<br>
 * [Copy Number Variation(CNV)](#cnv)<br>
   * [WGS CNV results](#wgs-cnv)<br>
@@ -75,6 +76,10 @@ In our experience so far we usually don't see reads supporting the permuted vari
 
 The DOCM results are in the `docm_report/` folder.
 
+### Expressed SNVs
+It is often useful to correlate somatic variant allele frequency in the RNA sequencing experiment to the VAF in the WGS/Exome data. This can help us identify potential gain/loss of function mutations by comparing allelic ratios.
+
+This result is here - `snv/exome/summary/Tumor_VAF_Exome_vs_RNAseq_scatter.pdf` If you have WGS data look at `snv/wgs/summary/Tumor_VAF_Exome_vs_RNAseq_scatter.pdf`
 
 ## Indels
 
