@@ -5,7 +5,7 @@ In the examples below the base directory assumed is,
 ```
 $clinseq_build_data_directory/$sample_identifier/
 ```
-The `$sample_identifier` can be a individual_common_name like "BRC38", "TST1" etc or a sample_name like "H_KA007" or any other valid identifier depending on the samples that serve as input to the Clinseq model.
+The `$sample_identifier` can be a individual_common_name like `BRC38`, `TST1` etc. or a sample_name like `H_KA007` or any other valid identifier depending on the samples that serve as input to the Clinseq model.
 
 ## Table of contents
 * [QC reports](#qc-reports)<br>
