@@ -159,7 +159,7 @@ First the columns from Varscan,
 
 This is from the SomaticFilter output of Varscan, I'm yet to find clear documentation for the varscan-somatic results from our reference-alignment pipelines. The Varscan page has some documentation [here.](http://varscan.sourceforge.net/somatic-calling.html)
 
-These columns are followed by columns from bam-readcount. For an explanation of these fields please see [here](https://github.com/genome/bam-readcount), the metrics for the reference allele and variant allele are reported. Filtering is done based on these fields.
+These columns are followed by columns from bam-readcount. For an explanation of these fields please see [here](https://github.com/genome/bam-readcount), the metrics for the reference allele and variant allele are reported in separate columns. Filtering is done by the module based on these fields.
 
 - ref_pos
 - var_pos
@@ -172,8 +172,6 @@ These columns are followed by columns from bam-readcount. For an explanation of 
 - var_dist_3
 - ref_avg_rl
 - var_avg_rl
-
-
 
 The `Genome::Model::Tools::Varscan::LohSegments` takes the `snvs.filtered.sorted` file as input and produces the `loh.infile`. The columns in `loh.infile` are `chrom, position, normal VAF, tumor VAF, LOH status`. The LOH status is a binary field which indicates whether the VAFs support LOH or not, if the SNP looks like an LOH SNP it is encoded to 1 and zero otherwise. Stretches of 1s are then segmented using the CBS algorithm and this produces the `loh.segments.cbs`. These segments are then filtered on segment-mean and number of SNVs in the segment. LOH segments with an average tumor variant allele frequency `> 0.95 || < 0.05` (this is the average across all the SNPs that fall in the segment, these are presumably homozygous in the tumor) AND with at-least 10 SNPs in the segment are retained as putative regions of LOH. These two parameters are user-configurable and are specified by the `minprobes` and `min_segmean` parameters of the `IdentifyLoh.pm` module. 
 
