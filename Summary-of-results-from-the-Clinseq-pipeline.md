@@ -135,7 +135,32 @@ The `IdentifyLoh.pm` module fetches unfiltered Varscan snvs from the somatic-var
 The default filtering parameters are used by FilterFalsePositives.pm, some of these are - minimum variant allele read count of 4, and minimum variant allele frequency of 0.05, there are other filters based on mismatch base qualities, proximity to end of reads, minimum strandedness etc. Please have a look at `genome/lib/perl/Genome/Model/Tools/Somatic/FilterFalsePositives.pm` for more details about the filtering process, this code predates Avi's time at MGI. The resulting SNPs are in `snvs.filtered.sorted`, these are all putative germline/LOH SNPs and not just germline-hets. 
 
 The `snvs.filtered.sorted` contains the original Varscan columns and quality metrics from bam-readcount appended at the end. The columns in the `snvs.filtered.sorted` file are 
-- the line from Varscan
+First the columns from Varscan,
+- chrom
+- start
+- stop
+- ref
+- var
+- normal_reads1		Reads supporting reference in normal
+- normal_reads2		Reads supporting variant in normal
+- normal_var_freq	Variant allele frequency in normal
+- normal_gt		Consensus genotype call in normal
+- tumor_reads1		Reads supporting reference in tumor
+- tumor_reads2		Reads supporting variant in tumor
+- tumor_var_freq	Variant allele frequency in tumor
+- tumor_gt	Consensus genotype call in tumor
+- somatic_status	Somatic status call (Germline, Somatic, LOH, or Unknown)
+- variant_p_value	Variant p-value for Germline events
+- somatic_p_value	Somatic p-value for Somatic/LOH events
+- tumor_reads1_plus	Tumor reference-supporting reads on +ve strand
+- tumor_reads1_minus	Tumor reference-supporting reads on -ve strand
+- tumor_reads2_plus	Tumor variant-supporting reads on +ve strand
+- tumor_reads2_minus	Tumor variant-supporting reads on -ve strand
+
+This is from the SomaticFilter output of Varscan, I'm yet to find clear documentation for the varscan-somatic results from our reference-alignment pipelines. The Varscan page has some documentation [here.](http://varscan.sourceforge.net/somatic-calling.html)
+
+These columns are followed by columns from bam-readcount. For an explanation of these fields please see [here](https://github.com/genome/bam-readcount), the metrics for the reference allele and variant allele are reported. Filtering is done based on these fields.
+
 - ref_pos
 - var_pos
 - ref_strandedness
